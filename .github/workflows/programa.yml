@@ -1,0 +1,64 @@
+# Compila el programa d'escriptori (Mac i Windows) quan canvia la carpeta programa/ i el deixa a la
+# versió «programa» d'aquest repositori. El simulador que porta dins s'actualitza sol (versio.json + app/).
+name: Programa d'escriptori
+on:
+  push:
+    branches: [main]
+    paths: ['programa/**', '.github/workflows/programa.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-14, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Simulador inclòs
+        shell: bash
+        run: |
+          cp -r app programa/app
+          node -e "const m=require('./versio.json');require('fs').writeFileSync('programa/app/versio.json',JSON.stringify({version:m.version}))"
+      - name: Dependències
+        working-directory: programa
+        run: npm ci
+      - name: Compilar (Mac)
+        if: runner.os == 'macOS'
+        working-directory: programa
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: npx electron-builder --mac --universal --publish never
+      - name: Compilar (Windows)
+        if: runner.os == 'Windows'
+        working-directory: programa
+        run: npx electron-builder --win --x64 --publish never
+      - uses: actions/upload-artifact@v4
+        with:
+          name: programa-${{ runner.os }}
+          path: |
+            programa/release/*.dmg
+            programa/release/*.zip
+            programa/release/*.exe
+          if-no-files-found: error
+  release:
+    needs: build
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - name: Publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          ls -la out
+          gh release delete programa -y --cleanup-tag || true
+          gh release create programa out/* --title "SISCOM Sim · programa d'escriptori" --notes "Baixa SISCOM-Sim-Mac.dmg (Mac) o SISCOM-Sim-Windows.exe (Windows). Només cal instal·lar-lo una vegada: el simulador s'actualitza sol cada vegada que l'obres."

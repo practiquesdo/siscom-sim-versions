@@ -1,0 +1,94 @@
+{
+  "name": "siscom-sim",
+  "productName": "SISCOM Sim",
+  "version": "1.0.0",
+  "description": "SISCOM Sim, simulador de comandament de Bombers (programa d'escriptori)",
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:win": "electron-builder --win --x64",
+    "dist:linux": "electron-builder --linux",
+    "dist:mac": "electron-builder --mac --universal"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "cat.siscom.sim",
+    "productName": "SISCOM Sim",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "hub.cjs",
+      "updater.cjs",
+      "node_modules/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "app",
+        "to": "app"
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "shortcutName": "SISCOM Sim",
+      "artifactName": "SISCOM-Sim-Windows.${ext}"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ]
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "universal"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "universal"
+          ]
+        }
+      ],
+      "category": "public.app-category.education",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false,
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "SISCOM Sim fa servir el micròfon per parlar per l'emissora i en persona amb els altres jugadors.",
+        "NSLocalNetworkUsageDescription": "SISCOM Sim busca i obre partides amb els altres ordinadors de la mateixa xarxa.",
+        "NSBonjourServices": []
+      },
+      "artifactName": "SISCOM-Sim-Mac.${ext}"
+    },
+    "dmg": {
+      "artifactName": "SISCOM-Sim-Mac.${ext}",
+      "title": "SISCOM Sim"
+    }
+  }
+}
