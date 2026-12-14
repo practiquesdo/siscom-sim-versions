@@ -63,20 +63,14 @@
     "mac": {
       "target": [
         {
-          "target": "dmg",
-          "arch": [
-            "universal"
-          ]
-        },
-        {
           "target": "zip",
           "arch": [
-            "universal"
+            "arm64",
+            "x64"
           ]
         }
       ],
       "category": "public.app-category.education",
-      "identity": "-",
       "hardenedRuntime": false,
       "gatekeeperAssess": false,
       "extendInfo": {
@@ -84,11 +78,7 @@
         "NSLocalNetworkUsageDescription": "SISCOM Sim busca i obre partides amb els altres ordinadors de la mateixa xarxa.",
         "NSBonjourServices": []
       },
-      "artifactName": "SISCOM-Sim-Mac.${ext}"
-    },
-    "dmg": {
-      "artifactName": "SISCOM-Sim-Mac.${ext}",
-      "title": "SISCOM Sim"
+      "artifactName": "SISCOM-Sim-Mac-${arch}.${ext}"
     }
   }
 }

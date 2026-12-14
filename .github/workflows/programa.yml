@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        os: [macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
     runs-on: ${{ matrix.os }}
     steps:
       - uses: actions/checkout@v4
@@ -28,12 +28,14 @@ jobs:
       - name: Dependències
         working-directory: programa
         run: npm ci
+      # Aquest compte no té ordinadors Mac a GitHub Actions: el programa per a Mac es compila a Linux, sense
+      # signar (la primera vegada cal una ordre al Terminal del Mac; vegeu el README)
       - name: Compilar (Mac)
-        if: runner.os == 'macOS'
+        if: runner.os == 'Linux'
         working-directory: programa
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
-        run: npx electron-builder --mac --universal --publish never
+        run: npx electron-builder --mac zip --arm64 --x64 -c.mac.identity=null --publish never
       - name: Compilar (Windows)
         if: runner.os == 'Windows'
         working-directory: programa
@@ -42,7 +44,6 @@ jobs:
         with:
           name: programa-${{ runner.os }}
           path: |
-            programa/release/*.dmg
             programa/release/*.zip
             programa/release/*.exe
           if-no-files-found: error
