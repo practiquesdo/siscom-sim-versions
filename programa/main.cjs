@@ -76,9 +76,10 @@ async function createWindow() {
 app.whenReady().then(async () => {
   // Mac: menú mínim (Cmd+Q, copiar i enganxar); a Windows i Linux, sense menú
   Menu.setApplicationMenu(process.platform === 'darwin' ? Menu.buildFromTemplate([{ role: 'appMenu' }, { role: 'editMenu' }, { role: 'windowMenu' }]) : null);
-  // Micròfon i so: es permeten sense preguntar (és el programa del simulador)
-  session.defaultSession.setPermissionRequestHandler((_wc, perm, cb) => cb(['media', 'microphone', 'audioCapture', 'clipboard-sanitized-write', 'fullscreen'].includes(perm)));
-  session.defaultSession.setPermissionCheckHandler((_wc, perm) => ['media', 'microphone', 'audioCapture', 'clipboard-sanitized-write', 'fullscreen'].includes(perm));
+  // Micròfon, so i bloqueig del ratolí (mirar en primera persona sense límit): es permeten sense preguntar.
+  // Sense 'pointerLock' a la llista, el programa denegava el bloqueig i el cap s'aturava a la vora de la pantalla.
+  session.defaultSession.setPermissionRequestHandler((_wc, perm, cb) => cb(['media', 'microphone', 'audioCapture', 'clipboard-sanitized-write', 'fullscreen', 'pointerLock'].includes(perm)));
+  session.defaultSession.setPermissionCheckHandler((_wc, perm) => ['media', 'microphone', 'audioCapture', 'clipboard-sanitized-write', 'fullscreen', 'pointerLock'].includes(perm));
   // Mac: el sistema demana el permís del micròfon la primera vegada
   if (process.platform === 'darwin') { try { await systemPreferences.askForMediaAccess('microphone'); } catch { /* sense permís */ } }
   updater = new Updater(app.getPath('userData'), BUNDLED);
