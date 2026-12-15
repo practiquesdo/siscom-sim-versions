@@ -1,10 +1,10 @@
 {
- "version": "2026-12-15.0042-449b5cf",
+ "version": "2026-12-15.0100-b7c4131",
  "files": [
   {
    "path": "index.html",
-   "sha256": "50fb45ed2a148916f07d175adb65aa06317772af22ce31101087c58c52b5f111",
-   "size": 17428922
+   "sha256": "83206f98083ab865b24fb3f975b61833ada27ab643f5f25d0bfee156c2910e87",
+   "size": 17474197
   },
   {
    "path": "inici/adr.jpg",
@@ -50,6 +50,66 @@
    "path": "musica/sala.mp3",
    "sha256": "2b2c969130e8734e8d1a9d0f748f6b4edc2dcec388f73ddcf3c00adcf74ddf9f",
    "size": 3591985
+  },
+  {
+   "path": "persones/alta/avi.wasm",
+   "sha256": "6a441c6fdd39e972d26128db7b5a80b3658f3223d235f16d8888eb803d2a4f53",
+   "size": 366468
+  },
+  {
+   "path": "persones/alta/avia.wasm",
+   "sha256": "acf11fe2e574b6d4a527f741201e3ed7a325c3708c9aabccb305984713ccadec",
+   "size": 551064
+  },
+  {
+   "path": "persones/alta/bomber.wasm",
+   "sha256": "f9567fb5c12789897711e62aa47c43eb00cc5c3cbc0bf27ddd7ac9a96bf6d1a9",
+   "size": 614324
+  },
+  {
+   "path": "persones/alta/bombera.wasm",
+   "sha256": "c4f4f2fab048a531557f5c4b37240fdb9586b6bbc641c803cd87aec783f87d62",
+   "size": 683284
+  },
+  {
+   "path": "persones/alta/dona.wasm",
+   "sha256": "9709a823b26580202a7689a996a53768476a03461d89fbb99edc140c8ade64eb",
+   "size": 347120
+  },
+  {
+   "path": "persones/alta/home.wasm",
+   "sha256": "69093df8976218efc3caa0032506b063cd1ffaf075ac22211f4a73d7e3af2aef",
+   "size": 581604
+  },
+  {
+   "path": "persones/alta/nen.wasm",
+   "sha256": "99f18e64f409caf15abc597c257939ea9a1978d7f7b7b39d9d9c4c0e90014868",
+   "size": 398064
+  },
+  {
+   "path": "persones/alta/nena.wasm",
+   "sha256": "43fc2b71e807ffb5c301494dcc73da9bb01270851cc6fabe9860045a521260de",
+   "size": 376720
+  },
+  {
+   "path": "persones/alta/policia-dona.wasm",
+   "sha256": "632b3f93d9d58e64f516ec485b5dd55c6f255472dc0170680136e5d060a3547d",
+   "size": 432912
+  },
+  {
+   "path": "persones/alta/policia.wasm",
+   "sha256": "6c205b5a3060f40258f93e3a52a6f78a052b39645907fb33bdb0519e78d9489f",
+   "size": 421772
+  },
+  {
+   "path": "persones/alta/sanitari.wasm",
+   "sha256": "dbe5794b70d57ce448b1fc1b83f562d96a153d63713dbef9c953e4a031181ab8",
+   "size": 500088
+  },
+  {
+   "path": "persones/alta/sanitaria.wasm",
+   "sha256": "20db09382e0ab5834080d645152323476904d6c243fc70ba851e920085b8ea79",
+   "size": 546980
   },
   {
    "path": "persones/avi.wasm",
@@ -200,11 +260,6 @@
    "path": "persones/sanitaria__proteccio-civil.jpg",
    "sha256": "436ed52939e4a180752a07b81df457376e051af16bff4323025f563a5020ed02",
    "size": 161197
-  },
-  {
-   "path": "siscom-sim-local.html",
-   "sha256": "50fb45ed2a148916f07d175adb65aa06317772af22ce31101087c58c52b5f111",
-   "size": 17428922
   },
   {
    "path": "m3d/miniatures.json",
