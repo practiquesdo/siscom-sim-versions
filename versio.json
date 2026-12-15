@@ -1,10 +1,10 @@
 {
- "version": "2026-12-15.0012-7baa44a",
+ "version": "2026-12-15.0017-7dd8af3",
  "files": [
   {
    "path": "index.html",
-   "sha256": "3fa8464f71759fdd0754dd1d634012f2e4271653a7be740606d7ff1a0719b3fe",
-   "size": 17413243
+   "sha256": "da569a3577f2a656e2bfd6c7858c9be0590a76e70d6b8db4aa0503ea14b491fd",
+   "size": 17416690
   },
   {
    "path": "inici/adr.jpg",
@@ -200,6 +200,11 @@
    "path": "persones/sanitaria__proteccio-civil.jpg",
    "sha256": "436ed52939e4a180752a07b81df457376e051af16bff4323025f563a5020ed02",
    "size": 161197
+  },
+  {
+   "path": "siscom-sim-local.html",
+   "sha256": "da569a3577f2a656e2bfd6c7858c9be0590a76e70d6b8db4aa0503ea14b491fd",
+   "size": 17416690
   },
   {
    "path": "m3d/miniatures.json",
