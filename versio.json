@@ -1,10 +1,10 @@
 {
- "version": "2026-12-15.1110-9fbad92",
+ "version": "2026-12-15.1125-237154f",
  "files": [
   {
    "path": "index.html",
-   "sha256": "4d5777dcafd4f005208482a1f37859a6cd643de9a8f5266d21233ff0316a51ee",
-   "size": 19112275
+   "sha256": "7b082de3274080c4ffa01e80538ab4ccf3b948c96b3ce5226571dfa4fa9be657",
+   "size": 19127604
   },
   {
    "path": "inici/adr.jpg",
@@ -77,9 +77,19 @@
    "size": 614324
   },
   {
+   "path": "persones/alta/bomber__lleuger.jpg",
+   "sha256": "15710871c1202688cc810ab253fcef58d7c2459b910a04d157cce4cd1a9b3f6f",
+   "size": 524030
+  },
+  {
    "path": "persones/alta/bombera.wasm",
    "sha256": "c4f4f2fab048a531557f5c4b37240fdb9586b6bbc641c803cd87aec783f87d62",
    "size": 683284
+  },
+  {
+   "path": "persones/alta/bombera__lleuger.jpg",
+   "sha256": "f00754196b613aac7da0e8e71f5e96d543ff0db914a948e46b421bfdbd6aee44",
+   "size": 538109
   },
   {
    "path": "persones/alta/dona.wasm",
@@ -87,9 +97,19 @@
    "size": 347120
   },
   {
+   "path": "persones/alta/dona__aquatic.jpg",
+   "sha256": "09a740eec90edaf9da1336680b34abc181faf9ef4a4ba55beda11cb1128e72c5",
+   "size": 512160
+  },
+  {
    "path": "persones/alta/home.wasm",
    "sha256": "69093df8976218efc3caa0032506b063cd1ffaf075ac22211f4a73d7e3af2aef",
    "size": 581604
+  },
+  {
+   "path": "persones/alta/home__aquatic.jpg",
+   "sha256": "5f3ed9a16e363582efcae7b7392005df8ce9a2c0e736fb5c2086346829fdd7e1",
+   "size": 444883
   },
   {
    "path": "persones/alta/nen.wasm",
@@ -142,6 +162,11 @@
    "size": 212660
   },
   {
+   "path": "persones/bomber__lleuger.jpg",
+   "sha256": "6e5a5ee9f529ec2a2c9b5d2d05e563d476f709c7186fa8a13da57f070e1b8b41",
+   "size": 183809
+  },
+  {
    "path": "persones/bombera.wasm",
    "sha256": "30590fac0b0a0c51e33b07fca4493bd28f2c2257612730315466586a382662e9",
    "size": 802144
@@ -152,14 +177,29 @@
    "size": 223927
   },
   {
+   "path": "persones/bombera__lleuger.jpg",
+   "sha256": "ae8b4979547b9d069d49b5c5e6fee39c6501267b3ff27d263e4a9fac4e16615a",
+   "size": 180473
+  },
+  {
    "path": "persones/dona.wasm",
    "sha256": "7e6fb96ea65662b19d6a464fa629e5fbf02ce209a0d88d96acd16d3bfa53a239",
    "size": 705040
   },
   {
+   "path": "persones/dona__aquatic.jpg",
+   "sha256": "57d8915376546c23785c76373542535dd842af1471de548e0890463fa0ea9c0e",
+   "size": 159584
+  },
+  {
    "path": "persones/home.wasm",
    "sha256": "b1cc6f9d3062288327eefab196a67647b3f25f8d68231a6f0accd17aaeb30ae7",
    "size": 677636
+  },
+  {
+   "path": "persones/home__aquatic.jpg",
+   "sha256": "a412667766c1e7e298cdd4118a7aaa00ebad364888d9011be69977687839c705",
+   "size": 150159
   },
   {
    "path": "persones/nen.wasm",
