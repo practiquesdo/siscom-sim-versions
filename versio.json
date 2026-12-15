@@ -1,10 +1,10 @@
 {
- "version": "2026-12-15.0131-4d91105",
+ "version": "2026-12-15.0202-9d5bfc5",
  "files": [
   {
    "path": "index.html",
-   "sha256": "0ce25c186729e82c8b0b1a88b9d8fa24ea9bec7c015d92f13215865f32c9b5cd",
-   "size": 17486019
+   "sha256": "6753145e4af8281f06ae9abbfb6d25ea1ec763f51aa59d3b4a9b4e93dee08ff9",
+   "size": 17486463
   },
   {
    "path": "inici/adr.jpg",
