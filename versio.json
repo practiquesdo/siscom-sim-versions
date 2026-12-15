@@ -1,10 +1,10 @@
 {
- "version": "2026-12-15.0227-245cfd2",
+ "version": "2026-12-15.0253-cb69524",
  "files": [
   {
    "path": "index.html",
-   "sha256": "fb9312f357e94aab545cbc70084bd727649c7d5d830271e6f044e1c9323a6c9c",
-   "size": 17486753
+   "sha256": "323e505edb5139cfd4e249660a59bbec6f11c6a2fa84c3cc46d4d8db73fd9721",
+   "size": 17495628
   },
   {
    "path": "inici/adr.jpg",
@@ -128,8 +128,8 @@
   },
   {
    "path": "persones/bomber__bcn.jpg",
-   "sha256": "f90a9824d0e6b294449e7cea977f6079969e602257c050498b40062c4af28c54",
-   "size": 183004
+   "sha256": "5c1fd0b6c0667e81f41f1f941080bc246ee052a23a9c5510b965ecf24b99aa6e",
+   "size": 212660
   },
   {
    "path": "persones/bombera.wasm",
@@ -138,8 +138,8 @@
   },
   {
    "path": "persones/bombera__bcn.jpg",
-   "sha256": "8c3e70d9e89934b27308a2fb5e0cfa15d6a58d9265589f052c237f68adcaec41",
-   "size": 186022
+   "sha256": "8637c933ebedc722419fc0ca79b2a40da98401b35548ab69a887591fe13355ce",
+   "size": 223927
   },
   {
    "path": "persones/dona.wasm",
