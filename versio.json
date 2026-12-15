@@ -1,10 +1,10 @@
 {
- "version": "2026-12-15.0022-fba2244",
+ "version": "2026-12-15.0040-81231b8",
  "files": [
   {
    "path": "index.html",
-   "sha256": "f89daca5ab258d9084446cdab1cc5c9a0997bd4e706962dce8c447fa1e606ba6",
-   "size": 17421797
+   "sha256": "3d463f64b609a0424391210a9011eed70014eb3652df54625d654b0d944fa1cd",
+   "size": 17428509
   },
   {
    "path": "inici/adr.jpg",
@@ -680,6 +680,601 @@
    "path": "mons/catalunya/satel/pak/14_521_380.jpg",
    "sha256": "0ad1fc1635832c6d4058609f78d7c610a1a1f6f1bee7686c94a8bbc55d31d1fe",
    "size": 329653
+  },
+  {
+   "path": "mons/catalunya/territori/b_0_0_16.png",
+   "sha256": "d5257f56486fc315fd798f350187d3b66da0440808ccb44711e4a064f51ae12f",
+   "size": 1533620
+  },
+  {
+   "path": "mons/catalunya/territori/b_0_16_16.png",
+   "sha256": "0a2ec863376fb773cdb45006b61fd7af14d480678f713b3ab39d333a4ff25811",
+   "size": 1850244
+  },
+  {
+   "path": "mons/catalunya/territori/b_0_32_16.png",
+   "sha256": "ff123277ac5e3659b72562d2f221ca69ec1fdfb257d8e310cce8f973da4b971d",
+   "size": 1103251
+  },
+  {
+   "path": "mons/catalunya/territori/b_0_48_16.png",
+   "sha256": "8fe882f377e8b684aa3530f3b50ce7d1c2b1ee81fa599112d54c30a347dc646b",
+   "size": 1094032
+  },
+  {
+   "path": "mons/catalunya/territori/b_0_64_16.png",
+   "sha256": "5d5f416e4b7b6ba5bf5f9a20131857228c3a165a2f4f0c7fe3316a7d6839c045",
+   "size": 76539
+  },
+  {
+   "path": "mons/catalunya/territori/b_104_56_8.png",
+   "sha256": "2259960ebede01f03d9e0d0175fe1add4c4648f27219f89a4c20dbeadb7e3ed0",
+   "size": 774330
+  },
+  {
+   "path": "mons/catalunya/territori/b_104_64_8.png",
+   "sha256": "7680be0f368cfc78708d10fcc9fdd24a1e2ee6544b1f8c133d7d908871684a82",
+   "size": 860413
+  },
+  {
+   "path": "mons/catalunya/territori/b_104_72_8.png",
+   "sha256": "b8d213483dae042b5c1c4901d2c7f17fea4d10a49eb1b6f5018eed9a3ee1e5eb",
+   "size": 1072516
+  },
+  {
+   "path": "mons/catalunya/territori/b_104_80_8.png",
+   "sha256": "008285464ee2252f4fe483e4f0d6833deb92ab9021ac09f738c21f300eeff0a1",
+   "size": 728230
+  },
+  {
+   "path": "mons/catalunya/territori/b_104_88_8.png",
+   "sha256": "7472307ceb935d854b6dcf8ab9ac12b9afd241ffc704e5abca7ded9ab90179fb",
+   "size": 519188
+  },
+  {
+   "path": "mons/catalunya/territori/b_112_48_16.png",
+   "sha256": "ba35664aa108d08db411f08fd2f68618a6b2c9fd84ad964bfbe6217a6b4d642d",
+   "size": 73466
+  },
+  {
+   "path": "mons/catalunya/territori/b_112_64_8.png",
+   "sha256": "57311c178bdbc0193565c48499821a5e6a668522de573623e66c634106472692",
+   "size": 1035623
+  },
+  {
+   "path": "mons/catalunya/territori/b_112_72_8.png",
+   "sha256": "4c8f105e6b53522faf8f0fa24f3a01625394762aee884b765431f1a23587fc13",
+   "size": 743595
+  },
+  {
+   "path": "mons/catalunya/territori/b_112_80_8.png",
+   "sha256": "b98d363379f114d56ec81843215c3a38d72bcadad8193523fd9f67269cd3f77d",
+   "size": 971068
+  },
+  {
+   "path": "mons/catalunya/territori/b_112_88_8.png",
+   "sha256": "8a0c52cc21306d8bc8e4c5dc6dd58a8fd25c5c8af0aa19b453d8656c38b36cde",
+   "size": 688264
+  },
+  {
+   "path": "mons/catalunya/territori/b_112_96_16.png",
+   "sha256": "7cdfdcebdb43c3b8d3a75d4efd393401bebc52c99ba0e2570440dd073f221f8f",
+   "size": 208722
+  },
+  {
+   "path": "mons/catalunya/territori/b_120_64_8.png",
+   "sha256": "a21ab64339fe2d6482e68b3a2cc9bf532fbc099ad8f7a85b23b6d6e62fed32a2",
+   "size": 304007
+  },
+  {
+   "path": "mons/catalunya/territori/b_120_72_8.png",
+   "sha256": "284f137722c6fb9a55490e846f5d8bc59094cf4edd95356981e1ae91b3ed0cb5",
+   "size": 396224
+  },
+  {
+   "path": "mons/catalunya/territori/b_120_80_8.png",
+   "sha256": "5eeca1305a373dd8ad9a704534e5debd0edeb80bd118d7ea9726bed4dfe79654",
+   "size": 159532
+  },
+  {
+   "path": "mons/catalunya/territori/b_120_88_8.png",
+   "sha256": "936b003165d65236bae4a853d73ebdeaefeb3b2982ea18e3895f5f30ab993f9c",
+   "size": 531492
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_0_16.png",
+   "sha256": "ab9cce5549af52ee0ee6936f1f6f8701f937ebdd9594a77f492dab566cd42860",
+   "size": 1069443
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_112_16.png",
+   "sha256": "f8783c95743655ea3f97bd1007cdb618b9330a2d303277d39e8afd8bf3983a36",
+   "size": 445414
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_16_8.png",
+   "sha256": "2f76347de9be8480bf42397233b978fbe7ac794d715f01d8a343c53db24486e5",
+   "size": 433117
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_24_8.png",
+   "sha256": "b60e473688910a9bfa822f9963a1e19dc2b6cb0906448e06df15d3c55519f7bd",
+   "size": 565300
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_32_8.png",
+   "sha256": "9b887d5af6f4634a37a53988e67ef99cb8d8a731ad0c1503a8409cde9e6acd98",
+   "size": 546862
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_40_8.png",
+   "sha256": "ccc35554e3d9467f86e8c78edafaede0f4b5f417af91bd221e017103bc19be4c",
+   "size": 537638
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_48_8.png",
+   "sha256": "fbac4128e9e509ebaeaea3d385f1e07e3915f2ddc74042a35affb33637622ef7",
+   "size": 718999
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_56_8.png",
+   "sha256": "1b5a75c9a00c628656b532ff3f45d4161eea58ff159a6329fe6cad5998403421",
+   "size": 894221
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_64_16.png",
+   "sha256": "2862eab69d7009965f7b644d7ea4c6efbfa2117b9fbba945afe18fb45a9cc5cd",
+   "size": 1671949
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_80_16.png",
+   "sha256": "c9980bc94c904f8170cccaba6e24d0a522969646efb45359a21a7740a58ee85a",
+   "size": 1014107
+  },
+  {
+   "path": "mons/catalunya/territori/b_16_96_16.png",
+   "sha256": "705f352b256a5c6a85dfa5bd6a0febc5dd2459c46ca8615d4dd12af0d99ebcf5",
+   "size": 983360
+  },
+  {
+   "path": "mons/catalunya/territori/b_24_16_8.png",
+   "sha256": "c31f46d484bfe293df5a63a549806d288d3bf58b079d67c590719357f968e0c0",
+   "size": 383932
+  },
+  {
+   "path": "mons/catalunya/territori/b_24_24_8.png",
+   "sha256": "f333d6eba11d30009bed491fa542f4f49c2d7dd1937897abd097fca2af7625f3",
+   "size": 682118
+  },
+  {
+   "path": "mons/catalunya/territori/b_24_32_8.png",
+   "sha256": "aed7e79d907aa9f6ec9bd76178fe0eeb7292fd95dc2a86718e24e1766d47c2b6",
+   "size": 632928
+  },
+  {
+   "path": "mons/catalunya/territori/b_24_40_8.png",
+   "sha256": "e3e908ab15c6674bf26ff0cddf179db36112281d650546da1e812856e5af092a",
+   "size": 553008
+  },
+  {
+   "path": "mons/catalunya/territori/b_24_48_8.png",
+   "sha256": "1cf36378f25217f4e1d6ca4671569585ef8887f1c6d9a53bef200f64527402d7",
+   "size": 611412
+  },
+  {
+   "path": "mons/catalunya/territori/b_24_56_8.png",
+   "sha256": "3931b7505629c65404c173c28daad548f3799cffccc7ed0fb2c575d8130987c2",
+   "size": 614490
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_112_16.png",
+   "sha256": "2a886bff56704f45612741053ed7a89ecd2ff99fd8cb28e6f05e7352e5ed9644",
+   "size": 122639
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_16_16.png",
+   "sha256": "6272dffacf1bc21c6eb6a04b6914586fcd0d1b8e46e67b87ba321d5109fedcf2",
+   "size": 1269254
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_32_8.png",
+   "sha256": "a4f374f985b8d0128aa63e980265dcd300af4a37f9203f7288d8d110902d5558",
+   "size": 928041
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_40_8.png",
+   "sha256": "7119ad57bf84e784f843663fddea953c03885fa6c168dd87f371e71a1193341c",
+   "size": 565300
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_48_8.png",
+   "sha256": "80b37bd8f72380394440fb9b3f279b9a93896dc96abb5011e650f21061c8435b",
+   "size": 509964
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_56_8.png",
+   "sha256": "ec472609d8f36f638b806a9e1873b5cd3290fe3813a25be39a563784eeab9367",
+   "size": 599120
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_64_8.png",
+   "sha256": "610150b70563120a57fc74d2863320d9714b6a8bd7c67b2e8daef0416a35a13c",
+   "size": 559154
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_72_8.png",
+   "sha256": "d5f8e66f1da19a1a256a0fa8d669349efc22b1a00e711ca9db1ec1b48baf300e",
+   "size": 460779
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_80_16.png",
+   "sha256": "d0ef2444247fb63b52cd052917e43a435b87fa51b4dd56cc1890dec63f685f16",
+   "size": 1653506
+  },
+  {
+   "path": "mons/catalunya/territori/b_32_96_16.png",
+   "sha256": "5fe29f0b92bd524df18484c3c7e353840e1c65854d5abb8d8370814585e53fa6",
+   "size": 1376836
+  },
+  {
+   "path": "mons/catalunya/territori/b_40_32_8.png",
+   "sha256": "ea67c14a99fdd90e1c12a40aa64d2a1899863f7bafb420a72e9a71db6619c841",
+   "size": 1004888
+  },
+  {
+   "path": "mons/catalunya/territori/b_40_40_8.png",
+   "sha256": "fdf03f65f978fd6213c1dd89c79d9782ca4d0cf8e79aa1511220dea5a2f8004a",
+   "size": 651371
+  },
+  {
+   "path": "mons/catalunya/territori/b_40_48_8.png",
+   "sha256": "ead0112a62c8fe9f9d9daa3b8a687b02d48936aa905d3c16eb3f50f85502fe06",
+   "size": 423898
+  },
+  {
+   "path": "mons/catalunya/territori/b_40_56_8.png",
+   "sha256": "b3e9acd01b802cf02aa913847d9dead1c35bc7657525227c838747a6c261066f",
+   "size": 519188
+  },
+  {
+   "path": "mons/catalunya/territori/b_40_64_8.png",
+   "sha256": "15de8e9911a4afa9399fae2ec61ae226dd6879f560f664d39e72d183a2b3c4b1",
+   "size": 485380
+  },
+  {
+   "path": "mons/catalunya/territori/b_40_72_8.png",
+   "sha256": "f2185dc5576ef1185e0b48505da48a359b4063883365997faca8c8afdbeae723",
+   "size": 463852
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_16_16.png",
+   "sha256": "55f49cdd613ea0c054a63cbad855c17127dec9beaa720a238d39327e19ea0071",
+   "size": 76539
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_32_8.png",
+   "sha256": "e1ed313fcb281d11609404b70b4e309eacd998f0372277a7ecbbc1249bd1d8a5",
+   "size": 1232361
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_40_8.png",
+   "sha256": "2d3dcf947affb58ad4eaa4760c4c1b951b6dbaec18f2b38b0e6264ff6f62a8bc",
+   "size": 519188
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_48_8.png",
+   "sha256": "00b480e28bb28362a1985a326fa100011169431e8b7489c141f0dac2d2bbd598",
+   "size": 485380
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_56_8.png",
+   "sha256": "f74f006a0032069571ba93b71bacd48cf0bd54d65e6effa909f230d7b8a2f2cf",
+   "size": 503818
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_64_8.png",
+   "sha256": "a173aefb9f3fae057b17a59663411fa4698cd9aec5295dc2e0f9a5b076acf817",
+   "size": 494599
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_72_8.png",
+   "sha256": "d8d3b130f5eaebe1977fe281415c1d6d3c7376550a45b213277f2d85a6a82ad6",
+   "size": 574519
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_80_16.png",
+   "sha256": "b5a95962c67c7fd17705c218c4ebf39651b8a44fae5962cb0b1650868d222d70",
+   "size": 1804132
+  },
+  {
+   "path": "mons/catalunya/territori/b_48_96_16.png",
+   "sha256": "279a0198b7934c5bae7358eb3ad1533615a059c716a5a3024fcf1f328e2b795c",
+   "size": 553008
+  },
+  {
+   "path": "mons/catalunya/territori/b_56_32_8.png",
+   "sha256": "b051d2c404f5be867edcb4160408e7fb978734ed1e14b81d48b14e11f0e0859a",
+   "size": 1447537
+  },
+  {
+   "path": "mons/catalunya/territori/b_56_40_8.png",
+   "sha256": "649b4a3bc04f728b060694cf891039b8c86da55a7b392de1f0c8de0e25e592cf",
+   "size": 845031
+  },
+  {
+   "path": "mons/catalunya/territori/b_56_48_8.png",
+   "sha256": "ccafce5d4d057a1b28caf5ea5ccfde90cdefabbe1f134d6c04191193adf24334",
+   "size": 1109397
+  },
+  {
+   "path": "mons/catalunya/territori/b_56_56_8.png",
+   "sha256": "e18c47de28826fedc7a86e56c0cd30a259f275cf137b01260de3a6666653cc62",
+   "size": 568373
+  },
+  {
+   "path": "mons/catalunya/territori/b_56_64_8.png",
+   "sha256": "908b19f99be284f3f9fdb4b67205d1048330327e298b622282382c241488916f",
+   "size": 629855
+  },
+  {
+   "path": "mons/catalunya/territori/b_56_72_8.png",
+   "sha256": "9413400e8477e16b50ed0250b0423932466caf4a00efec3263137d87e97730e6",
+   "size": 553008
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_32_8.png",
+   "sha256": "351b66bc236441ef84dad24904f9ac9cc7008d5a07d2e85f74837dff0c3b0c9c",
+   "size": 556081
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_40_8.png",
+   "sha256": "07e04b78e12494cfd6bdf76a96ad86ffd88a896617026c1eccf1463ba7997ec4",
+   "size": 1180098
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_48_8.png",
+   "sha256": "1ae9e617d27a59f035c15f04c8fee48c1c1515ff06a82f158f9b30c73c0dee22",
+   "size": 1555131
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_56_8.png",
+   "sha256": "299cfc9c67d57673e32f8661b60088b7779ee0062e943e6344dd8c7a671c88b6",
+   "size": 1333809
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_64_8.png",
+   "sha256": "251f763d274eedc3d0ab0e2a8a277b2c3bac18bdcb94fa3ffcecd9b2c5129a80",
+   "size": 829666
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_72_8.png",
+   "sha256": "1a1041c8d8d2376040ed45a26cd59b30e862a3f72a7be905f2d7a931d488c385",
+   "size": 725145
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_80_8.png",
+   "sha256": "3af4ae35026549f18fa48d030e12a39240c3018bc5a990057a46657b3b073dea",
+   "size": 626782
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_88_8.png",
+   "sha256": "d88d6330aa248eaae6aad3e7af997b0cdf253dcaaef3dd94af1d86223f39cea8",
+   "size": 596047
+  },
+  {
+   "path": "mons/catalunya/territori/b_64_96_16.png",
+   "sha256": "92afa84eaeada63ecd0a2c9de5da6973a8cabbf9a8c5c3f1e33abc1d7764c09d",
+   "size": 516115
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_32_8.png",
+   "sha256": "892d5b85124863cd80480f0abbf3b31a5cc8a57fb9d234a8182cf3e625ef54ed",
+   "size": 359343
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_40_4.png",
+   "sha256": "c70d1701c5dcbb8a854288e0b6ebb87514f9990c148533f74f7e64eca633edb5",
+   "size": 845031
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_44_4.png",
+   "sha256": "1b44e1ac8de0ecf74c6ee061ba7871962bd0fa6bf976c773f3c25314b87ed957",
+   "size": 728230
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_48_4.png",
+   "sha256": "33d72106a326aa6bb86bd00cb4db0b9ead47422d131ce1ca33311c81b6ae91e9",
+   "size": 663675
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_52_4.png",
+   "sha256": "1524a306e1486535530203a36ecfcdc48b70771c1d131b1c0cc9cfa86e7fffab",
+   "size": 829666
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_56_8.png",
+   "sha256": "2001ec9867decb24275b9c7db64711e014f21ee801fc5faedd583ab9a7f2289c",
+   "size": 758965
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_64_8.png",
+   "sha256": "f9d38f34d73f6e82371d2bc65e0c82e444227eb155c04598c11f2771f66e5b8d",
+   "size": 682118
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_72_8.png",
+   "sha256": "1554d8bde3dae39b67ee6ac4ef0bca38383762e273abaa4dee3d360b0d1eeef9",
+   "size": 571446
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_80_8.png",
+   "sha256": "5e90ab5248454bc0b6785145ae8deaa5bc10b04d8028cec7238e7c1d0dced3cf",
+   "size": 513042
+  },
+  {
+   "path": "mons/catalunya/territori/b_72_88_8.png",
+   "sha256": "1bfcde894f585bae099ab5b80b87540334f95b95c2a93cd916da894b1d9ecd21",
+   "size": 396224
+  },
+  {
+   "path": "mons/catalunya/territori/b_76_40_4.png",
+   "sha256": "e6e8173e9bcb8db14491b19a28186dee85759dc366961dce9f7198d0e016c5fa",
+   "size": 845031
+  },
+  {
+   "path": "mons/catalunya/territori/b_76_44_4.png",
+   "sha256": "62a050b94c8f61a212ab864271416be3396185355c0c9d94b5491859035a11a0",
+   "size": 786627
+  },
+  {
+   "path": "mons/catalunya/territori/b_76_48_4.png",
+   "sha256": "6fd72aa7b730aa8f9dde0f85180d8f899188439e92573bd7d0f10388ef187518",
+   "size": 814296
+  },
+  {
+   "path": "mons/catalunya/territori/b_76_52_4.png",
+   "sha256": "b1e5a326b1ffe02b35a03a04a6c2798e1c7ec28c124b60b33c81f55e1765b6fd",
+   "size": 703629
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_32_8.png",
+   "sha256": "bd8257e0625669de899506aef069f88d4e0d604b258f1f861077c228ac9648c1",
+   "size": 8911
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_40_4.png",
+   "sha256": "5f02f0f22a5f8f3c164f44886be76982de2e87dc63f598a22940e69324b7e446",
+   "size": 174902
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_44_4.png",
+   "sha256": "646506ce148103bc51f35d4f9ab7cf56661d96929a2b92470ff77556e5918b56",
+   "size": 1499800
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_48_4.png",
+   "sha256": "ece0c57cc30af9df02c36934f278d5d4aea60b19e886d573fd25fc250a8155e9",
+   "size": 718999
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_52_4.png",
+   "sha256": "c699561c24522f28af2fe743d1c376623b685100dc9c15a1b22e638bcb05403b",
+   "size": 651371
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_56_8.png",
+   "sha256": "de232ce8414d344c390a38104dcb5503415dcd321a70ff6f9567d3b5244e85ea",
+   "size": 1235434
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_64_8.png",
+   "sha256": "ebb9fc20a3c1c97f02701db0a18a1b3f1fb13816db720bafcc49b739c2e139c0",
+   "size": 983360
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_72_8.png",
+   "sha256": "54e3b29ce181148a38908d450a2941377bd3c1b1cf95d5f810c6e9499bf799bb",
+   "size": 903440
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_80_8.png",
+   "sha256": "7d8bf4c5d844ccc431fb268d72afad23e0a44ebf7b1a88f55609762298f82637",
+   "size": 571446
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_88_8.png",
+   "sha256": "c177b640f35d492f2e74e374b3e887dfb4f7302ce4b82cc8e12e95dbfbbccc7b",
+   "size": 414679
+  },
+  {
+   "path": "mons/catalunya/territori/b_80_96_16.png",
+   "sha256": "896da396189fafdc2eebefdbfdf629d20cef8f80c34a5d2cc5495627e51aa98a",
+   "size": 58084
+  },
+  {
+   "path": "mons/catalunya/territori/b_84_44_4.png",
+   "sha256": "68c6592921674407012b6e3a9c007c3b0bb4a3f2117ea64928196b9f46c10c03",
+   "size": 39646
+  },
+  {
+   "path": "mons/catalunya/territori/b_84_48_4.png",
+   "sha256": "b34cf6922812f7d22d6b230039a4ff29aceda4664770926422e9a254172dbb12",
+   "size": 565300
+  },
+  {
+   "path": "mons/catalunya/territori/b_84_52_4.png",
+   "sha256": "1f5880ebc9b7048deab7b2575ea6ab14e2dba0166f2086c4d40da51c5fbd601c",
+   "size": 509964
+  },
+  {
+   "path": "mons/catalunya/territori/b_88_48_8.png",
+   "sha256": "904a00f85b1c88bc1342f1e15ba9ea8a4f1e4afaa22d68383ae879f7a340dc44",
+   "size": 1309208
+  },
+  {
+   "path": "mons/catalunya/territori/b_88_56_8.png",
+   "sha256": "da4458335a664da4ee978b4b717844a7b0960e7ee3c8bec577613b2e990d87bf",
+   "size": 1173952
+  },
+  {
+   "path": "mons/catalunya/territori/b_88_64_8.png",
+   "sha256": "9eea100191e8a7d8363216669a510fbf5f559457b35b95ac12a5f25ae0e9a2a5",
+   "size": 574519
+  },
+  {
+   "path": "mons/catalunya/territori/b_88_72_8.png",
+   "sha256": "2e302e2900e985bbe8190e9eebf7859a18b800fcf25756051c2275cd106de0b4",
+   "size": 540711
+  },
+  {
+   "path": "mons/catalunya/territori/b_88_80_8.png",
+   "sha256": "4eda463713120bcb8171cbeaff009afa4aba075c867a3a205d4b26c36c1df3cf",
+   "size": 700556
+  },
+  {
+   "path": "mons/catalunya/territori/b_88_88_8.png",
+   "sha256": "2a839fc36eaa5b31ffeb0f7d57956f21b1ce34123246f2d4fcd9a15e1611e073",
+   "size": 390078
+  },
+  {
+   "path": "mons/catalunya/territori/b_96_48_8.png",
+   "sha256": "ae01aa676f1bc4b0e2091ac4d577fcba88b21b7a1b5fdee43eb8ba12b7406637",
+   "size": 285569
+  },
+  {
+   "path": "mons/catalunya/territori/b_96_56_8.png",
+   "sha256": "dc887457e3db7633cd452d9fdc693b9b84f8810c1dfb748a32a32ef8e0a467b2",
+   "size": 1192407
+  },
+  {
+   "path": "mons/catalunya/territori/b_96_64_8.png",
+   "sha256": "76a7cc204abb6af183a00b450f628f8d2e6851ef0b5e116111e9f496cdb8e818",
+   "size": 679040
+  },
+  {
+   "path": "mons/catalunya/territori/b_96_72_8.png",
+   "sha256": "02ec56c98d60671484c2f31f8eb87cbfd810932900771e1705df292314393944",
+   "size": 617563
+  },
+  {
+   "path": "mons/catalunya/territori/b_96_80_8.png",
+   "sha256": "5f6357bac78c26cedcd513b54c755f165c950d6f2b4607df2dbfe38990c06090",
+   "size": 592962
+  },
+  {
+   "path": "mons/catalunya/territori/b_96_88_8.png",
+   "sha256": "88dc3894770e279709c4f482a4857dbc26b7ff0499b5c1f7ced0d65f791a9c85",
+   "size": 374708
+  },
+  {
+   "path": "mons/catalunya/territori/b_96_96_16.png",
+   "sha256": "c79d0aeda3587c7acd30dc6374f5a5b21f8332fab0961c4691fe82bece1c5cc3",
+   "size": 190267
+  },
+  {
+   "path": "mons/catalunya/territori/index.json",
+   "sha256": "e8aabcf4c9f063f2a294e2a79912ae392eebf56863678eb2fc84851dfc99e19d",
+   "size": 3543
   },
   {
    "path": "mons/sant-pol-de-mar/arbres.png",
