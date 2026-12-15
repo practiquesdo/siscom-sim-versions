@@ -97,6 +97,10 @@ app.whenReady().then(async () => {
   ipcMain.handle('net:fetch', (_e, url, opts) => netFetch(String(url), opts || {}));
   ipcMain.handle('upd:state', () => updater.state);
   ipcMain.on('upd:restart', () => { app.relaunch(); app.exit(0); });
+  // Sortir del programa i pantalla completa de la finestra (Esc no en surt, com als jocs)
+  ipcMain.on('app:quit', () => app.quit());
+  ipcMain.on('win:fullscreen', (_e, on) => { if (win) win.setFullScreen(!!on); });
+  ipcMain.on('win:isfullscreen', (e) => { e.returnValue = !!win?.isFullScreen(); });
   // IA de conversa local (llama.cpp): estat, preparar (baixa el que falti i l'engega)
   ia = new IaLocal(app.getPath('userData'), (st) => win?.webContents.send('ia:state', st));
   ipcMain.handle('ia:state', () => ia.status());

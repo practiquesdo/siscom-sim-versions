@@ -12,6 +12,11 @@ contextBridge.exposeInMainWorld('siscomDesktop', {
   /** Estat de l'actualització: { state: 'al-dia'|'baixant'|'llesta'|'error', version, progress } */
   updateState: () => ipcRenderer.invoke('upd:state'),
   restart: () => ipcRenderer.send('upd:restart'),
+  /** Tancar el programa (menú d'inici › Sortir). */
+  quit: () => ipcRenderer.send('app:quit'),
+  /** Pantalla completa de la finestra (Configuració › Gràfics). */
+  setFullScreen: (on) => ipcRenderer.send('win:fullscreen', !!on),
+  isFullScreen: () => ipcRenderer.sendSync('win:isfullscreen'),
   /** IA de conversa al mateix ordinador (llama.cpp): { estat: 'res'|'baixant'|'apagat'|'engegant'|'llest'|'error', what, loaded, total, msg, port, model, ram } */
   ia: {
     state: () => ipcRenderer.invoke('ia:state'),
