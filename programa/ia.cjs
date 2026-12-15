@@ -116,10 +116,16 @@ class IaLocal {
   }
   async baixaMotor() {
     this.set({ estat: 'baixant', what: 'motor', loaded: 0, total: 0, msg: '' });
-    const rel = await getJson('https://api.github.com/repos/ggml-org/llama.cpp/releases/latest');
+    // llama.cpp publica versions sovint i cada paquet hi arriba al cap d'una estona: la més nova pot no
+    // portar encara el del Mac. Agafem la primera de les recents que el tingui.
+    const rels = await getJson('https://api.github.com/repos/ggml-org/llama.cpp/releases?per_page=20');
     const pat = assetPattern();
-    const a = (rel.assets || []).find((x) => pat.test(x.name));
-    if (!a) throw new Error(`No hi ha el motor per a aquest ordinador (${process.platform} ${process.arch})`);
+    let a = null;
+    for (const rel of Array.isArray(rels) ? rels : []) {
+      a = (rel.assets || []).find((x) => pat.test(x.name) && (!x.state || x.state === 'uploaded'));
+      if (a) break;
+    }
+    if (!a) throw new Error(Array.isArray(rels) ? `No hi ha el motor per a aquest ordinador (${process.platform} ${process.arch})` : 'GitHub no respon ara mateix; torna-ho a provar d\'aquí a una estona');
     const file = path.join(this.dir, a.name);
     await download(a.browser_download_url, file, (loaded, total) => this.set({ loaded, total }));
     const bin = path.join(this.dir, 'bin');
