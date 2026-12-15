@@ -1,10 +1,10 @@
 {
- "version": "2026-12-15.0253-cb69524",
+ "version": "2026-12-15.0348-5ec22b9",
  "files": [
   {
    "path": "index.html",
-   "sha256": "323e505edb5139cfd4e249660a59bbec6f11c6a2fa84c3cc46d4d8db73fd9721",
-   "size": 17495628
+   "sha256": "90e933227436e9bc314697e47de09bbdf1293bf793f537b12e51da50cb5f99d9",
+   "size": 19084465
   },
   {
    "path": "inici/adr.jpg",
@@ -30,6 +30,16 @@
    "path": "inici/tunel.jpg",
    "sha256": "25ab40253e82561a07f186f1928f234f90151db3de0aa28d3fefabaa2c82ce51",
    "size": 97705
+  },
+  {
+   "path": "motor/ort-jsep.js",
+   "sha256": "08fb86ec433c78bfb032c5d84a68b8e8e5a8d81268fa39e24314179a5767a5b9",
+   "size": 44484
+  },
+  {
+   "path": "motor/ort-wasm-simd-threaded.jsep.wasm",
+   "sha256": "c46655e8a94afc45338d4cb2b840475f88e5012d524509916e505079c00bfa39",
+   "size": 21596019
   },
   {
    "path": "musica/inici-1.mp3",

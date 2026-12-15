@@ -19,7 +19,8 @@ let updater = null;
 let contentDir = BUNDLED;
 let win = null;
 
-const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg', '.wav': 'audio/wav', '.wasm': 'application/wasm', '.glb': 'model/gltf-binary', '.bin': 'application/octet-stream', '.pak': 'application/octet-stream' };
+const PORT = 47820;
+const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.mp3': 'audio/mpeg', '.ogg': 'audio/ogg', '.wav': 'audio/wav', '.wasm': 'application/wasm', '.glb': 'model/gltf-binary', '.bin': 'application/octet-stream', '.pak': 'application/octet-stream', '.mjs': 'text/javascript', '.onnx': 'application/octet-stream' };
 
 function serve(dir) {
   return new Promise((res) => {
@@ -35,7 +36,10 @@ function serve(dir) {
         fs.createReadStream(f).pipe(r);
       });
     });
-    s.listen(0, '127.0.0.1', () => res(s.address().port));
+    // Sempre el mateix port: la pàgina és el mateix origen cada vegada i es conserven la configuració, la clau
+    // de Claude, els escenaris i els models de veu baixats. Si està ocupat, un de lliure (aquella vegada no hi seran)
+    s.once('error', () => s.listen(0, '127.0.0.1', () => res(s.address().port)));
+    s.listen(PORT, '127.0.0.1', () => res(s.address().port));
   });
 }
 
