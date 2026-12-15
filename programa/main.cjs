@@ -52,7 +52,9 @@ function netFetch(url, opts = {}, redirects = 5) {
     try { u = new URL(url); } catch { return rej(new Error('Adreça no vàlida')); }
     if (u.protocol !== 'https:') return rej(new Error('Només https'));
     const headers = { 'user-agent': 'SISCOMSim/1.0 (formacio)', ...(opts.headers || {}) };
-    const req = https.get(u, { headers, timeout: Math.min(Number(opts.timeoutMs) || 30000, 120000) }, (r) => {
+    // POST per a les API d'IA en línia (DeepSeek), que no deixen parlar-hi des de la pàgina (CORS)
+    const method = opts.method === 'POST' ? 'POST' : 'GET';
+    const req = https.request(u, { method, headers, timeout: Math.min(Number(opts.timeoutMs) || 30000, 120000) }, (r) => {
       if ([301, 302, 303, 307, 308].includes(r.statusCode) && r.headers.location && redirects > 0) { r.resume(); return res(netFetch(new URL(r.headers.location, u).toString(), opts, redirects - 1)); }
       const parts = []; let n = 0;
       r.on('data', (c) => { n += c.length; if (n > 300 * 1024 * 1024) req.destroy(new Error('Massa gran')); else parts.push(c); });
@@ -61,6 +63,7 @@ function netFetch(url, opts = {}, redirects = 5) {
     });
     req.on('timeout', () => req.destroy(new Error('Temps esgotat')));
     req.on('error', rej);
+    req.end(method === 'POST' && typeof opts.body === 'string' ? opts.body : undefined);
   });
 }
 
