@@ -1,10 +1,10 @@
 {
- "version": "2026-12-15.2343-4d0304a",
+ "version": "2026-12-15.2356-c7129c0",
  "files": [
   {
    "path": "index.html",
-   "sha256": "5f53ec0c5a082d00c49067582e1098395885ed465911c076a98da17ece6eadb6",
-   "size": 19485732
+   "sha256": "3b8e915dc23d04bedeec1371036fb4283d9e19cf453ece80676b58c488f1e67c",
+   "size": 19494069
   },
   {
    "path": "inici/adr.jpg",
@@ -147,9 +147,19 @@
    "size": 722664
   },
   {
+   "path": "persones/avi__zones.png",
+   "sha256": "ca8e234e4e7e34b8b7b2b18c44a4f3ff837dc3cd1755b9f3b3bba5e7e4acbc70",
+   "size": 118663
+  },
+  {
    "path": "persones/avia.wasm",
    "sha256": "65ab886781f31c7b5145a87a2bef71298a30b32a8aedbd38dda1ed09dc447ab2",
    "size": 665496
+  },
+  {
+   "path": "persones/avia__zones.png",
+   "sha256": "32f22b4d404c6f094c3da57521136b253494321a8fadadf788cce3fc6aff001e",
+   "size": 93753
   },
   {
    "path": "persones/bomber.wasm",
@@ -167,6 +177,11 @@
    "size": 183809
   },
   {
+   "path": "persones/bomber__zones.png",
+   "sha256": "a7163d9e6214820f25cc24d3b03e7d66c3eaff442b68daaa478583dc227584ec",
+   "size": 10923
+  },
+  {
    "path": "persones/bombera.wasm",
    "sha256": "30590fac0b0a0c51e33b07fca4493bd28f2c2257612730315466586a382662e9",
    "size": 802144
@@ -182,6 +197,11 @@
    "size": 180473
   },
   {
+   "path": "persones/bombera__zones.png",
+   "sha256": "54e844a650b46086c3f76c1a8706fb30e8e9697a0665f90fc3728894cd108e7c",
+   "size": 9283
+  },
+  {
    "path": "persones/dona.wasm",
    "sha256": "7e6fb96ea65662b19d6a464fa629e5fbf02ce209a0d88d96acd16d3bfa53a239",
    "size": 705040
@@ -190,6 +210,11 @@
    "path": "persones/dona__aquatic.jpg",
    "sha256": "57d8915376546c23785c76373542535dd842af1471de548e0890463fa0ea9c0e",
    "size": 159584
+  },
+  {
+   "path": "persones/dona__zones.png",
+   "sha256": "dbf5dbb7391825d030cf4d9e4713e242a6693e18a91f07c3dd9e61e4d85e9b34",
+   "size": 118213
   },
   {
    "path": "persones/home.wasm",
@@ -202,14 +227,29 @@
    "size": 150159
   },
   {
+   "path": "persones/home__zones.png",
+   "sha256": "b09f57fba698d3c691fa3f7483fe4dd79fb33718d9852897fe0558d30d84c031",
+   "size": 119907
+  },
+  {
    "path": "persones/nen.wasm",
    "sha256": "49f292dfbaa31304480c261a9d63b23d6e48bf2105d6140623eb5b7dc9f34b51",
    "size": 750376
   },
   {
+   "path": "persones/nen__zones.png",
+   "sha256": "19825fb4e571eab774c5907b12415dc732925166d89b6c269d71a99c6168342f",
+   "size": 132904
+  },
+  {
    "path": "persones/nena.wasm",
    "sha256": "124dffef401df8113cec8fbc731b1c9e166ee6eacd47e131fbbe14e066333295",
    "size": 710452
+  },
+  {
+   "path": "persones/nena__zones.png",
+   "sha256": "f7550ba7b50a2be34d5d034ed7c7093920df73662d47ee884e38530a065a2e6e",
+   "size": 118083
   },
   {
    "path": "persones/policia-dona.wasm",
@@ -237,6 +277,11 @@
    "size": 104503
   },
   {
+   "path": "persones/policia-dona__zones.png",
+   "sha256": "92bab87b838d0ecde01400a425a96f8961a05f0f0473d92848ee2cac1a897077",
+   "size": 45308
+  },
+  {
    "path": "persones/policia.wasm",
    "sha256": "e6b063c307ea78c022ab0aa589b0d5a404a99ff55ab0a87889f5b706dd5d0ef6",
    "size": 656112
@@ -260,6 +305,11 @@
    "path": "persones/policia__policia-nacional.jpg",
    "sha256": "bc767196684c91622a69e13eff8f61729c838424cf7b09bdb7c33898beef3201",
    "size": 97901
+  },
+  {
+   "path": "persones/policia__zones.png",
+   "sha256": "0c4723ded138de44a80662ccd17022019ceb45a0198a39e088fa6fea9cfbf3c5",
+   "size": 40792
   },
   {
    "path": "persones/sanitari.wasm",
@@ -287,6 +337,11 @@
    "size": 146623
   },
   {
+   "path": "persones/sanitari__zones.png",
+   "sha256": "c963bd60030d1d677df9a9a90071b7bd8b77f91b9722419b277e885c871b59d3",
+   "size": 42071
+  },
+  {
    "path": "persones/sanitaria.wasm",
    "sha256": "8eee229f31789e562cd2efa1b99cb741e10d60b79a398f6d5724a0dfd562bf0e",
    "size": 724224
@@ -310,6 +365,11 @@
    "path": "persones/sanitaria__proteccio-civil.jpg",
    "sha256": "436ed52939e4a180752a07b81df457376e051af16bff4323025f563a5020ed02",
    "size": 161197
+  },
+  {
+   "path": "persones/sanitaria__zones.png",
+   "sha256": "b753ecba32f23563ae467964228f3aaa8c2b290f2a584bae1445b161997d62a2",
+   "size": 55478
   },
   {
    "path": "m3d/miniatures.json",
