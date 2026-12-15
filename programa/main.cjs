@@ -13,6 +13,8 @@ const fs = require('fs');
 const path = require('path');
 const hub = require('./hub.cjs');
 const { Updater } = require('./updater.cjs');
+const { IaLocal } = require('./ia.cjs');
+let ia = null;
 
 const BUNDLED = app.isPackaged ? path.join(process.resourcesPath, 'app') : path.join(__dirname, 'app');
 let updater = null;
@@ -95,10 +97,16 @@ app.whenReady().then(async () => {
   ipcMain.handle('net:fetch', (_e, url, opts) => netFetch(String(url), opts || {}));
   ipcMain.handle('upd:state', () => updater.state);
   ipcMain.on('upd:restart', () => { app.relaunch(); app.exit(0); });
+  // IA de conversa local (llama.cpp): estat, preparar (baixa el que falti i l'engega)
+  ia = new IaLocal(app.getPath('userData'), (st) => win?.webContents.send('ia:state', st));
+  ipcMain.handle('ia:state', () => ia.status());
+  ipcMain.handle('ia:prepara', () => ia.prepara());
+  if (ia.installed()) void ia.prepara();
   await createWindow();
   // Comprova si hi ha una versió nova (en segon pla, i cada 10 minuts); la pàgina reinicia sola si ets a l'inici
   updater.start((v) => win?.webContents.send('upd:ready', v));
 });
 
-app.on('window-all-closed', async () => { await hub.stop(); app.quit(); });
+app.on('window-all-closed', async () => { ia?.stop(); await hub.stop(); app.quit(); });
+app.on('before-quit', () => ia?.stop());
 app.on('activate', () => { if (!BrowserWindow.getAllWindows().length && updater) void createWindow(); });

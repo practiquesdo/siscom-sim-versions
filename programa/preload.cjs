@@ -12,4 +12,10 @@ contextBridge.exposeInMainWorld('siscomDesktop', {
   /** Estat de l'actualització: { state: 'al-dia'|'baixant'|'llesta'|'error', version, progress } */
   updateState: () => ipcRenderer.invoke('upd:state'),
   restart: () => ipcRenderer.send('upd:restart'),
+  /** IA de conversa al mateix ordinador (llama.cpp): { estat: 'res'|'baixant'|'apagat'|'engegant'|'llest'|'error', what, loaded, total, msg, port, model, ram } */
+  ia: {
+    state: () => ipcRenderer.invoke('ia:state'),
+    prepara: () => ipcRenderer.invoke('ia:prepara'),
+    onState: (cb) => { const f = (_e, s) => cb(s); ipcRenderer.on('ia:state', f); return () => ipcRenderer.removeListener('ia:state', f); },
+  },
 });

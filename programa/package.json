@@ -29,6 +29,7 @@
       "preload.cjs",
       "hub.cjs",
       "updater.cjs",
+      "ia.cjs",
       "node_modules/**/*",
       "package.json"
     ],
