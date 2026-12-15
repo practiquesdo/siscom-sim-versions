@@ -91,8 +91,8 @@ app.whenReady().then(async () => {
   ipcMain.handle('upd:state', () => updater.state);
   ipcMain.on('upd:restart', () => { app.relaunch(); app.exit(0); });
   await createWindow();
-  // Comprova si hi ha una versió nova (en segon pla; s'aplica en tornar a obrir)
-  setTimeout(() => void updater.check((v) => win?.webContents.send('upd:ready', v)), 4000);
+  // Comprova si hi ha una versió nova (en segon pla, i cada 10 minuts); la pàgina reinicia sola si ets a l'inici
+  updater.start((v) => win?.webContents.send('upd:ready', v));
 });
 
 app.on('window-all-closed', async () => { await hub.stop(); app.quit(); });

@@ -9,12 +9,34 @@ const path = require('path');
 const crypto = require('crypto');
 const https = require('https');
 
-const BASE = process.env.SISCOM_UPDATE_BASE || 'https://raw.githubusercontent.com/practiquesdo/siscom-sim-versions/main/';
+const REPO = 'practiquesdo/siscom-sim-versions';
+const BASE = process.env.SISCOM_UPDATE_BASE || `https://raw.githubusercontent.com/${REPO}/main/`;
 
-function get(url, max = 200 * 1024 * 1024, redirects = 4) {
+/**
+ * Adreça de la versió publicada, fixada a la darrera revisió del repositori. raw.githubusercontent.com guarda
+ * cada fitxer uns minuts a la memòria cau: just després de publicar, «main» pot donar el versio.json vell amb
+ * un index.html nou (o al revés) i la baixada fallava («fitxer malmès») fins a la propera vegada. Amb la
+ * revisió concreta, tots els fitxers són de la mateixa versió.
+ */
+async function pinnedBase() {
+  if (process.env.SISCOM_UPDATE_BASE) return BASE;
+  // La revisió de main es llegeix com ho fa git (sense el límit de consultes de l'API de GitHub)
+  try {
+    const refs = String(await get(`https://github.com/${REPO}.git/info/refs?service=git-upload-pack`, 1024 * 1024));
+    const m = refs.match(/([0-9a-f]{40}) refs\/heads\/main/);
+    if (m) return `https://raw.githubusercontent.com/${REPO}/${m[1]}/`;
+  } catch { /* es prova amb l'API */ }
+  try {
+    const sha = String(await get(`https://api.github.com/repos/${REPO}/commits/main`, 4096, 4, { accept: 'application/vnd.github.sha' })).trim();
+    if (/^[0-9a-f]{40}$/.test(sha)) return `https://raw.githubusercontent.com/${REPO}/${sha}/`;
+  } catch { /* sense API: es fa servir main */ }
+  return BASE;
+}
+
+function get(url, max = 200 * 1024 * 1024, redirects = 4, extra = {}) {
   return new Promise((res, rej) => {
-    const req = https.get(url, { headers: { 'user-agent': 'SISCOMSim/1.0 (formacio)' }, timeout: 30000 }, (r) => {
-      if ([301, 302, 303, 307, 308].includes(r.statusCode) && r.headers.location && redirects > 0) { r.resume(); return res(get(new URL(r.headers.location, url).toString(), max, redirects - 1)); }
+    const req = https.get(url, { headers: { 'user-agent': 'SISCOMSim/1.0 (formacio)', ...extra }, timeout: 60000 }, (r) => {
+      if ([301, 302, 303, 307, 308].includes(r.statusCode) && r.headers.location && redirects > 0) { r.resume(); return res(get(new URL(r.headers.location, url).toString(), max, redirects - 1, extra)); }
       if (r.statusCode !== 200) { r.resume(); return rej(new Error(`HTTP ${r.statusCode}`)); }
       const parts = []; let n = 0;
       r.on('data', (c) => { n += c.length; if (n > max) { req.destroy(); rej(new Error('massa gran')); } else parts.push(c); });
@@ -42,18 +64,33 @@ class Updater {
     const b = readJson(path.join(this.bundled, 'versio.json'));
     return { dir: this.bundled, version: b ? b.version : '' };
   }
+  /** Comprova ara i, mentre el programa és obert, cada 10 minuts (si falla, ho torna a provar al cap de 2). */
+  start(onReady) {
+    const run = async () => {
+      if (this.busy) return;
+      this.busy = true;
+      try { await this.check(onReady); } finally { this.busy = false; }
+      clearTimeout(this.timer);
+      this.timer = setTimeout(run, this.state.state === 'error' || this.state.state === 'sense-connexio' ? 2 * 60000 : 10 * 60000);
+    };
+    this.timer = setTimeout(run, 3000);
+  }
   async check(onReady) {
     const cur = this.current();
+    if (this.state.state === 'llesta') return; // ja n'hi ha una a punt: s'aplica en reiniciar
     this.state.version = cur.version;
     let remote;
-    try { remote = JSON.parse(String(await get(BASE + 'versio.json', 4 * 1024 * 1024))); } catch (e) { this.state = { ...this.state, state: 'sense-connexio' }; return; }
-    if (!remote || !remote.version || !Array.isArray(remote.files) || remote.version === cur.version) return;
+    const base = await pinnedBase();
+    try { remote = JSON.parse(String(await get(base + 'versio.json', 4 * 1024 * 1024))); } catch (e) { this.state = { ...this.state, state: 'sense-connexio' }; return; }
+    if (!remote || !remote.version || !Array.isArray(remote.files) || remote.version === cur.version) { this.state = { state: 'al-dia', version: cur.version, progress: 0 }; return; }
     const dir = `v-${String(remote.version).replace(/[^\w.-]/g, '_')}`;
     const out = path.join(this.root, dir);
     this.state = { state: 'baixant', version: remote.version, progress: 0 };
     try {
       let done = 0;
-      for (const f of remote.files) {
+      // Quatre fitxers alhora
+      const queue = remote.files.slice();
+      const one = async (f) => {
         const rel = String(f.path).replace(/\\/g, '/');
         if (rel.includes('..') || path.isAbsolute(rel)) throw new Error('camí no vàlid');
         const dst = path.join(out, rel);
@@ -64,13 +101,14 @@ class Updater {
         if (fs.existsSync(dst)) { const b = fs.readFileSync(dst); if (sha(b) === f.sha256) buf = b; }
         if (!buf && fs.existsSync(have)) { const b = fs.readFileSync(have); if (sha(b) === f.sha256) buf = b; }
         if (!buf) {
-          buf = await get(BASE + 'app/' + rel.split('/').map(encodeURIComponent).join('/'));
+          buf = await get(base + 'app/' + rel.split('/').map(encodeURIComponent).join('/'));
           if (sha(buf) !== f.sha256) throw new Error(`fitxer malmès: ${rel}`);
         }
         fs.writeFileSync(dst, buf);
         done++;
         this.state.progress = done / remote.files.length;
-      }
+      };
+      await Promise.all([0, 1, 2, 3].map(async () => { while (queue.length) await one(queue.shift()); }));
       fs.writeFileSync(path.join(out, 'versio.json'), JSON.stringify({ version: remote.version }));
       fs.writeFileSync(path.join(this.root, 'actual.json'), JSON.stringify({ dir, version: remote.version }));
       this.state = { state: 'llesta', version: remote.version, progress: 1 };
