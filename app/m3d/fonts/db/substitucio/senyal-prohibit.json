@@ -1,0 +1,11 @@
+{
+  "cos": "Trànsit",
+  "element": "Senyal de prohibició",
+  "id": "senyal-prohibit",
+  "nota": "",
+  "nou": "mn-quaternius_Sign_NoParking",
+  "nouNom": "Senyal prohibit aparcar",
+  "t": 1796398589522,
+  "tipus": "senyal",
+  "tria": "nou"
+}

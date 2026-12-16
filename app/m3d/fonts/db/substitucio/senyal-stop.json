@@ -1,0 +1,11 @@
+{
+  "cos": "Trànsit",
+  "element": "Senyal de STOP",
+  "id": "senyal-stop",
+  "nota": "",
+  "nou": "mn-quaternius_Sign_Stop",
+  "nouNom": "Senyal STOP",
+  "t": 1796398571910,
+  "tipus": "senyal",
+  "tria": "nou"
+}
