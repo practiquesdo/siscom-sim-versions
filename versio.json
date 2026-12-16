@@ -1,10 +1,10 @@
 {
- "version": "2026-12-16.1128-3939e80",
+ "version": "2026-12-16.1135-01ccd97",
  "files": [
   {
    "path": "index.html",
-   "sha256": "d85f94b2cb913c7401ec3d1086b86d759f59be8cf0a98e717e3c6ac39b32d34c",
-   "size": 18325827
+   "sha256": "ad5c0751eefa96209eafb9cfd779ac430829d3be398fd96d173440da8e2c0a9c",
+   "size": 18107103
   },
   {
    "path": "inici/adr.jpg",
@@ -375,31 +375,6 @@
    "path": "persones/sanitaria__zones.png",
    "sha256": "b753ecba32f23563ae467964228f3aaa8c2b290f2a584bae1445b161997d62a2",
    "size": 55478
-  },
-  {
-   "path": "m3d/miniatures.json",
-   "sha256": "12aba7b1c1aaad44761e3ba3278e615cf6a84ee2c2717dc9a4286452ab9232b0",
-   "size": 766188
-  },
-  {
-   "path": "m3d/p0.wasm",
-   "sha256": "862535033016e816579c931c25c5b22534548c216abfa7535e460eb50596fe6d",
-   "size": 13684324
-  },
-  {
-   "path": "m3d/p1.wasm",
-   "sha256": "52a7bb0380c4a08837f60f473f5a4e634672613d932a5d5865688526f105e3dc",
-   "size": 13986104
-  },
-  {
-   "path": "m3d/p2.wasm",
-   "sha256": "de0c238b34229f2210bdc54b60885c2ba947259dca110cdc8de38f971ecb6055",
-   "size": 13704236
-  },
-  {
-   "path": "m3d/p3.wasm",
-   "sha256": "588e4906c1263730346c263d396f5524c13f08a2efaed7c4259d06e9ae628fb5",
-   "size": 4669212
   },
   {
    "path": "mons/catalunya/llocs.json",
