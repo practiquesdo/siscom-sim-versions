@@ -1,40 +1,40 @@
 {
- "version": "2026-12-16.1110-a4f97b3",
+ "version": "2026-12-16.1118-3cdf7f6",
  "files": [
   {
    "path": "index.html",
-   "sha256": "8559e9ac6a9a010b657a12b142ccefc2436a6fa83202dc16b5d7628b259a6c08",
-   "size": 18316157
+   "sha256": "298ecb6508e7babaf7c87622e5392b60d3436eb208438ad97963c8154527f137",
+   "size": 18324087
   },
   {
    "path": "inici/adr.jpg",
-   "sha256": "d057a26d57bb7db8a7495646bc73b2f912ebc02516743fb32e0b087a632a46d8",
-   "size": 237571
+   "sha256": "af0bb97dcec8f3dfed41c3cf78af9946d61d4107310a1b00ee20928382bbf048",
+   "size": 244762
   },
   {
    "path": "inici/bulldozer.jpg",
-   "sha256": "3fe592dda3a001dc38a39e19f10cc0409b7a9c0e9594b114e7a52f60dbb57022",
-   "size": 406946
+   "sha256": "8da04c86bea7f5146900111a7c2f4ffaa3b1ea014ad08b4fc33b7e87d2ece016",
+   "size": 407072
   },
   {
    "path": "inici/cca.jpg",
-   "sha256": "52ead01e1033cd69ce42ba5b22a2d326c0be959728e45a418b5683a2b5ce133b",
-   "size": 141544
+   "sha256": "ac8a99fab127fa4a52267b0bbcf36da5c97f912932b9c65e35341c94eb26e866",
+   "size": 136295
   },
   {
    "path": "inici/era.jpg",
-   "sha256": "1ae254d91d39e77ba2f91a1fa3b5523053fedc102db1902f9c801a4e1a774880",
-   "size": 280869
+   "sha256": "a4a4247c853e5795ad2d751099d7e4cb5736d7afa17aaa3d69f132398fd9bebd",
+   "size": 279893
   },
   {
    "path": "inici/foc.jpg",
-   "sha256": "8e2d6e7e72d706ce8f5d603406879226fe198aa7ba71c1ee30a55b935971c71a",
-   "size": 391063
+   "sha256": "b26d67391f726eef4c0055601b5e928b6134e1e501519d45ae0fd7e5d9a74e7d",
+   "size": 391378
   },
   {
    "path": "inici/tunel.jpg",
-   "sha256": "98aa80a4084b99544327f7e05972eecb8fc5edbc9e57d513ff324bc02505deba",
-   "size": 104456
+   "sha256": "3b59ad92ef1629b0cf819ebcaf1e6254ecfce9bf8c0caef67ac893e250c0062a",
+   "size": 96994
   },
   {
    "path": "motor/ort-jsep.js",
