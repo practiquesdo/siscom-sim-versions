@@ -1,0 +1,11 @@
+{
+  "cos": "Vehicles civils",
+  "element": "Camió",
+  "id": "civil-camio",
+  "nota": "es diu tractora. la tercera opció també la vull conservar. com a veicle nou.",
+  "nou": "mn-rgsdev_truck",
+  "nouNom": "Camió",
+  "t": 1796396234093,
+  "tipus": "camio",
+  "tria": "nou"
+}

@@ -1,35 +1,4600 @@
 {
- "version": "2026-12-16.0055-6dcffc9",
+ "version": "2026-12-16.0236-a5fddbe",
  "files": [
   {
    "path": "index.html",
-   "sha256": "de277d213faca335e882db60accac8f475456baa6e0a1d625d2db4786b9a67ad",
-   "size": 18816027
+   "sha256": "ef0dd3d411089504c0c667898d7017c9440fe3024f0e42d40e533ad2eaeab5e1",
+   "size": 18816464
   },
   {
    "path": "inici/adr.jpg",
-   "sha256": "d72a04019cefd142ed3d3459fc71aeb31261f548481171ddae993de2e31d4bf6",
-   "size": 145624
+   "sha256": "d057a26d57bb7db8a7495646bc73b2f912ebc02516743fb32e0b087a632a46d8",
+   "size": 237571
   },
   {
    "path": "inici/bulldozer.jpg",
-   "sha256": "04128355457895e7b479b923aa1708f309b578cbf04c63c9af67cb0adf5f1a18",
-   "size": 259616
+   "sha256": "3fe592dda3a001dc38a39e19f10cc0409b7a9c0e9594b114e7a52f60dbb57022",
+   "size": 406946
+  },
+  {
+   "path": "inici/cca.jpg",
+   "sha256": "52ead01e1033cd69ce42ba5b22a2d326c0be959728e45a418b5683a2b5ce133b",
+   "size": 141544
   },
   {
    "path": "inici/era.jpg",
-   "sha256": "77698c24688d25ea8b3b0a5f2c1282070e3891ad90605ee152eda6dde3c98ef3",
-   "size": 190838
+   "sha256": "1ae254d91d39e77ba2f91a1fa3b5523053fedc102db1902f9c801a4e1a774880",
+   "size": 280869
   },
   {
    "path": "inici/foc.jpg",
-   "sha256": "1b27eda2ee222a6602ed258fb02f2f35097e7a87ac273e8c0465915d10e03c2a",
-   "size": 160311
+   "sha256": "8e2d6e7e72d706ce8f5d603406879226fe198aa7ba71c1ee30a55b935971c71a",
+   "size": 391063
   },
   {
    "path": "inici/tunel.jpg",
-   "sha256": "25ab40253e82561a07f186f1928f234f90151db3de0aa28d3fefabaa2c82ce51",
-   "size": 97705
+   "sha256": "98aa80a4084b99544327f7e05972eecb8fc5edbc9e57d513ff324bc02505deba",
+   "size": 104456
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-ArmChair_01.json",
+   "sha256": "9976ac5afda81b711101b6653d3d5336845fad037dd0e8201034ff9b8836a171",
+   "size": 171
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-Barrel_01.json",
+   "sha256": "e317a9b942e1bf28a99b3a57580c70540ee73f6cd3e8a56881086c5fed36fe6e",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-Barrel_02.json",
+   "sha256": "ba7aa9870fb800f2ced9a023b406d2c751db80b5b21d059c3bab0608f2d5aa85",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-CoffeeTable_01.json",
+   "sha256": "13a19ce2d686bd59358cef00627ec4386a35d644ca987109e11b7a3e01e4e41f",
+   "size": 175
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-Drill_01.json",
+   "sha256": "4d2d7c666db017aceee59190734516d989ff3d216898855078a4f8bfaeb4ae8e",
+   "size": 168
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-Megaphone_01.json",
+   "sha256": "b5af379b6ee9c5345e606e1d187f3ff9f06477a407cadb16b2d1c98ab8329feb",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-SchoolChair_01.json",
+   "sha256": "2a9683a8e70c7ef4ef2e116cc520d0980453da65af5c60465e870fde7374dc67",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-SchoolDesk_01.json",
+   "sha256": "266d5639ca3d2de656004906c3b5c1ca43976da3f67dc5cd877dde05b3f43b85",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-Shelf_01.json",
+   "sha256": "34ac0b74de08b37f7536455e5701e66f8c7706a07a2201af4a3978c150fbaca2",
+   "size": 171
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-Sofa_01.json",
+   "sha256": "7db92f3c4ce79dbb03d1344a3701f56315fc0008fce1cfecf0bbfc00ad4c0bb7",
+   "size": 168
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-Television_01.json",
+   "sha256": "315263d06e996ed93d87b99afa7fb0c0ff6383f38299c3d3c5fbb44063e80bef",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-WetFloorSign_01.json",
+   "sha256": "84f3f48f3f819fcd24caca610491d25c23e2398d981c13f15f68e00c6598e0c1",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-WoodenTable_01.json",
+   "sha256": "77f3024b6c801ae1acdf7d3aa361f901549449a50387acaed7e39a4712994eae",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-bark_debris_01.json",
+   "sha256": "5098c6eaa990ee49e9fa4dc2eb4516ea15e0ada74d9490a60501ec08119a6ce4",
+   "size": 251
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-barrel_03.json",
+   "sha256": "e49e1ceda7d7dd639beb93270071c6a3198ea5ed45f76537e0fbaa77922b6b80",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-binoculars.json",
+   "sha256": "cb592c1a10dfd65b606b87a1636fcf5093f4e622e0a539ea40cae2d03a8e6e09",
+   "size": 190
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-bleach_bottle.json",
+   "sha256": "264bdbb4a3b3ef312e290c909b6ff558195528d0b5e2681ea0f3a9024eaf93e1",
+   "size": 178
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-bolt_cutters_01.json",
+   "sha256": "16c61bce05a4d62587b4230ad70a2878c5bd720ebdf070f405cd263be2954857",
+   "size": 175
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-bomber_bomber.json",
+   "sha256": "016cc1d1bf73bf7ed96ddd4cf590276178aeb1838f2ddebc10b11c5cc2cab3df",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-bomber_caporal.json",
+   "sha256": "50726452aa6bafc0bd7fd38f6890fb8fd9334c55d3c69ddfdab9abca6bb6a62e",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-bomber_gem.json",
+   "sha256": "f6acc076fc171022ba7ed50c14470ec0a5e5b1dcdba91815f4e78a4c2823bd1f",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-bomber_oficial.json",
+   "sha256": "5e8f619560816222d2c6d77953fc266d46709fdbe63683c01f6b1c363d9cf0fe",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-bomber_sergent.json",
+   "sha256": "acdc93128a4449286a26e9a0e7afbebb691bed5556544bc97c4a9192d8b31615",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-boulder_01.json",
+   "sha256": "6ba0a9df12d3b1c3e280358464d0ee0b119cd505e698cddd75b7a80ccebdaee2",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-can_rusted.json",
+   "sha256": "2a0f20f83e5682c802f05e1ff0bec41b6ea088c893f354eaf0089190c25b62c3",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-cardboard_box_01.json",
+   "sha256": "b046865c9bc9374dbe52da06c7fb7cd7f9539c757abce1e5e68db775a02c15e6",
+   "size": 190
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-ceiling_fan.json",
+   "sha256": "420fb324189a558144383979afc2542306f9528ffd7adb0f75a8c1bc13cdbb6f",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-cement_bag.json",
+   "sha256": "fdc7e237d0bd47356110d78a2d9785499288493ee222458b8d433c16ad116fcb",
+   "size": 181
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-classic_laptop.json",
+   "sha256": "458ed9f0ed628af8931e0f20c2b1720762096cec2dc07c4a6580bfb633ef4a1e",
+   "size": 177
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-clipboard.json",
+   "sha256": "295c35ad92efdbdd7b8bc5a43077800141cd9b49bb7b860fe2163296d6c1abef",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-compost_bags.json",
+   "sha256": "b3ef7d3878d7606b6552e53f8d63445dc1cd991fad5ba368356629ed422bb96f",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-concrete_road_barrier.json",
+   "sha256": "9fee2cc7e8fd7912181619e7c0ce6000755c76511d2e89d001c0a1ca45e9c457",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-concrete_road_barrier_02.json",
+   "sha256": "a3668c2f5c2c21284d9c19a333e37c68ac865033a29c27d1c22e061142f2dbeb",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-covered_car.json",
+   "sha256": "0a7c2999f6581119454791374dea9603efef5e74f71f6a9a3bcc5b334e1e8583",
+   "size": 281
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-crowbar_01.json",
+   "sha256": "1962e87ef2115ed44330715365646b6b63ac9ee0f57cca846ddfd683d4abf38f",
+   "size": 170
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-dandelion_01.json",
+   "sha256": "684ddce5c47cc46a5791c79899519b953c7ce79be20b4e85c3bbb1bfc62c02ef",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-dead_quiver_trunk.json",
+   "sha256": "8bbacdbe735925ec8d12745cb0560046821c964d0e86038c0b4bae522889ea88",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-dead_tree_trunk.json",
+   "sha256": "b1a9a949d5a7b1615b5f6d325df7f744365b6e761f5632ae5cec7544538d4244",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-dead_tree_trunk_02.json",
+   "sha256": "58d183a9fc89b7af348c82ef366bc650f40297ceaee1dcd965cc58533d17a8db",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-dining_chair_02.json",
+   "sha256": "c09e4fe78911df135a5fadde49f2ee63f8efd5a96c20c3b11de1c403756e764f",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-dining_table.json",
+   "sha256": "e7db8603ba4f44f728e5e52ea3eeaa55cbd3756512b6c1b578177019be9ecee9",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-drain_cleaner.json",
+   "sha256": "6b954c7079c6c61d8e6618b815d2308039fcb5c1942bcbf55208d34f6cc1697f",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-drawer_cabinet.json",
+   "sha256": "2ac5215c5171780b0876863172a3d65b221ad3d2a46b40158674d6ae966f5295",
+   "size": 177
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-dry_branches_medium_01.json",
+   "sha256": "f7c5c86fa7e63fd802dc477091f91a41f4d9568407d51a3e38d9cb6ae150257c",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-electric_stove.json",
+   "sha256": "607414d88365ea85998522737920827c98447959a00c458a9b4a5eb9ac8b6201",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-exterior_aircon_unit.json",
+   "sha256": "d7f80fa0023b6b3b7882db899415a0941c8a2d75631e6a2d4d55665d86ee5253",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-fern_02.json",
+   "sha256": "e9d570cc1a2c06475fa1f74a0041d4970bc71691f794ce837548425d6347e438",
+   "size": 172
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-fir_sapling.json",
+   "sha256": "1068655f4301a5b9b5b62b86edb8c64aad39786deb786ef3442e3b2736ae4576",
+   "size": 177
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-fire_alarm.json",
+   "sha256": "8065522b2f9712e3be6aa5474e9f587a47d4f16d0048563a9dbca3edbf069fba",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-fire_hydrant.json",
+   "sha256": "ce5faae7cd8aeb46b1ea19bf64cfbff97e7e7d9f464ca6b3f2821b27464ccfbc",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-flood_lights.json",
+   "sha256": "98adaa7ade26f58952248d24023db973ff90c6a035f5d8fdedb276d0a4349fd8",
+   "size": 285
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-flower_gazania.json",
+   "sha256": "1c13d0200d7315766dac572481b87d922a70abe16c0445b5e45f5fa6fbe6f08f",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-garden_gloves_01.json",
+   "sha256": "9911c9e3a7cc1173f162abb0c3f303ba019ba727a05551f14ca98ed95d683e94",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-garden_hose_wall_mounted_01.json",
+   "sha256": "af9d335e4fa598a9d2b60b9ff30660a6b622bd028e8aa1e7ca451616d6a07cdd",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-grass_bermuda_01.json",
+   "sha256": "a09f56cdcf52f2ea5566d7cb9c6e28e9c6e3dfc8dfffdd5fd9f9b783598f2266",
+   "size": 192
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-grass_medium_01.json",
+   "sha256": "9746fee72a4ad239c8111c62d0425f22d26a9f2686c8d55dbe860769f4c856be",
+   "size": 185
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-grass_medium_02.json",
+   "sha256": "d9e8fc108a309543a06e1c214f3548a09344ac7d26fd5ac542bec3ab2c638feb",
+   "size": 179
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-hand_truck.json",
+   "sha256": "8f7e5dc925a0685c35952d2ed53ebb63c768c50eb401968fa90f9b24cc0799c1",
+   "size": 178
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-hanging_industrial_lamp.json",
+   "sha256": "3d1760ba330414ddb08be73f484f1a6e24df18cf841ce3bbcf2b377f3eab6184",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-hatchet.json",
+   "sha256": "de5cad2959fde1cc74d485fe355a2401b268c63ec46a26ac70e921bf30a9e1d9",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-industrial_pastic_container.json",
+   "sha256": "34209a109310f7a3e380cbd6c1271e8e2ba9a95d920ba1d8199c91cea89ee3f0",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-industrial_storage_cart.json",
+   "sha256": "5679e8d1a8ec54d40b0d333a9371c0a2875f1c6de448645e77a974919c27bf7a",
+   "size": 192
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_armchair.json",
+   "sha256": "2f5288852c0f1b48a500eab0f9279125e70aeba9d0c8d22c4723780001270a5a",
+   "size": 192
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_armchair_pillows.json",
+   "sha256": "d0da10b2c3a2e4c0f64418c93a03412a555cf388a45c2e383992e2dd95629041",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_bed_double_A.json",
+   "sha256": "edcc4b5cbeb86073e4361e90be683cdd5eb143a8e9ebe61946f9e5cb2a0a0800",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_bed_double_B.json",
+   "sha256": "9e24887c57ff7e6ec0d18ad172262677384743967e1e435d6b9c69d54b5dc185",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_bed_single_A.json",
+   "sha256": "c80d382b46665fce7ff8c1532f9fa0b5f33b022e60c9c2887ce54531a046b948",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_bed_single_B.json",
+   "sha256": "7dc9cbca630e90f61310c8ff3683e0d8c537deab4a711b522ddea400e7d1402e",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_book_set.json",
+   "sha256": "09ba7f8fc24a8e8a8e50f6825ccdbdc697024a174ecc5995d41bac72a71a525c",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_book_single.json",
+   "sha256": "7e75ad26c43b3922f5fcbcba2da3222ead776a5fd45894a5a1ca1d12b2dfbcdb",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_cabinet_medium.json",
+   "sha256": "ae55e95970a9caa56126f5313f13ebcfb65e4076ac29b6cc4763b4094012dfe0",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_cabinet_medium_decorated.json",
+   "sha256": "09d6b7c79532f3088dbf50dc1dabda4df11c6081d476914e7f3f5a91b47c6154",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_cabinet_small.json",
+   "sha256": "59c538b2f110f18f9049d290b34dac3bce3235eabf433956f7ac8594ee2cf8ee",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_cabinet_small_decorated.json",
+   "sha256": "3ea36471d70a417f1d175f475d29a2706b623425a34c7fae1b164f9ba827ef86",
+   "size": 223
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_cactus_medium_A.json",
+   "sha256": "de51bb8bd466e74ca03678fb66b10f363c5e4c3fc576e7f9855ed198724b17ab",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_cactus_medium_B.json",
+   "sha256": "654f383a08c4af8c8cf5a47487570ce85ca3c19b04787ceb9b43a32127cae8d6",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_cactus_small_A.json",
+   "sha256": "4a6a0d517436596bb2087e005583584cfc91791183c52e6902cc0627acc8518c",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_cactus_small_B.json",
+   "sha256": "a6844f9a524ef6c6d055c145ad1a35cdbd4b4ce2f57db3f278cbd3d33ff08ea2",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_chair_A.json",
+   "sha256": "05ec9e9c48e14fd67852add24a7dad6a0ea5718e14c41a56f6fd5a1ae269357d",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_chair_A_wood.json",
+   "sha256": "5a39c86e4f9e9eaf6bc629ae1561fb1f77a1c3ad430bdbbf862cbc07e6db9ceb",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_chair_B.json",
+   "sha256": "e1d95ee98c9dfc4b7befba6014c170820adc08f23b267eef4c730291d4744d3e",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_chair_B_wood.json",
+   "sha256": "25f9d12ba66bc5b3a918dd2f8bd97d010437e8bdc4ac06412d249fcfd14e41f6",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_chair_C.json",
+   "sha256": "9c634deec2832d9315862ab3524beb73e2888b40862abdc414f9a7e3071105b2",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_chair_stool.json",
+   "sha256": "4320111807ac9cd672aa144148013be5b118bcfa8ae1d1281c893fdc912cbd0b",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_chair_stool_wood.json",
+   "sha256": "3e8698d7d5fbd4dc93af824b00c75cdaf6e16c5121317fdc55161573685693eb",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_couch.json",
+   "sha256": "3b22712201e0d1725e2304bbd3e91bf78d650717cf995bd47c46400d2a672325",
+   "size": 188
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_couch_pillows.json",
+   "sha256": "17ec60c926dcc4ff81ad653ebe13d67f4fb1f99b94a11094ff8ce44647e7cfe0",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_lamp_standing.json",
+   "sha256": "bee2d820accffc2a8c679be204e1da995da22a60c0a601c44c3e22d19c884cd5",
+   "size": 260
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_lamp_table.json",
+   "sha256": "21f0d74fb780138d9d8f3b4678dd19a2afe38ba75b8ed26d644dafb346d609b1",
+   "size": 254
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pictureframe_large_A.json",
+   "sha256": "ee582967c3d165b6d9410d849ab151a13b399db24f7e5cb4250847bb4a6944f9",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pictureframe_large_B.json",
+   "sha256": "a2cf9597feff5b5a6ffb023b187e97e1de3d108ff57d3dcafd34b289efafcead",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pictureframe_medium.json",
+   "sha256": "12f7af8f7f7fb765bcae36b84bd5eddb51ac9c7c6c53b00c029ce0004e8ff17b",
+   "size": 216
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pictureframe_small_A.json",
+   "sha256": "870d154630f6d6066c35edff99ea768f7c6eb6d88fc32d7871eebc81d651a895",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pictureframe_small_B.json",
+   "sha256": "04d8470340e1b7a28a0a0001c2602270d316abd52de448ac5a1493503f76b014",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pictureframe_small_C.json",
+   "sha256": "7b7aeb8162defee92c50495b65fd16e0d289156e76eec35227bc4b3a3021d0cb",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pictureframe_standing_A.json",
+   "sha256": "282b01ffe3fd175e0e0d65f65265e207b414dae3c3ea572b27cd6561b4c96c77",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pictureframe_standing_B.json",
+   "sha256": "c6c56abbaa99d4dc1e84239a108877449459ca40ff61bce37738a33571d2ed9d",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pillow_A.json",
+   "sha256": "4902cf780bd6e5f12cd273d1e3affd495411c27f0bd1b7f72fe98dfc4cdb2b78",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_pillow_B.json",
+   "sha256": "0ee7eafb45f81b3e8a6360e28545539b5988e207f7780ab8e1bddfb7c1350c07",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_rug_oval_A.json",
+   "sha256": "a94baf1d8ce4178fc8b8153d9e7806ab7b5f052d1115f4eba27eb650c264e41b",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_rug_oval_B.json",
+   "sha256": "e32b0cd666eef108174596ed072881915e7d042c5a4f9595350dc0ee44c78ae2",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_rug_rectangle_A.json",
+   "sha256": "7b42348c17bfd26831aeec01428aca2cfde3e5946118a6e458d70935da1031b1",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_rug_rectangle_B.json",
+   "sha256": "3503840cf677c2e8d9e0a339f0cfd7c3377002dcaa4353323ff4c8e065091c66",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_rug_rectangle_stripes_A.json",
+   "sha256": "c7b370a10ee74b2c01ba59f77787a7ae2457038a22853599170015a37ab0f12e",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_rug_rectangle_stripes_B.json",
+   "sha256": "603054e6e6a64d5b7496222d89a19959c4bbf806b304b5e2ce6399e22c3c7896",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_shelf_A_big.json",
+   "sha256": "1a70129be2830c7dbf94a2bdafba91e8d83d57bd85e13f782db94963d7b7873d",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_shelf_A_small.json",
+   "sha256": "8dbe3a3bc262970b37416c0819fcb4d162dde4b543f6bb58668916eed9505ee1",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_shelf_B_large.json",
+   "sha256": "84455fc65c7ae9ac01411aa5d90b2282e72dde3c313e06fb165ef16e0db7510b",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_shelf_B_large_decorated.json",
+   "sha256": "69f7edac7bcdb15c8c01e99402f25a5b3dd736ee1e93c760506411d56795c7f5",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_shelf_B_small.json",
+   "sha256": "834095506e667a19203bd2688c23d6cc99189c0ec31ce8f6658cb782dfb5fd1f",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_shelf_B_small_decorated.json",
+   "sha256": "a35c0fd2a9d9e827837cbb668fef6589cd1f7030bc1a74e07e173a8e198d60da",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_table_low.json",
+   "sha256": "10ef7aba00092f44baf1ac86ee68492c746b6c2e42f3e6e83f60785c5c280bb3",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_table_medium.json",
+   "sha256": "3a2a8291f6c2c8a5badbd3fe76c7b5af6cb41098c30162bf8ab5fc337578a311",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_table_medium_long.json",
+   "sha256": "d25a97caad9dd94bc108a4b11ddd23ad97b3f33f26639ef07e8be219ee714c9d",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kaykit_table_small.json",
+   "sha256": "07c073942ddcdbfa64c24c2a6860ca16f6da47b5f189f712bdd8411207b0d258",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-a.json",
+   "sha256": "b022c2218b8f0aaf8d12986fa7931d46563d0babfa1e4d9cbaad8d21fa6d43a1",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-b.json",
+   "sha256": "97119d71a0a040a4ecb015d5653b80938d9a1983fad5c9091b013ee74ed8f8f4",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-c.json",
+   "sha256": "e779c0bbd590c77dc21a2a14c194664c33990a5a7a59e3d9017aa55fdfdd02e3",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-d.json",
+   "sha256": "ec6cef2be76c8f138838f8f4e6c6b3f9581d842f0e72cda0489089edf376d48b",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-e.json",
+   "sha256": "07059de9e26bbd3ea297142df7bcf92790298fa219e7eba7305e308db5c7cd6e",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-f.json",
+   "sha256": "c2b717a27683e99edb27db083d7d0164ce60f23366537570f88d96e573adaae4",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-g.json",
+   "sha256": "1107035b21da28db94ca5c03e750613838dbf1e81e5cbda55cb57122defe9431",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-h.json",
+   "sha256": "8a5c8c9027069e62d807932ffa87b4e2a39fd53a955b72c3e6530da729ce7b58",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-i.json",
+   "sha256": "91a1a9700bce74fef56439b7862a58b89ba6c53eb0e6ae0fd5e9364e92c40835",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-j.json",
+   "sha256": "deff4909694c6c3b187e860cbe43759522c379e3bc01b1a8d52a7030da5ca0de",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-k.json",
+   "sha256": "ac0f0d67247bb0a6fbd99214ef64a7c83baf21d5fab95bcaef9dd09acf3b5c24",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-l.json",
+   "sha256": "2dd13be1e0c3afe0447ad97192734c030eb7ade7c8da12da7ba6ca02d722ab15",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-m.json",
+   "sha256": "f233db08d2d88db58918ac06fd296937f73d5e21029ec3c1c393192b59698189",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-n.json",
+   "sha256": "8a03b4d99504b3a6e3df01b52c0d9876988caa26258236e9275e96c5c9249f8a",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-skyscraper-a.json",
+   "sha256": "fab758f3c3a485e1bcfcfc31650f6e999a65ca10a0f3db32bd3b83b4238dc07b",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-skyscraper-b.json",
+   "sha256": "9c25b5e0ed0745278463b8ad4c4dbfabb9a33801efccf594b1dbca1892b323fe",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-skyscraper-c.json",
+   "sha256": "4c24465e0e601676cb8e9be64e00e152c8078ee1ba9a54ea525340cea915f4f4",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-skyscraper-d.json",
+   "sha256": "341e03e7645415e2ac6288f5909c60252ee061d6c623c5f031be975d16b97f53",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_building-skyscraper-e.json",
+   "sha256": "3702914f1149a619c0bd5305811d8fede5b60130a38853bbf628b6b308ab556b",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_detail-awning-wide.json",
+   "sha256": "4b137c25bba8b495e0d4a219853fe3902116bcb903f1b938faaf16322ad94c68",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_detail-awning.json",
+   "sha256": "a758e30cdefcfc81304a6a89eac924cd3d9696c642cb5c8d762c7b3d897468bf",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_detail-overhang-wide.json",
+   "sha256": "b6efd573ea54257d0a58f5db843167517ab2328d00f0cfe39a6e781f6ba0bc17",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_detail-overhang.json",
+   "sha256": "ad67e05e487a78a1f5473290a66c7e9554878446a947d93843c66dea81bae04f",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_detail-parasol-a.json",
+   "sha256": "a4d13e326361f52d3e60532ee372b81e44ae75dfed0529f53857a7fa01efeb23",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_commercial_detail-parasol-b.json",
+   "sha256": "3c5b594b072eb72eaeb13d85320d3118fd801c0c5a34b68990ef0ccc15fd5f8b",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_criminalMaleA.json",
+   "sha256": "d2f8876c25b2042af97abf6d9de632842e98daadef8a23aef7fe4fbcbfcd7b93",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_box-large.json",
+   "sha256": "554a893ae9bb40e646714de4ec98da04f501eb38ad841f675d337f82b7f7710a",
+   "size": 185
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_box-long.json",
+   "sha256": "e45370d2d5430b184cd02e1e2f482ebe2741ffe7e0c58cae656dc72654547fe6",
+   "size": 185
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_box-small.json",
+   "sha256": "147b5e61de15d864461b5ae03ea2806f5fb5be54d5ed0dc73a89b0c0951c7792",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_box-wide.json",
+   "sha256": "178a3239d25fc7e441aac9aaf6cc15ccc9afdd020078966029973b0c7e5d936e",
+   "size": 185
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_catwalk-corner.json",
+   "sha256": "300f9cf30235aa961cf93caf13a23004d5684df899c6a0b51b6ba1dfd9a04434",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_catwalk-cross.json",
+   "sha256": "d9650c560ab048be51e6b246bb93300ead2d5fa17173bd361e8b8b7dde6bef35",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_catwalk-junction.json",
+   "sha256": "3841ebd0ef907f9dfa303491ee187c3582afc04f51c6bd4a41747f26c1f24738",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_catwalk-stairs-loop.json",
+   "sha256": "e3c26fd3c7439e553d2dfdcc3112359a77c4f9edf75c3e10c13e246e2635fbb6",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_catwalk-stairs.json",
+   "sha256": "d42479ae72c35ce240d5aae162876a6b827d5f2defc4f5fff37e0ccff04da2d8",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_catwalk-straight.json",
+   "sha256": "08e774d990f67d3bafebae4c2ca95b82573c13cf43f10ca949b959c66e603a9e",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_cone.json",
+   "sha256": "f97543da2bfb90a37100a57f74500b56a6eabb77d010076cb737cb92c167fcf6",
+   "size": 174
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_crane-lift.json",
+   "sha256": "0c239be1fadf09699ab658df64ff382c1ce3cdf276b44d547475394ec488fdbc",
+   "size": 185
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_crane-magnet.json",
+   "sha256": "44182d994b8cae2082c29a8a1857eda51d0cace9a4ed235f7a3582b425fb3eab",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_crane.json",
+   "sha256": "b8d52dd965414eec386b845d55a5aa7c4a9bb5ff94a91ff5dfe7a9aa9c6cc883",
+   "size": 175
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_door-wide-closed.json",
+   "sha256": "1e06efca2b4d91431219b462c882ac11e4218d50184ceafdac639b610afed562",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_door-wide-half.json",
+   "sha256": "0b5f4bc050455283e1cdb1a1b830e7c10f6c5ee9eab87c96e1115e8e705c87e5",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_door-wide-open.json",
+   "sha256": "4c95714970c75dd13ea6484f51a7445d38ab431c1a762d139fbda9f658c4ce14",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_door.json",
+   "sha256": "47ebecb1f1c9dd47b006ee92332dbe9ca8caba4fadca1a5307699c83f3decdca",
+   "size": 175
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_floor-large.json",
+   "sha256": "d3feb14f1922c16825dcb6dff9c05ddb74dc15899c4fb43e0a2ced5af410fe80",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_floor.json",
+   "sha256": "108819ff6c35b4b8d045a94bf11ee59ab960847f582f78edad35d35f04f2f802",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_hopper-high-round.json",
+   "sha256": "6f261a1eb1ac18ef40a7d4c654683fffc864c500556c2d31e7bddd047f655a4c",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_hopper-high-square.json",
+   "sha256": "7f58c01f86da8250e6f5a63c8a75462cc6a93d27b78147247ad03b00baa3596f",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_hopper-round.json",
+   "sha256": "18344068c8a5e5331bdeeb94465d2629f5e06e59a839700a32bb9bed303599db",
+   "size": 191
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_hopper-square.json",
+   "sha256": "3b064d9e562ffdcced3f8b433d9eab482b5debbb5d9362340a4c9c1a62a67d12",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_indicator-special-area.json",
+   "sha256": "3b94630a48a132ccf3a319f952cb16387e1a11da8e06c002e7b3cc72a496b8fb",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_indicator-special-arrow.json",
+   "sha256": "e2f8c774d1bb7647850ed75bfb07d5fe5fd9ed8f192c333ff937242449e0e6da",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_indicator-special-cross.json",
+   "sha256": "ac6bd44be6b706dc9cffdbabcd2bff7074d51996d958d823bdd9fea088203731",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_indicator-special-lines.json",
+   "sha256": "02e52312f2adc2f8bd262beb36cb56eb4e3fefbb6a333b9cdfcaf201ee92dc77",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_lever-double.json",
+   "sha256": "a79f2a8f51f42ff184689b6689b949d839d26738f81e3d9e5dbcf1393261d543",
+   "size": 191
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_lever-single.json",
+   "sha256": "c0378268e8ee9d8dc57a492a3d51db44e73579d4151dee09738e1cebacca6cc0",
+   "size": 192
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_machine-bed.json",
+   "sha256": "4ef32017b6fa734bc2025ea928f18d2d2b7a0adf8bef4673bdd2409e230aefb6",
+   "size": 190
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_machine-connection-hole.json",
+   "sha256": "a0c4e0b8648dfa7d5602cb6544e74b3df37bc804a4972e38e6ae0cb8c477891a",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_machine-connection-pipe.json",
+   "sha256": "f24d3ff731b49775378ef58e75a897ef4dc0195fb450843c3779a36e08eafc14",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_machine-fortified.json",
+   "sha256": "6763cd2c3a7c18198be74418cc63e41173d10be5c39981cf063bc652a82146d7",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_machine-window-bar.json",
+   "sha256": "06fac2ae92517b1400e5fa1cda325281f23abaf2476662c73b5e173e1f9ed3eb",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_machine-window.json",
+   "sha256": "9e97af9528276117701ac7b19de98c3b01cc871420ba6533be64fb92f04448ae",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_machine.json",
+   "sha256": "7b9295332700d1180ca0010fc24bb718349a9b70b02fe791943f9f5aa04a506b",
+   "size": 181
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_oopi.json",
+   "sha256": "2c296cd2e014af857f35ad89f4fd7b0ecb005d0f6fa74bbb9ee7a84ce09d4ca2",
+   "size": 174
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large-bend.json",
+   "sha256": "1c41d8cc0081c80a1128223f96945da66882ee26982beb02989c21375459c0c0",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large-bump.json",
+   "sha256": "6807e4bf4aa3488ee5a6b52b2169634b2ffbf61e76a500023deea1f2973600ff",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large-cross.json",
+   "sha256": "fafb4b0de58b32fabf180c35d81f10968d46841344f8224cc896c175b5e01feb",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large-curve.json",
+   "sha256": "594e283ef96701eeeb7bfd12903038ce59a5edfd439c7fe79f559d08c89bc66b",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large-junction.json",
+   "sha256": "e9dee773cb18bb3e2e3c76843637aee58af127964e910809380c0c9d75552f5f",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large-long.json",
+   "sha256": "84ca30728f7bffc4d0ae0330d9ee5290676a230671cb73ed0c156811e4594c63",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large-side.json",
+   "sha256": "7e589ef3f3f049f827b07bf8c07e930b1c2e3d4eef7abfed05d84c434986805b",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large-valve.json",
+   "sha256": "d64c0a54d53e5ebccae9fc0b8086a38dc74481ca15fd27188ce13197337aa93f",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-glass-large.json",
+   "sha256": "05e60804d335f60898dbfe5e3802bb98214ff8f4fb81e415dfaeddef036a6fbe",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large-bend.json",
+   "sha256": "36d1288b0ae85da8869739f3ee601ce86a797e01c2999142057d471f22aff7fd",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large-bump.json",
+   "sha256": "e8b78be3d1fc0bf0d897f550c698a7bd84fc0476c89fb9a561c199a2d84c74c2",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large-cross.json",
+   "sha256": "86adf384d554dc2f3e4e4b19725869ae5c41b538fbdf949c8f9ba1e8167289ab",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large-curve.json",
+   "sha256": "068693587a8ea536292b28748dd0e7f498ecb6e39600a442b8ac02d535542568",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large-junction.json",
+   "sha256": "e24a177ebd42cf62efa7abf107c2d8c9c7f65d5011f2ff179cc31928670bb837",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large-long.json",
+   "sha256": "31caeca627976d249c2fee1bb1a86d25479b453ca502a2bc99619efdb4cbe091",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large-side.json",
+   "sha256": "524ee7540eda2c44f67c1e603998965e3bf102400298d0198904fcd2aa1c82b3",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large-valve.json",
+   "sha256": "044fb5e1f2f31fd7a167c46b2d864b3c6292b853fbd17f15ad66b7186c26e203",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_pipe-large.json",
+   "sha256": "b76f33ca7e338d9206ab798dadd9c5221c646ed9145161c6880dcaaa4f7b1d6f",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_piston-round.json",
+   "sha256": "63fec09fa9d7e8d1a834b79140e23de4d839467ecc8d146b0fa71a20ff537222",
+   "size": 190
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_piston-square.json",
+   "sha256": "b02ee08bdc6a39f9ae2425c12bb4cf9b45ea536da133af22101c79c1da5d4472",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_piston-thin-round.json",
+   "sha256": "9b5f1a54fa260f854871434d8a2c418deef92f89d5c5710c28a29e36eaabbedf",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_piston-thin-square.json",
+   "sha256": "26165b1560edbd777617a623c1c4f955ff5e27ac777844fa751ae908ea4aa980",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_scanner-high.json",
+   "sha256": "f479367a4637670d9b805f446e80837337a23882c10ac0fbba125fcbbd2db623",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_scanner-low.json",
+   "sha256": "7bad1a42c581c7c13a650e1975ba2938101443603c4e2fd447af694f17a8f0ea",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_screen-flat.json",
+   "sha256": "ec999983d50e896d221a11ad0b3d01d397a1b0a4456dfb10d729121e8b000b25",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_screen-hanging-small.json",
+   "sha256": "ec39d3a3e16af170c9c60b61836074aee0541ad84643651f4182d4774891df14",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_screen-hanging-wide.json",
+   "sha256": "d3cb9ad6bd24f6d715120de36893997c53218137f7bcdb2b23bad313a0e2b3c6",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_screen-panel-flat.json",
+   "sha256": "e1cf1c77c34f83089106ee1c36655be2b3a60ac2a65eae9c9638573f279979d7",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_screen-panel-small.json",
+   "sha256": "6e53df3ecf41aa90baaf10e6e1871be899c811b59f942121d0424baf8ccccb05",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_screen-panel-wide.json",
+   "sha256": "2b8c30258dfa1eee311bf453c4546f226a6fddb561cbbf0525c5280a85fde9cf",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_screen-small.json",
+   "sha256": "343a7ebd9dae97fce24aec9a05a258e599fc50a06cd71f51fae173d12c88a49d",
+   "size": 192
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_screen-wide.json",
+   "sha256": "54aa890a214a46d002a7a24d1f9a6c7ec743af885ae87c6be8daad36df9dcd37",
+   "size": 191
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-corner-inner.json",
+   "sha256": "8b4f83e023efe567a13c96ca8713aa9c01a6da17af80d2bdfa6995729709be4b",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-corner-outer.json",
+   "sha256": "1634321e613d22a69ef4b29f71c7fcbb9e3e593bc2e7664c16f949f7f0e9ff6c",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-doorway-wide.json",
+   "sha256": "cbcb13f338fb0e5ab06f141c9f41157422dab381a0a717b425b9da4688617a93",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-doorway.json",
+   "sha256": "8047a3d71e280e58ecb624882f6058eb340ded8ebcac517914ee4ab14fff9ec1",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-high.json",
+   "sha256": "c57f0b07443e38e83474ba18ae449a08f714255e8b339dac0e3df24705fc2ee9",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-medium.json",
+   "sha256": "b62c2959fd5b3c998b06f98208ee859c4097b3e04093b3be05ef2d6c425a8466",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-short.json",
+   "sha256": "ed4af9787d874038e63a5f52446a670f994a5b58a759f082c0c81347de2890e9",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-tall.json",
+   "sha256": "c18f68efff77ce70ffa4aaff626c7b62acf47bb1b04d54c6d053d5c3557ef50d",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-wall.json",
+   "sha256": "e51478f7f561a9958a461bee1c4aa282053bb98b9e666f1e51b0a00efc6ca734",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-window-wide.json",
+   "sha256": "5600c0ac16fe0a9869d3a182853c0a3e32e1382d4910c1a13de7c218d7ba845c",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-window.json",
+   "sha256": "7a3945fe78ff27a70b901cb4e69c35664891bead8a93a968fb49a24a4ce1d1c7",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-yellow-high.json",
+   "sha256": "3e3cb7c143ff0a89c04858ac4a2bc9284d65143d83ace8afe143cae27bb29922",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-yellow-medium.json",
+   "sha256": "94280c9d5382903a3bbe60cdd5f14507bbc3cdd450d1d9712ce5659571f8d852",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-yellow-short.json",
+   "sha256": "e2af664af69acd5d35a4cae96b6f5e5e321b266735dc9e0fb07c22d385d8cffd",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_structure-yellow-tall.json",
+   "sha256": "615f2f5c0e1b6437edd406738c455cbeb28211c34033df66674a06f650d62032",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_top-large-checkerboard.json",
+   "sha256": "777843a363440c06bec932ca3b24c7b185ad31e8a1d8b07599ff2f916674d310",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_top-large.json",
+   "sha256": "11c5dca19fd4a46c49ce1d5dffcf10413c3acd7a877ac3d7a1665ed9526d4952",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_top.json",
+   "sha256": "c046c776cd52ae9400e7b13acd85eceb1b55155842ee393cf31fcc3920f8dc7f",
+   "size": 173
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_warning-orange.json",
+   "sha256": "2cedfa2411df4bb1eb09e028b757c262653052c91d44a1562b462a828d3fac07",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_factory_warning-traffic.json",
+   "sha256": "a86570943d88e2077c92a15f730e540eee971bcd31fcff24a585990b1a9ce41e",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_humanFemaleA.json",
+   "sha256": "f3c5485aec3d7c57029000bdbb9d294a3705c9b61a200d16767c99c7d7f90b80",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_humanMaleA.json",
+   "sha256": "fcb353ffec153ae71a1121cd15982f5bc7ca53e463ad1f0e7f5b2a99b95623b2",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-cane-blind.json",
+   "sha256": "3c45d745d11a0b6a58a12daa242c2f8bf8109f997e07ba1bf70dba8f8a3d7207",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-cane-low-vision.json",
+   "sha256": "96aef03210f917ac566432c93e213302f6890fd242646ed1a84c183ad97d4e50",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-cane.json",
+   "sha256": "beb3cb3185522028644f0a6ee5f09d1b3c9f3647096e2d6cc831e202f0edd82e",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-crutch.json",
+   "sha256": "19c3e24169e9abbe74e350eb5c8e72e683cf7da65192c538b33624366fc911db",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-defibrillator-green.json",
+   "sha256": "86686b7b61cdf9857e5559202351f39199567ab92bada650c0b7f9360ebe1214",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-defibrillator-red.json",
+   "sha256": "8611fd59102cf10ca3a3758fe8bbd6c662c60a53bb6e4222dd3963939c16be6d",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-glasses.json",
+   "sha256": "f60471b8a78d11f26e0b9c22503e06e430240f1cb5032261d0deda4b6485e06b",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-mask.json",
+   "sha256": "e4a1bbc98eb09aa64b127ccc1177e07fc0f538426d726ecdb1ac9c8f4f1bcc77",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid-sunglasses.json",
+   "sha256": "f424f45f25ddd741205d8ffaa9fb87685b54f76fd6966d0dbfbbce1322c40878",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_aid_hearing.json",
+   "sha256": "6d1abf1a8cdbe0781304f83e8138165a930f718b1515fb51e62037f5ec81d2ff",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-alien.json",
+   "sha256": "45825aaf8151b0d9a3b678c7410a948199645e6344a72c140709c8eb680320d2",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-female-a.json",
+   "sha256": "c3804fa21fb6b332c55bd5025911f5e76aa37d81d7b1ce869096f6b9116c60a9",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-female-b.json",
+   "sha256": "7ef0c44bb2334d1773555a9d320d7ab4595dc1179b94879447c3a9ddaad28126",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-female-c.json",
+   "sha256": "531ff9792f02b03020d6c58694661c3603b1668fc10dcc55c128c08a700aca08",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-female-d.json",
+   "sha256": "4826e3c3159bdc747b3ceb68926d49c0314f059ffd21a884454782cb94826fb1",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-female-e.json",
+   "sha256": "3c08d479cb124a638fe02efdb24ec4dae8c8ee91c97dba17043978d194b5a92e",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-female-f.json",
+   "sha256": "6ffa8d129ebc6c1852732ed710a8a98fa820c137a997130b4b0d9eeacd070e17",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-knight.json",
+   "sha256": "5a4b0764694e589a20c0e46806f18978a8c9dc020953ad2c2a898705cb70c126",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-male-a.json",
+   "sha256": "f2c14a97a9d846e0594b5ffeba5a5ae45ad4723087e7d4fe662eb062c327790e",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-male-b.json",
+   "sha256": "17b533371fdd30c0dbf1764a663cdc742850c30248852f45557c355feb553d8b",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-male-c.json",
+   "sha256": "f14f83a70388c3b0cc94e36f1fbb2e3458ae09e8bb32a887cac8c15d4f8fa48a",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-male-d.json",
+   "sha256": "6cd69ced2407fa23c3d3c543d33fe2cba1809234578516ba92473507960fa5b6",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-male-e.json",
+   "sha256": "c81027fd53dbe21646b5ea8cd2ef6cb765dbd17df529133d44b9e30090bca58e",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-male-f.json",
+   "sha256": "b464cd94a358cedcd426f948a379767ea731ff9010a9cd31010cb47527452482",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-male-g.json",
+   "sha256": "845badeb017f086f335bde3d158bef2c8e8e37aaf367613b8be0446f08a52a26",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-raider.json",
+   "sha256": "46edfc884957cc597f57145d8483890fffad396624e7b096df8d2fd7aabbe78d",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-robot.json",
+   "sha256": "d1004a2241d0555121c6c298fdb81e24fd87123871d5c9ba1d4b8ace25cb144e",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-soldier.json",
+   "sha256": "b766234bfd62c3e8f92dfccc3fe204b94c6188d0e71f978eddc88ab52ce48062",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-worker.json",
+   "sha256": "b9c150df12d1acdc3f90534117fd51bdfd3786b7b33307fa2d25000c074534cf",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_character-zombie.json",
+   "sha256": "fbf5bf62320026ea626fd3f1277ff71ebb200c88d6351909d733a1fd7e5fd02e",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_item-luggage-upright.json",
+   "sha256": "a76c6176065db99b124cc55ceb75f59206d09401834e01c9546a43cfb1ddcbe9",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_item-luggage.json",
+   "sha256": "b7875e863c7b889c829623fa944750c8020aa12e50111243e75e2306cede88fd",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_wheelchair-deluxe.json",
+   "sha256": "0b8b5cd8c49dd555db6d5a27911125a48bc7acd4cd9ff00c9480e313b7091736",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_wheelchair-power-deluxe.json",
+   "sha256": "1fd48cec09d7fb097ef93f0a209651e018889a613780e34aac0546a3eebe2944",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_wheelchair-power.json",
+   "sha256": "4be8dbddc1b11570bef1bb3a0a529a493030a5ee28a299e73d96dc588e09906d",
+   "size": 216
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_mini-characters_wheelchair.json",
+   "sha256": "1f0960f0f52dd2a7b3f041000a1ed24765430646c231604c4cb8b0eb09b3f2a1",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-block.json",
+   "sha256": "cb2286e69baa0ba0179a0fba91653f9b80e8b3472a4daa73813b4bbc63426ef1",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner-bottom.json",
+   "sha256": "d994459870109501fd0cccef3b11720f4de5c5203fa08daba94df38659257a15",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner-top.json",
+   "sha256": "6ba77734aee05a1729ca3e1ab04eb9cbaf09186590c778e4017ee931e2f9f4c7",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner-window-middle.json",
+   "sha256": "aa74c6bd695f84b3dccf13977b852078cbe83815d82af984383e39b6dd6aa9f7",
+   "size": 243
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner-window-narrow.json",
+   "sha256": "ddeea7ee0fe3ebf2123f0fd5f153e4f3136227d1adbd5e0059728f5dfe367203",
+   "size": 246
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner-window-sill.json",
+   "sha256": "79b04180c1964940d22ebb53e1c09ad4ddbf2f8fe331f3f6c6e829ed53b7a60b",
+   "size": 242
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner-window-top-round.json",
+   "sha256": "5aaa5baafb5f9b3c3784e7e4216cbd034b679deb570ba8ccdc6eb588e55bd2b2",
+   "size": 253
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner-window-top-square.json",
+   "sha256": "e4c42881021cf52514ec86d9aa374d12bb01af03d035d9cee9f57de022f42732",
+   "size": 256
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner-window.json",
+   "sha256": "0268e0e5235bfeb87effb9cfc457fcac84f4c194efebca71fca14437c0c0ee13",
+   "size": 232
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-corner.json",
+   "sha256": "e7d57f6c8aa36aabe9b65866f6e11badd8272646f083db51f367a21e8eec0ac4",
+   "size": 216
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-door-window-narrow.json",
+   "sha256": "53e2b8e05b7001b6b56c468f1939840b550e759816950b700e33f63f0ff2c735",
+   "size": 240
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-door-window.json",
+   "sha256": "a0d90450ad37bea0dad1b51d58d5237eb5c6e55b2ce003f98423174ebea7b0e7",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-door.json",
+   "sha256": "58d36c83725e2cd95097900db262f20b54448f4274d3ef3414486c8b41f61d87",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-edges-door.json",
+   "sha256": "f69df670c9eefe962acb8f751d4c8bf8b73f69b2ae9d5a64810baca4799194f0",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-sample-house-a.json",
+   "sha256": "bd0e3ba272d9614f341bed76a6ea50e2b69184079bcfce3b117fae5d178cf3d1",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-sample-house-b.json",
+   "sha256": "8ff4e7c3fc7bb55024eb5d2c59d2a232c3b613703d497998a22e2362d39f437a",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-sample-house-c.json",
+   "sha256": "47951015d0ff2d4db5b441e64977828c8997c631101f4e3a86dea5d4fb274c09",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-sample-tower-a.json",
+   "sha256": "a9770a78c8b2c06a920ac662118ecfb98c333084afecc3e01d4331a976ecbd0c",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-sample-tower-b.json",
+   "sha256": "f4a26b421e2824f52901fd761635572ffc0214022771d4fe9256125fd7a2b71b",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-sample-tower-c.json",
+   "sha256": "b9936ac3b999098f62e704a0cd183eeee8cbc87f719f625c565aaab5b5de4e11",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-sample-tower-d.json",
+   "sha256": "41c16a4e03f49933a7fb9aa93e9162356f1e424f1c1bebfa92f414e7852e3b0f",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-steps-narrow-windows-round.json",
+   "sha256": "dad6817a9112fe477d5c83f2603465453cece5d4ae1aefc8429632ef3016f607",
+   "size": 255
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-steps-narrow-windows.json",
+   "sha256": "7882f7c6752ff350482eb110c31dc3e9df1189b4115fa405f4c0c1ffd789bdf9",
+   "size": 243
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-steps-narrow.json",
+   "sha256": "7a919a5a159bb29b24f5c71d26394376745cfd6e25663bf2b16f24bd09058e02",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-steps-wide.json",
+   "sha256": "8d81ee6cd2e0d63a0777fd94199ebc9da5684965e7f7eff0c6851ceef28deb76",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-awnings.json",
+   "sha256": "0698b3c2e80d62757a555eb84a46e254fb81e14c07029f63969c2b9c8f4e4622",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-balcony.json",
+   "sha256": "c151c12ca5c350a1c09e6e48d827414586ad753bcfe51f988ca5c05538453522",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-door-window-round.json",
+   "sha256": "6d00eff3624db0ca9951de0e8c3d53bddf324238d965404adece4d9ee0790456",
+   "size": 254
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-door-window.json",
+   "sha256": "2dc9df5ac05fb4db18c08aad2ea44a18595a271db3a7316bf70cd66836503541",
+   "size": 242
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-large-left.json",
+   "sha256": "e55c9f6fd3a70ab67cbee94aef6ada9a43a06661b6c2351bd01b0fc8f7f68277",
+   "size": 236
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-large-middle.json",
+   "sha256": "2ce5fb4087825274270de2f2fea65918312bb1055c9ee5a0a86d7ce1fe73a262",
+   "size": 237
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-large-right.json",
+   "sha256": "ace3cc9bfff9c3d88d7799ba970bceada5188ff84d4209f7caa7a97475fdfad2",
+   "size": 238
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-large.json",
+   "sha256": "cc1ef8e54237fd1fb86c9f71cf2ff86d29d050c3a27fb0fccd7607d4a67a3d1d",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-left-sill.json",
+   "sha256": "20d332fefafaea13c006ccad511df5aa56a418d8bd758a61a91131fb94f46d6c",
+   "size": 235
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-left.json",
+   "sha256": "ce80f65965e00fcf5e218aef22d2d6e3c772ac4eb7fab5c638273daf528df554",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-right-sill.json",
+   "sha256": "48824bb622b183e22bc0c780d8fb5a6e4aff7851676f6b475051c90fbbe6764a",
+   "size": 237
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-right.json",
+   "sha256": "d855f9fd3d6781ad55e99220f573d0268c7b0842aa904260d9f29d813ed734ce",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-sill.json",
+   "sha256": "19083435329feb036b3b10c7f464e522df20fa4ee8865b4eadc9bede3ea1398c",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-wide-sill.json",
+   "sha256": "292f6155a94ebd723b559b8f987a79fe8c71c6db7ce209646441afe9cc2dc735",
+   "size": 236
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window-wide.json",
+   "sha256": "d1bb264901285905b2bfacd0ef8eef644a4315ffeafd0bb1f1a8b213ab3374a5",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-window.json",
+   "sha256": "fe7c03673cd544b91b7a7e74e960470ef38b54620ca3c477e528c7f49f13c389",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-windows-high-middle.json",
+   "sha256": "d4982932eeffc1472806e589558c40e8fb09325d6faa7f45c8dfc0f8e5df21a7",
+   "size": 237
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-windows-high-top-round.json",
+   "sha256": "e0c876efad03627e0a58f7277a468de279bbf9efaf25cb4b859f147f434be3c8",
+   "size": 247
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-windows-high-top-square.json",
+   "sha256": "ba3c307b9696b1f213024bc7bd21caad6ec23efb28d43f3661677f942cd164d2",
+   "size": 250
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-windows-round.json",
+   "sha256": "9159395564dc73ce3df4d08b45143a5a7111f2faf6a5ad5338ddb5830985c1dd",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-windows-sills-round.json",
+   "sha256": "74ac8ae321050aa42de4f2225cc426eab3f59092202e87f4b463f93dd4a1dff9",
+   "size": 241
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-windows-sills.json",
+   "sha256": "17a04967ca64c872c233fc17efd8060b38d8ca01a4ff6db8edb4540b9077f132",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_building-windows.json",
+   "sha256": "bdd29c83138858773ed933367709a1f741bb9adeb3e2af69c2edc706b22bafc2",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_detail-ac-a.json",
+   "sha256": "39f909d496a4689800cc174963b40fad2c4ec6ad125a05991d2e20bdfda9efb5",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_detail-ac-b.json",
+   "sha256": "b9d2dddc734d7314f69eeffdf65f6dd21691e29b00ee150078188f16390d63e1",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_door-brown-glass.json",
+   "sha256": "c456831bb6a1ec9fc7c3ebb9f38bf72bd4fc0b9adbf75ca861d1a32e3d21a855",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_door-brown-window.json",
+   "sha256": "36b55f7c008db9a4bfe1f94888962011b36a5032ca1c32c2b5163bf818151424",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_door-brown.json",
+   "sha256": "23e4536e7b436665f1857512a0a5184707b713297eb58279dabb87638eafac86",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_door-white-glass.json",
+   "sha256": "bcd091863bfbe740b58c50b28c74cd48fb97fd34c4f6c81a118dfd47cd5fb38a",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_door-white-window.json",
+   "sha256": "819ae081d12406007be521186d9e1cd46efdf7b2d378e5e7878ffee794668527",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_door-white.json",
+   "sha256": "7a3663d9eac7e8d755428b9c724894833c78b8be7748cdd1361ef7980dae73e8",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-awning-a.json",
+   "sha256": "4c0e9892f7bfaa1ac927bfeb069c63f97f814249cdfb34f5586939b7d95313d8",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-awning-b.json",
+   "sha256": "970bc4a8450523a3bd0469f972b39e52f52bf93d691600ea62347f476a85047a",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-awning-c.json",
+   "sha256": "2a173a68856c6c1e4e3d67fcbacb3838290234230df112fcecc458d1dece19a0",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-border-center-corner.json",
+   "sha256": "4efb252ba7bd1701cdb632de9411bc9976c220453d27bc7a94522f45d470332c",
+   "size": 249
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-border-center.json",
+   "sha256": "c23bcaa153de2e5112064373a1a85c3feac6216488b3521f60cc51d1359055a3",
+   "size": 232
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-border-corner-slanted-passage.json",
+   "sha256": "f1b56526825bdce2087b919823c1e94e825586c216040200a45f291510d6ddef",
+   "size": 267
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-border-corner-slanted.json",
+   "sha256": "dbb9e92823f1bf761a765c6fb0226b15d2906ee1b9cca78fa319c10bae1d111b",
+   "size": 251
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-border-corner.json",
+   "sha256": "0945798f6212a1e865868cfade0b9b63fe903823ec8279b9b707473e1a230ebe",
+   "size": 235
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-border-end.json",
+   "sha256": "c1f5a966b7887197e8ecc18f60a9c31bde0d987c210f597e79d21d1d91c67d4d",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-border-side.json",
+   "sha256": "249e32e0f99914956a25f35f58abe0903cd716efa57a00f73c60b7846a726220",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-border-straight.json",
+   "sha256": "6feba4334eb658f0a4d79780a8ca63daa0e626ffd315c4f20625637d601a0643",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-center.json",
+   "sha256": "f61b97454815b849a7de7129b1165e7c6a137b2773f0e4a82ffa7a7ab4620157",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-corner-high.json",
+   "sha256": "22518aaa432acdd141ef78102fde55fa63a19312d7355c088987409711708191",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-corner.json",
+   "sha256": "eb446e1970810aed0f06b1cb756212b9bfcf3bc11e824cd99cbce4f210cbbee8",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-detail-a.json",
+   "sha256": "9dcb95854d896b317bcc4c2e8033379dce7c37158032ddb5d764ecc6a8532c81",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-detail-b.json",
+   "sha256": "4f2b3cf1ce36d3c2f1cdbf8ffefeedc6b14bfdc03afece588e5b1ff965f23c1b",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-detail-c.json",
+   "sha256": "08687b4ff5708736b4a7855784cf29e271324120da858913701c791c55283c88",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-detail-d.json",
+   "sha256": "3c056d9a87a7d8aa5df9d71483b006ab0aab19538c588a3e87981c38b7c1f5e0",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-flat-top.json",
+   "sha256": "c524d48d5033eb8fc912c52fb937a5af321fd0ae598a06a99aef42bfa8bcb93b",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-gable-corner.json",
+   "sha256": "a84de168d477d68a51359ec98e255aac0a42938222c7ab80755275748d06b1e5",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-gable-end.json",
+   "sha256": "e8e827d4b06d117b3a54021c5e6590fd5c73249dee876dea284fbc8915382e48",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-gable.json",
+   "sha256": "b130a3f730d22bd1afca59b8c67083a25b945ce2312845ba579f397346c016ec",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-slanted-corner-a.json",
+   "sha256": "b03f0ed690e52e771c9a52b7851f96a649e184c94a29e0904bce6723f5fedb5b",
+   "size": 232
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-slanted-corner-b.json",
+   "sha256": "aefe9983b6554dd801a9d1f737eca10ed407df690850e788f22a9dc3c011a49d",
+   "size": 232
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-slanted-corner-c.json",
+   "sha256": "e65944a3fa68e00a765b31f430490f7cb46fa3729462b84342175bb10c906837",
+   "size": 232
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-slanted-corner-inner.json",
+   "sha256": "19b9b8cf317bfdc0a2b1e96cead27644bb068d2849c2f654d41caf2157a8ece3",
+   "size": 243
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-slanted-detail.json",
+   "sha256": "cad1f2fcab93107cbdc1f42b5568100be70832eb7d5135bbcf85bf45e7e4a72d",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-slanted-flat.json",
+   "sha256": "435880b20a71a86180ad6bb3e172fb70629d5c648dc9b6c000ccf40eed5630fb",
+   "size": 220
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-slanted-window.json",
+   "sha256": "7afd077b7ed7ffc9684fc22dcce1a76cb11995a445036326846edd83043eecfa",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_roof-slanted.json",
+   "sha256": "7c9001f93c299eca5b0a862228075fdf88f47455eddf7fac3545a8ec3fcf27f0",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-detailed.json",
+   "sha256": "ac8388bbe67e770c0dabafd2fba9a8e8c171363e6bb70a3647ca36d3e7e6a547",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-large.json",
+   "sha256": "c2579db0841a5901318f17833d479c28d77402ebd99ae6eff054c2f5591a6e20",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-narrow.json",
+   "sha256": "bfbe0df4c1904365e4e8cedb822e3f14bea9e35bcfcbd2e2d030349575c90c57",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-round-low.json",
+   "sha256": "9ee4fb98b1b7265529d84336b66cb5aa4be9af753f5e1d7308babb9e1874ebea",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-round-middle.json",
+   "sha256": "8a8dfeb304f71dd1545b5659c8dbae40ac3db317adb35e9e03d1429cb0bdc666",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-round-narrow.json",
+   "sha256": "13f3d96a82aec61b366ae15ec83f96827e493dbaa9c25f008c828112b636f4e3",
+   "size": 236
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-round-top.json",
+   "sha256": "a102dadee18c3334afa18543ff6f5c714d31e17704f0da8def24ed676f23d3e9",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-round-wide.json",
+   "sha256": "6d4ec7bfb3577e8f9f103e2218c56d661a4d7f542b1bb93d2bc3c7e1f8ea02b2",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-tall.json",
+   "sha256": "e052864bee629e10cc7892bfd4b65771d01e9e148c296908d0fec31723b31af8",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown-wide.json",
+   "sha256": "1bd26cad83bf824f2872d202124a731bd2b39cf830ea6fc1befef50c6db407b7",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-brown.json",
+   "sha256": "862850bb0e63ac88430bfa51467bbd256c01e69f301679192f4eb631d888eae0",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-detailed.json",
+   "sha256": "9681660a33cca409111e25086dffd5cb07a02aae93b4afbfef1408762d69e52b",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-large.json",
+   "sha256": "7ab6d691726aea2134cb89da58aa7a03420dabae922dbe2bb3859ad21ab14228",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-narrow.json",
+   "sha256": "9fa5d7a342dcea1821ff9bbf37acf2520fdf7ce6a73b4b77c82bb0e41fa56b6d",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-round-low.json",
+   "sha256": "06ac63c4f6bcf87db1c7d2b71e5d38bb165d36c9f3dcfb01f84d0297456ea2f4",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-round-middle.json",
+   "sha256": "faf7d44f5c151da2464d2124e782fa3ed17cd3ecf5e3a0fd6cd421492f5f292e",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-round-narrow.json",
+   "sha256": "862208b632ddb2fc2c632942d59a55542d8f427984a8783f40a94e185e0867d4",
+   "size": 236
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-round-top.json",
+   "sha256": "55e06fc4c17340fc5ce1b6b3b365864d2ee9fb8c6fc271e91d241b4d5a2ce899",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-round-wide.json",
+   "sha256": "1cee18f9ff567a2169dc95f320ea6eb4c01c33099771005f93cc465ec7d1f6a0",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-tall.json",
+   "sha256": "ede09cbb14a0e7b28f156ef532d2fed99ccadc34311ae78ef47f32656877a993",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white-wide.json",
+   "sha256": "3fdd6a6bb942ab0c9da4cc5872a44af973212d4f92e9a8cd3fb6554f62ac6dfa",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_modular-buildings_window-white.json",
+   "sha256": "41e656f6c94686b45c77e19ff691d37fcf9ae152b0f1562ee8bfd770b54a4dbd",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_barrierRed.json",
+   "sha256": "43b1eb5890dcc046657f604ca04d048c016608bca0021550de97a2e76acec186",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_barrierWall.json",
+   "sha256": "16d35658de91077e49224ee75f3fb94bf2489d27a07e34d6225c340e7f3b435a",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_barrierWhite.json",
+   "sha256": "57b279e175e9ee016174effab763cebc0b80fc7379525a0996585922d9474ca5",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_fenceCurved.json",
+   "sha256": "8a545b95e92e772b0f5a6f11f30b52abebc5123f3ce52280ad955de91cb8e97b",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_fenceStraight.json",
+   "sha256": "9ec452c3ce5238659cd79d3329ef4a66ed58edb29fc3269a94c85e57d584ed4e",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_lightColored.json",
+   "sha256": "5db3c255c857e0ba7c5859dba7b699cd914961b9416870eac82715912da62e2f",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_lightRed.json",
+   "sha256": "2a3a2ac8314e017979feb8da8dc3175cb60ee22ad94afd38f74bee5de2a496d4",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_lightRedDouble.json",
+   "sha256": "fe30c71365b1b0b77bfe5ebb70194fa0ccfef4c2777a27e0ae18fd948994f1e2",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_overhead.json",
+   "sha256": "639495cac1746b9562c9ee2a830bfa6c39f890cbc7099dd73ed15c2673370aa9",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_overheadLights.json",
+   "sha256": "fd48b697af11fa7e43d55aff0a220077af092e7e586fe974dc2661997c7e9ace",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_overheadRound.json",
+   "sha256": "bd28149e51e2fbd26b1579c9c5c102d0ee446435f7eccb83e30d8ef81717b8a7",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_overheadRoundColored.json",
+   "sha256": "5f9ace8d216c996df2e8434603b1b6144ae9465ba3f0220015e694dc5606bac7",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_pylon.json",
+   "sha256": "817fe21b5be1ad3ac988adff71578c433ed9fa2e51adc8a213d40001de39b887",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_rail.json",
+   "sha256": "6c0c7febca5dd556e745fd2238fbe89b36ff88c37007b69b55e63992e70c5759",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_tent.json",
+   "sha256": "4c41038d68e1afbc86d6f3b97599cf3b2099a74405a34bec068801610ffe0c8c",
+   "size": 281
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_tentClosed.json",
+   "sha256": "755d4002a0ec135290370d258874e3b571b0c020e4c3ad0f3b00bc87f7e9e85c",
+   "size": 295
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_tentClosedLong.json",
+   "sha256": "8ab3350fa1e17d8b30f8e6ac9bcebc1d5c2a020287733ef4bc15f396e9da6633",
+   "size": 306
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_racing_tentLong.json",
+   "sha256": "8274f2221cda9048cc3f673b72bfd0e2e8f1c2046263a660ccd5ae4619dc1fb0",
+   "size": 292
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_balcony-ladder-bottom.json",
+   "sha256": "c9d014ea784143d802274836fb7d77d96b1d53e332405cd8f1efde77a53e4e01",
+   "size": 241
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_balcony-ladder-top.json",
+   "sha256": "1f7640322ff69f0ca866923857a82494c339e65a88c8ce429635d9cb5a4f058d",
+   "size": 238
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_balcony-type-a.json",
+   "sha256": "89ad5873706d0d440e1525cc616394395b72c82be6f7a1e0aa6d7fde88d58bfc",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-awning-small.json",
+   "sha256": "f67b081c2e0212b549b35ef56042c5e15a0585a08ef951531bc02ebd1154f5f4",
+   "size": 240
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-awning-wide.json",
+   "sha256": "b2e014b6876fb79be384f861ff3b4bbc82f7d438f7cb3281c9bfd32ea81d5af5",
+   "size": 239
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-barrier-strong-damaged.json",
+   "sha256": "04dee1344f9444bf80feca250445393f9f3bf28a08a3df55e549de5483e4ad67",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-barrier-strong-type-a.json",
+   "sha256": "34491e178060aa0a3390a6e20d344e757266f3dc115083d89d116eacbe2548e1",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-barrier-strong-type-b.json",
+   "sha256": "9947157ec8eb5f94c7bbc8ec3bd98c7baa55b9a720e6ca2d7932b43326023535",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-barrier-type-a.json",
+   "sha256": "4b1cb0e1c723e902c10245c6703abe5185e09cdec8bf1c773a52a8bc95e64f93",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-barrier-type-b.json",
+   "sha256": "dc67f833db9a8b53a09b01170e52b7d6168f555b6c1c67d19edfc6883b66d9e0",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-beam.json",
+   "sha256": "4b2a644c48348dfe9f598546871a281d02f3823d182fce2e307e6622465309da",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-bench.json",
+   "sha256": "2ab266e8fcd01ed4576b153e71fe18d26009532d86461b503a23c7720eb230ea",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-block.json",
+   "sha256": "feb9ef075ab4ce8822c61d0f7f4930ec77587c534e841b2141a7cf8505ba34b4",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-bricks-type-a.json",
+   "sha256": "1928d6b1e8266a8856ecfbbf210c8672ea9ba8eef39248af05fca4f46be0bd27",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-bricks-type-b.json",
+   "sha256": "a21417954fc5a9d29f7c989f18e6cdfc6ea08b97a08f43334de1a856cad003ea",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-cables-type-a.json",
+   "sha256": "b5bb0814e51e5662ce64b93ee80de5d12710575a05e07a69cf6ac0527f7d9572",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-cables-type-b.json",
+   "sha256": "3e9bbad8aec8d6db05e59fd2ff2f9fc2cbf9be3b750aabce7a423e8e8dc60942",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-dumpster-closed.json",
+   "sha256": "b090fc06afe15cf146498f9f2e7608781c1b07eec5a9f6b7d917a73318370833",
+   "size": 220
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-dumpster-open.json",
+   "sha256": "b45a2d8c99d0ea246a70899943a60fe5870a3bb2ef3bdb37ea5d4a839e8baf8b",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-light-double.json",
+   "sha256": "757c4a459664ca6d7b45de2f363107f3d4b988ee4f97a4ff369480e3282153ee",
+   "size": 262
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-light-single.json",
+   "sha256": "a49f5a7a50622fbf02851815108af8a27fe4c5859df4cfe502bd81492ac18c63",
+   "size": 263
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_detail-light-traffic.json",
+   "sha256": "6f2a935e95a9916a3898fe21be79ea2db25b5a7ada9e80975014c6d51a25ca47",
+   "size": 266
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_door-type-a.json",
+   "sha256": "e4554eedfba8872440497097e1d051b4dcfd13bcb45257951ec34c37dd4f05d4",
+   "size": 250
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_door-type-b.json",
+   "sha256": "1415f53ba7d5b1f4e3862458c03c6ac080c940870d321992302dc81b7cbef1be",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_pallet-small.json",
+   "sha256": "a76177009d35dbb4d52cc80003c6d3bc39a0ecf8b80a16b40440261c5b899196",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_pallet.json",
+   "sha256": "180c7119b8b6d1275c661e9dd57dbae9555f14203dcb2274425b6129a009816d",
+   "size": 185
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_planks.json",
+   "sha256": "fc0cb6682a603257c370961a38d9d7ec698ba94b0b4a18031e8434bc0a187aa3",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_roof-metal-poles.json",
+   "sha256": "99dfcc03f0b643584da0c6f36bdf2974112de4b5120f35b1be2a7e95ae94a820",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_roof-metal-type-a.json",
+   "sha256": "cb77a0495cef20b453037ed9757fe47755503e0ad32932f918e5944d1b2b70f4",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_roof-metal-type-b.json",
+   "sha256": "1713b8ed3a999a1255b46fbb54aaf4956e9b8521bf7808e2a3693dd0c6fee9c3",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_scaffolding-floor.json",
+   "sha256": "240ebfdb97bf485d4ce661b36db942b796f2d22c341b531827bbcee91f373327",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_scaffolding-poles.json",
+   "sha256": "fb6f5cecc374245da74a6c7f6690cae65144914e6ee56e737f1317f031685d50",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_scaffolding-structure.json",
+   "sha256": "9c03f83d227beacb210db65b9c3a469f778f17037cda0471bda2cba4a50f13ee",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-column-painted.json",
+   "sha256": "85e760ad7ea7124b1b849f0b5c2f8db8c624f073ccbbd2e824fffe7577b85f9e",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-column.json",
+   "sha256": "2ee41f3fc4ea4a7cb744e8407d085888b5ae5b705dd9185b4dcdd69aebbdc20a",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-corner-painted.json",
+   "sha256": "cc0cd79d1ecd1f50be050599f022d4ea2d30bd0966776f711573bbedc49c158f",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-corner.json",
+   "sha256": "9453e4bc2ec8224a220830b4e1dfefbc3598eceff146e5b5038a20b093e213ee",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-detail-painted.json",
+   "sha256": "c50b1e26b5d7feef70c14aad8ab0a49da38bf9f25acf04eb028d60b433dbc5f8",
+   "size": 216
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-detail.json",
+   "sha256": "7d9008257d83808c0e68b93211c92f4da96c862f8a35715bf9e55b00e986a972",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-diagonal.json",
+   "sha256": "260ea62076140cd0d205997691f6c2739d322870df8dec487c527e6996e16ee5",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-door.json",
+   "sha256": "158d7806c55f5021f34214c8c6f2e4d3d0cafaa0bef50d6366672597b490958d",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-flat-garage.json",
+   "sha256": "4cbca18d2f845c382880ab1139c04f2cd530184bd42bbfdfa87321ca66f5d783",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-flat-painted.json",
+   "sha256": "6e83af60118549df5b569a61b067da033fbc39dd7093dda657c6c6b2e59e7ee7",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-flat-window.json",
+   "sha256": "08421a91a5c110f1b87a574c1380ccc84f06786ab8809215d8034d438fb5e16c",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-flat.json",
+   "sha256": "93a7ca06965786dc0dd6215b67b23e6e9a619c551c513f3a2db5acdb3d3a22fa",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-garage.json",
+   "sha256": "4821238a1cd6d63aa94736e50c3e4f74ae7d8ea5d128e69a66c8ea4956fc8388",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-low-painted.json",
+   "sha256": "4b8c648a1ce4a6b8ca42bfa613a7d5e48cc6aba00f58416407705d2506c9865b",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-low.json",
+   "sha256": "504681b3a41bf19d7bdf7ab3894fac0c7e899443be3e2c3c35333eefc4507535",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-open.json",
+   "sha256": "d9ceab09a2ec44edf16a9be3435dae6fa7035f5af925e1e9ca9c2459efe25e35",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-painted-diagonal.json",
+   "sha256": "b6dba61e3e1303d822c308b13a97ecdd58773e6786964871fb5d635cceffaf36",
+   "size": 220
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-painted.json",
+   "sha256": "c91fd32e28b006abe1778662b25db0c5e553c391fdb8c3f2e08bf8424ea363e3",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-roof-detailed.json",
+   "sha256": "c27d43b8ba1c3bd07f4a0a89fb78e0aac665ff1e2e281ad964720ecfc9f505ed",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-roof-slant-detailed.json",
+   "sha256": "2106041b8cef39c07f130b0d43e8af3bbd7944d49de457baa67a1eeb7e0c0ecc",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-roof-slant.json",
+   "sha256": "480b7958e857cde701d6729031882c03a905f9b60ef17e6123d4bda0642062c8",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-roof.json",
+   "sha256": "cb02b54ab71e082368e66ee3cc2684cbafa856ab22446db8d63d32c232ebcb87",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a-window.json",
+   "sha256": "ff5efed38ddbda97b629baa4f28d999e8ca40c55ba10431567e4d42557507e51",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-a.json",
+   "sha256": "e55c330ff3f0d57de277e8998a82019d9ddae5fd5955f2b0ff77a43f0054f6e6",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-column.json",
+   "sha256": "4d27d89b77589416ae3cda799f1d7824fa188da9e4d8ab5392b5483e3e3c596c",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-corner.json",
+   "sha256": "cb21babd698a6ab157c4c5490f040998e6fe249d5801e2479b47e64b26cae276",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-detail-painted.json",
+   "sha256": "263339d05a1d4b718f279e3f34ef7d8e005c3f5c3746500925105ba8b6621c43",
+   "size": 216
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-diagonal.json",
+   "sha256": "0b477314a9e2befe839c9184a35bd9fc7a6fd3ed72bc02fc46e0e36739edd8a6",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-door.json",
+   "sha256": "c2722598efdc76b0bffeb06b55e769066e7a19675eba475af0b13463cb80c220",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-flat-garage.json",
+   "sha256": "e47e883404ae5620cd6843317b958d2304159746bc43775b36e3dfec6fbb2ac7",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-flat-window.json",
+   "sha256": "60c751afabb6c3aaaef64c34b09b59a52b9092afb31cf2987735dfb1655c6ae0",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-flat.json",
+   "sha256": "da5f8086cfee9ef0aeebface070662b798c557ff703dae295ca424426ffdda7a",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-garage.json",
+   "sha256": "97573150eac926d600bc46d849cf9b56031b7a57c1ee6b837812694e94bcfe92",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-low.json",
+   "sha256": "4e779463d266fa6f3b143009994cf1129bc1442b0f1e948453db6f785e12e09a",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-open.json",
+   "sha256": "6235126b0a64df94458b97799c035f5c355632868fc78576100bdb92fe03f922",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-roof-detailed.json",
+   "sha256": "2e06b315aa89cf27e1b05df366f6eaa8e599f82c8427c79b61dbfa9c82cd7600",
+   "size": 218
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-roof-slant-detailed.json",
+   "sha256": "8d0b52c2f1e49af462922affc6c4f4f118adeaa0fe441bb5557345fdcd482610",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-roof-slant.json",
+   "sha256": "2faa33307a9c13c9ce805a15821dde1060f50552f24c927b26943af559ced604",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-roof.json",
+   "sha256": "640723c65ea9408282435ea2d38604ffd34461f1247abcb10e165541cf566fe8",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b-window.json",
+   "sha256": "666aebaa1466260e5a670131a9df01d8247ba58c03f5e03a47ec5bff7f4dc802",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-b.json",
+   "sha256": "d085407a5a29b11a956b35e1b44a198cb579f0a9f4520bc71a6fe553998c810a",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-broken-type-a.json",
+   "sha256": "994c68782146fdf48fc5534dc66eb47c7cdabacce146079b1c04bd945066410f",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-broken-type-b.json",
+   "sha256": "ce71ae28a47764dc440c4aca0083ee9a57c671e42a9d3aa95c089ec7657902e0",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-c-flat-low.json",
+   "sha256": "9e7498782d39ee01dca36f0197ffe490743cd99208b01acd31e63997be9046a4",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-c-flat.json",
+   "sha256": "3086cfb8605137162c695306f7e364c3083e2ef9fe5e1f7f790e03636b045210",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-fence.json",
+   "sha256": "2eff34d700b9a70732a3a235ee046aae03e81fabd864512293956f41bc58bfe2",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-steps-type-a.json",
+   "sha256": "e5f46969c74d439a902fb512ddcc443298b86700bdcb088246a241f0bc9ee82a",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-steps-type-b.json",
+   "sha256": "90cd0cda498f018616ab57a7a3c2e90e0ce0ed690249257674cb4cc52e74c67b",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-type-a.json",
+   "sha256": "f95f8147c98306c75743f9cd5d0a755016e68b7fa945ee94bc517b8d269297c6",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_wall-type-b.json",
+   "sha256": "94bb08fe7ec20d937de928b6efc34afb63a12e53c47c8aff01b91a9e31c98b49",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_window-small-type-a.json",
+   "sha256": "cfb1f7a6d4b5a4e7a20699ae4b229e428ea4491d3e350faf0715e98197ea7ba9",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_window-small-type-b.json",
+   "sha256": "b7cc19cfaa6fc65e7fd2ed2496f9e2f38273c4e9e2b19eeef52151eda30dbf54",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_window-wide-type-a.json",
+   "sha256": "a8bad26d069660b0b5568798278e897a12e57edaeaa5ce84255d53821afff6de",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_window-wide-type-b.json",
+   "sha256": "b9113334d65e4bcf48d17c0d58f4fc9c1555d6881cb2a2821c0bb41cb7bc8210",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_window-wide-type-c.json",
+   "sha256": "a017f5a72f2d2b20efd4df45d0071e78ec22e660d151bf61b3a25d96ac37f996",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_retro-urban_window-wide-type-d.json",
+   "sha256": "0021b4d289300a932d4102304bf1e3ce47a6606858269e2380cf176f1aeaa427",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_skaterMaleA.json",
+   "sha256": "2eb2e1ae14eb1c795c37393887b95ba00a38bc078af68895fcc7b5109bcd2c2f",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-a.json",
+   "sha256": "0db66412f1b3978f0b3c99370b51f4eeb65c02b5c9cbc9276fd28bb4a01f197d",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-b.json",
+   "sha256": "7be45c73b3b13b680d8ea714de3ee87997e91ebb9ac957c3007177d56af88c48",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-c.json",
+   "sha256": "cafd1e9d8985362f594ba987e6befb0ced19da6c905ab0bf828f3b6929d6b720",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-d.json",
+   "sha256": "1866a0b245f5eaf691bf1ad49d9753aed6b8066d6e6aedc355da374f8052cad9",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-e.json",
+   "sha256": "0083470270e129dd2e5a1f0c5b5d80dbd205d46c9ef6adac726a20c51402a112",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-f.json",
+   "sha256": "e725575dd83e7876e3cd3f9c51e98ee59bf7bf19c98c09748310a999e847df31",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-g.json",
+   "sha256": "a4a99a1141062ca43cdd7026a58213ecf74ba70c857aa3d4a6eabf3b60c0dc84",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-h.json",
+   "sha256": "df5c654b16adf6815347e8fdc8fbef9eb31e5c9329dea654fc5200401f3ba833",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-i.json",
+   "sha256": "ff0abd8d515f6b9adab1e612535579aa5b06db7038e2c13c4a44b322d45615ce",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-j.json",
+   "sha256": "65a6631c298269412a045cbf9e393671b9f062b753efb162461c1ec4b930c44f",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-k.json",
+   "sha256": "364b2b56855f4ee988d8e618939acd9d31ff827328fdb5dd611cbd257e2bf0a6",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-l.json",
+   "sha256": "18b216e5f0dddc5fad5269c60e9310240e2edd5b8d16e19a9883e2a4801b7077",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-m.json",
+   "sha256": "9f59b8af0dd156f245b0d0db7e0dc5ba811075bf68456a0dc8c9bde82c0c90ae",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-n.json",
+   "sha256": "049f8b9613fa60c637b77869a4592adad50392b69a6d4898f17a07b65212ff06",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-o.json",
+   "sha256": "f3449589487f1dbfaecb8f9a258eef2c54dbeeca60f3b1011a913c4c18b4fe1e",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-p.json",
+   "sha256": "c44f3d57e11c713f4a372660dc55a56c3605f1f8b2262299aec229a54d17beab",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-q.json",
+   "sha256": "6534b4e8829cbc528220ca89e4501ba6b7aba8d1439f427ce7d8ee8d73e0bdad",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-r.json",
+   "sha256": "8a8bd7e96eb1eb90a3a2d1587b031c129df96cb6b2617d84551aa2e3a3c2b5b8",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-s.json",
+   "sha256": "b3d57724861e495f153d716a90d77ae9e5cc2952dffc24ae176cc765247826ad",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-t.json",
+   "sha256": "2144e479c008a1445fb7bc7fa5dad4083f1de26cc349f2c0d66a351468fa87e6",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_building-type-u.json",
+   "sha256": "794e4ee7ab27876a407343b76ca6d2059e47f2455e501a5d5c48daed1319b8b6",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence-1x2.json",
+   "sha256": "d681e45dd53982284975f3ed3be978940123f954eac4575d6efdebdb52944c5d",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence-1x3.json",
+   "sha256": "324dcdf611aa398e0a5643d2a304205155a131d9c0e29a1795df457980ada4ad",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence-1x4.json",
+   "sha256": "2a522241a1738eec331ab657ac2c789bb85bea4fdd659f84eddeae3271fe79ac",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence-2x2.json",
+   "sha256": "6bc80d2962ccbed09fd549b2174caca26b23cedacbeca8234bb308538c583a44",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence-2x3.json",
+   "sha256": "7bd1f454071eda1bff3be655977c9314268666c954aec91121e41b114e407b44",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence-3x2.json",
+   "sha256": "7708d1044ecede5a9cb871fdc6b1bf61c755c24159ab450d94b8bbbaa2d167c4",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence-3x3.json",
+   "sha256": "6583cbc6f66e02e4751d0da23129c466b6697a3d914eb8795e53c29fad3faf44",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence-low.json",
+   "sha256": "b5754205eca591b41dc7696640e3a2bd1ea83e687c24b8245e917954a6cd4e98",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_fence.json",
+   "sha256": "5e3c8ffb04eff0681bfab2442c6a0c8fbdc98cd8af1d51f5886849c1c218d82e",
+   "size": 175
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_suburban_planter.json",
+   "sha256": "4fa416c82b37d3947505519f4bbce94329c8eda1d049cfcae7e2d068a26ef013",
+   "size": 181
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-kenney_survivorFemaleA.json",
+   "sha256": "7934f26fc253b07710f024be6fb2dbfc06c32388d7b2c23a5b351cdaf3641f08",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-korean_fire_extinguisher_01.json",
+   "sha256": "2e1a054eb73d383b2fe12a054a744299a25c0dd5633687f0bff399845c170a5e",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-korean_public_payphone_01.json",
+   "sha256": "ab942b17119433c1454263acb347ba8a8575fac879063d4794040570e371741d",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-ladder_sectioned_01.json",
+   "sha256": "bc75137523dbab50a4eb910470ee4ec42b39b447bb88a39f9971083bfbc6725c",
+   "size": 287
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-large_iron_gate.json",
+   "sha256": "51c66af1d0c727d36d801cd5cdf2d362c0d2985ea9ba7b484f288d17a3cdce98",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-lateral_sea_marker.json",
+   "sha256": "54a5f65572fa37ed07dd196f7cfb8f3805809e8ffe2c901e12be4e4575cbf6fb",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-life_jacket.json",
+   "sha256": "62b193f51598b8db486984a3cc9a65e5e10b94fc13ef026a927e9a32697344e9",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-lifebuoy.json",
+   "sha256": "3d2b92f1c2a7a915b6795471d3e7be22a289f576ae69cea841c1b694e7d1e78d",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-medical_box.json",
+   "sha256": "88a53d47c468470865014d8d0158d4fa62c76a85f265fe89e6153932a336939d",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-medical_tape.json",
+   "sha256": "09174db06f71c3c0b336c11f664e19abc2205abf80830d6795e6129ab076d66c",
+   "size": 191
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-metal_detector.json",
+   "sha256": "e8aac695bc0d7f19e3a9994caceb8005fedf49e877897cad1fed4df2e7072c37",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-metal_jerrycan.json",
+   "sha256": "3ed5f3935f25bccf41f20ed221c5ea2282dfbfac2da34ed320599029c5d65fc5",
+   "size": 236
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-metal_jerrycan_green.json",
+   "sha256": "025dc19699b1df5bb169dbcb6c5650c3d379381719e78d05b7fc35a10b22c774",
+   "size": 235
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-metal_office_desk.json",
+   "sha256": "d38e605403e9c1c17706939e22bbedf9bb3a8ffddbac37d6af7fb04574607e87",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-metal_stool_01.json",
+   "sha256": "a7f30129e794dfd7b3d41ab29b881d7329812f0ba3a989c73dffcdf69456b881",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-metal_tool_chest.json",
+   "sha256": "720a674fa847930d9c12695367ed463df0186c84c71cb5b4239c964fca13ff55",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-metal_toolbox.json",
+   "sha256": "28d363fb3e3be6531bf7e98bb1ba221ff34538a73134b4b6f69b47d49f5c943c",
+   "size": 179
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-metal_trash_can.json",
+   "sha256": "586760d7d917f4d8497cbf138946086b8d1261bb3dd92a50380c1d06d7f9ba40",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modern_ceiling_lamp_01.json",
+   "sha256": "ce1c923400aaec4e701ed65f1e67d00443e339bcd5a5c3c39232d1fa30d3b1a0",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modern_wooden_cabinet.json",
+   "sha256": "4205c380fb937b23d9ea23859d5da111910f6a95e149f328b3a2eaedd1d48863",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_chainlink_fence.json",
+   "sha256": "3d039f7a9a38b06e66002581455b4f0a53754dbabf6712d471967787251de0da",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_electric_cables.json",
+   "sha256": "5f3a475aef06734c906ba04df6d97fa94c08f737ee168f7aafc4107ab3db522e",
+   "size": 259
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_electricity_poles.json",
+   "sha256": "f59eaf9ae32b17d87b4f5c71b4bd041c51acb038aff1a168c3309d85b5ffc57e",
+   "size": 341
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_factory_facade.json",
+   "sha256": "9aa230e3694a7abe1830344166b5323527f658c8d0ef3cb5745c1999f2bcd70f",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_fire_escape.json",
+   "sha256": "8b2ffa8db54721c1c693840e87febe4900b1e41c635e6c73aaf1d95dc915f5f1",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_metal_gutter.json",
+   "sha256": "3040f0856c527c1abe9264ad1fee57b1c49c4b38061e729ddb0ca65f9b1ef027",
+   "size": 237
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_pipes.json",
+   "sha256": "b0baadce77de79bbbfbb278c7391bea6e767e3cc8ed8738c22c53670b57dde74",
+   "size": 280
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_street_seating.json",
+   "sha256": "5629ec6bc70e703f88f9a43620a6b0ecbb5cbfe28dd791404994c4ef29a3fda5",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_urban_apartments_facade.json",
+   "sha256": "6b851559a06ce57e4e85cccfd304bc63e5e005678d8806c3b5d02336e23f31b7",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-modular_wooden_pier.json",
+   "sha256": "ca5ccd2b6beac1e26a7016c9097bc8f510e4eca18abdf192bb6d6d25b99b1e90",
+   "size": 345
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-moss_01.json",
+   "sha256": "b3b7b6c48687efbb6658d05a8aea668163c8643c6bbd6fd73acef428c806bcdc",
+   "size": 169
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-mountainside.json",
+   "sha256": "b0db3c14262231a5605bf6057e047bbed62c6c1d27bfbc5e4f85761ab7ccba2a",
+   "size": 348
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-mounted_fluorescent_lights.json",
+   "sha256": "52e4437deb71adca0690fd2f92fd9e6ef776c00845636fc9b199982175f1a336",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-multi_cleaner_5_litre.json",
+   "sha256": "57494a437e9bcef1761965dea2462e42ef66b8874fa3999ac6f34f83af5da01f",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-namaqualand_boulder_02.json",
+   "sha256": "68c105b9715a9248191574e2c64fce8f3fe7993a4a0f5615afc7b36a887429dc",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-nettle_plant.json",
+   "sha256": "372684f2fa4ae97afe4841ae84e5102859c36e5a755b94e38b593a9e36925bdb",
+   "size": 177
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-ocean_buoy.json",
+   "sha256": "b0fc500fcceb79a914f3d7118622ef78a50a94790a0a22cca9952707bc33a23b",
+   "size": 192
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_an2.json",
+   "sha256": "dc386b57c278b854992252c8ffa04dc18ca4a07a640362651dd838172ad6192a",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_an2_estavellat.json",
+   "sha256": "f9ff707feb3dc0c7ab277360eb25a0b9fa6e47c99c4821f07e0dc29c4769f116",
+   "size": 292
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_avio_bimotor.json",
+   "sha256": "6b59cd06b491f0c6d3d9d567ca2983845ebbfe09725fac6154b3daa6a9788c14",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_avioneta.json",
+   "sha256": "8d5961e876d4518c9f7d03542d3e2d1b5610b07a30c108513529c4fc7ab59c4d",
+   "size": 232
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_bido_gasolina.json",
+   "sha256": "99ca5a59be5e32ffaf84e9224ac6667aa25fdab5b30953d51d545f60e306f720",
+   "size": 346
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_bloc_pisos_16_plantes.json",
+   "sha256": "a66e14a966340f40e7e74b90fba4b6b23f854f824252c93d50e6f3579303155f",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_bloc_pisos_9_plantes.json",
+   "sha256": "9ce84a52f6a92c72959e36baf440525174f1c789c1470da36f3a41d8d277dd3f",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_casa_habitable.json",
+   "sha256": "8131f30c483879fbe2c23b9f1b8fbee98ca1fb26a9ce9f7e003f460336ab379f",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_con_precaucio.json",
+   "sha256": "0ecf439808169b5b390e788c8427dc0ede819e63abfd6c9f90127e277761c981",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_con_transit.json",
+   "sha256": "2fc45f1bb88b00b93f738f1ca6daa44c743a28e591deb682a04974d844ef7174",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_escola.json",
+   "sha256": "9c646f64497c86b354dcecd1f1a7975f1fcd8578c3eba13c2ed0178db5a06949",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_excavadora.json",
+   "sha256": "97d5a90ee63dc7f55ea82f9a86ab01a5256ba412e64a2cd023864646d3771999",
+   "size": 280
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_helicopter_cos.json",
+   "sha256": "f0155fe254740afe25bd6b9b637c8c7be67c6ef7d9c7c65bd31c07ba1604563b",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_helicopter_pales.json",
+   "sha256": "ebf3d88c8dc2880a8a91c660ecac0d00aa47cd2859a0a445e89208ffb9ac0358",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_hospital.json",
+   "sha256": "5c3224833ee0711fa0bc22acf34fcbf97d819b717fc4fe032c67d37b6bbd897a",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_building.json",
+   "sha256": "1702195ee542de1ac2e2c4d0bce0b36ee7c306f44bc7e9a7e65ed1245b62d11f",
+   "size": 304
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_construction_materials.json",
+   "sha256": "ed62a51a52d96b32bc1165299f85ee84aa1bab42e88ddab7fd4b7b3b6fbaba8d",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_containers.json",
+   "sha256": "f1a94d5c5edfd78f7706f291bb33193938b5021f8981a85b284563592dc00861",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_containers_cargo.json",
+   "sha256": "ff151d009596d00886d273c8841eea725be8490cc5d57ff229502b6674cb1d02",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_containers_office.json",
+   "sha256": "24121e8e5d08ccd92dc53ed30d0ffae89d01a7ba8de21978ab2bd5721f13255f",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_crane_mounted.json",
+   "sha256": "ce88368ceef721d21ade374f660cdde767ac23b128c33ff87bd49034360ea629",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_crane_on_ground.json",
+   "sha256": "8346d435aff7e51eb0d8aa8a007e17cfc3be93815017affcf0a9b46b4344d135",
+   "size": 242
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_fence.json",
+   "sha256": "707c9cdf7db8b7def09055e1009c86df31122208dd0a6a3cb02de443fc8fcc49",
+   "size": 283
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_ramp.json",
+   "sha256": "1f04eebdb6353c99a0df7e9abaa85ac01cfd2157fa5a7556138669352a3892d3",
+   "size": 188
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oga_obra_trucks.json",
+   "sha256": "322f72211f92416318ef7242eec56512bccd63c3b45f053c839c7271d85e6998",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-oil_tin.json",
+   "sha256": "24afe9809c10b5667912ae3e7f7898e778cb6394929c88ee7b1137980556baf1",
+   "size": 177
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-old_bed_frame.json",
+   "sha256": "ffd9d10b18ae34663ac128a558573a1b878ee6c3e1035cc83adc86c1503f41fa",
+   "size": 171
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-old_gas_mask.json",
+   "sha256": "3c6e81a198151e94ee4934878b9a1c59aa5fa80e616da3fada0b12c23bd7977f",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-old_military_compressor.json",
+   "sha256": "8b7706f0205ed5a1dd746a62d8cb19334d994f77de4c28ebe6054a96be7fc577",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-old_tyre.json",
+   "sha256": "01881dc4ef27702324d6c07db2aa20be6cbf61d2aa7ac3b83ba3ae07d358d406",
+   "size": 267
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-outdoor_table_chair_set_01.json",
+   "sha256": "1fd2e3396c29179e304f01f24bc6cf7f750cc5b1d96e073064048e7b7102d8dc",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-overhead_crane.json",
+   "sha256": "83bb64ff59ffd23bb4d1f81a5c85306dc39bd7f2644a91ece3c1e85b8f7438d9",
+   "size": 287
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-painted_wooden_bench.json",
+   "sha256": "44993e9e80cc6c64c84e467b9618be2f72c78d23a9f3525898578040d4f5353b",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-pastic_torch_6v.json",
+   "sha256": "9559c55386b3d9a2045b345c5f873eee366e2d06cc9fbd85073d923cdaaa6725",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-picke_dirty_01.json",
+   "sha256": "5f9a4387aa548b6d8d450b173319e5a643a8761294d69b714e98186c94b3a962",
+   "size": 170
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-pine_roots.json",
+   "sha256": "176c6604724df08129128a2ffa055365d1a711c113f7a3586d5d5ab6703d9736",
+   "size": 179
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-pine_sapling_small.json",
+   "sha256": "baf4085f45d39992222133c2e6891720b63ad12b6166b73d04b4fd8bf5fa923b",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-pipe_wrench.json",
+   "sha256": "31f34d2a20a9eea3fadeddc9990f56586f5d0dcfc5c22ec30b8c4607313a0941",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-planter_box_01.json",
+   "sha256": "313b2bcfa46f03104725abdba145dc7e946302c69372b38d24f00d552d30749d",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-planter_box_02.json",
+   "sha256": "6328f86a6c8db421fbf24c9d6738ad9235458b2edc6a6da94638311de722b7ad",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-planter_box_03.json",
+   "sha256": "268282f19521b093c7c3dfa9f4500522cbd1e2761b419e4bc5f59b5685d1f571",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-planter_pot_clay.json",
+   "sha256": "de2edb2f768483211b631c02bd67d1d7ca339ef03ea865d71bf796c3f2804a2b",
+   "size": 190
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-plastic_bottle_gallon.json",
+   "sha256": "51c1014a1473399bc1247bf959d984c900652f01d02461977317bf86e7ed8363",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-plastic_broom.json",
+   "sha256": "3b3b3b9e1aa3ae3f1a561ee2c617bd042fdb3677cedc59239d008c71f556c8d1",
+   "size": 250
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-plastic_container.json",
+   "sha256": "05be4f43d54a1aa2d6c1efd145956b7b1306d37bd56f396cc70357cbd7faaa33",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-plastic_crate_01.json",
+   "sha256": "da87d92bbbb3d68a7159ffe2e8f93cd80367f5928336fa737bb73fc28bf07f3f",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-plastic_crate_02.json",
+   "sha256": "640df89e8ca04b4f6b70fe3b961834f50c1448d3c50e6dddd6457931f92b4e23",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-plastic_crate_03.json",
+   "sha256": "98a299814c5f194800c9bea3ed6b8f8fdddf40202535c728ca3e0a845ebf2a29",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-plastic_jerrycan.json",
+   "sha256": "912ab24d69eec78d78d16bd5e08f26147b9b5d34e8ec81db64d360cab2109932",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-plastic_monobloc_chair_01.json",
+   "sha256": "97e4ed18a7e202736e7b3cf5eab36e5c0f4f8b7367b06350f9c679a7b415ac22",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-portable_generator.json",
+   "sha256": "6fb28431d893408d9660e70ddeeca2c3113fe0728212a8c681cdac1a71661aec",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-portable_searchlight.json",
+   "sha256": "5d466db8d56da04f1d4fced2e368d566b61ef36d41bb6f05c4197633e3b60682",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-portable_welding_cart.json",
+   "sha256": "58650b4c673f54734a161d1aafa134cfa0508e87ecde392d40511f277e7a27fa",
+   "size": 192
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-potted_plant_02.json",
+   "sha256": "2d7aeb27494e857383decd751a0918463d14bcc473b685acf7d12e6003e4de14",
+   "size": 188
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-potted_plant_04.json",
+   "sha256": "55c5a1e38e2ed5546f387abee6893a44ab225173b06682951d9a7d2345d900a5",
+   "size": 188
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-power_box_01.json",
+   "sha256": "81eee2ea97bb186cc4431115ea16a311b8c4e2ac635bbdce3fb6385f83422175",
+   "size": 261
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-propane_tank.json",
+   "sha256": "e1a9876df492f0da4190cbee0c080bf7f0050d5c2ceb04e8c981c53cdc4d30a9",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-propane_torch.json",
+   "sha256": "7e9fc93b156fbed43d1dc026eacd95f2ebf1e568ccccd35dde6bd45db4b395ec",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_BlueSoldier_Female.json",
+   "sha256": "c5c29675be63198fa3ddd7acbf95aa4e69f7ca90ac7c85be9c3fa83557b21bda",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_BlueSoldier_Male.json",
+   "sha256": "151a2eed064829fcf5b600654c814f5c29bb996c3e2eb21eb22338dbce71731a",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Casual2_Female.json",
+   "sha256": "6bc75b89a58b6f6502fdc1521dbd0c6747e7bb6a9b6b85761ebe9a3906f4dabe",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Casual2_Male.json",
+   "sha256": "49da609d069c09edfe5b10fb3e7606f2120e23e45b9f478c19c8b0782d92a521",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Casual3_Female.json",
+   "sha256": "baa264d9500c429d8d7dfd02667f44ad61ec48381b8d097b89ec032105566fe6",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Casual3_Male.json",
+   "sha256": "b2c6f071419bdc6f9f583d4b09577eebb5aecca0a240ecdfdbdce9c2771f6a6d",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Casual_Bald.json",
+   "sha256": "596a818c1496a948cba4229b361e4710bc0b34dc3bfafff204a7b5457bf19e29",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Casual_Female.json",
+   "sha256": "951e63bb81b4628ca75889f09eb8750957f5d1c9e83899cab1bc32cefd89fd92",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Casual_Male.json",
+   "sha256": "67e190aee9abb761474db6155fd0584e5fed2c01dd682b683699693d21d137af",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Chef_Female.json",
+   "sha256": "d1e6d8b1d6e1c6ca44c80d381d9b21c99a9a59588750e4246aacf9b8d943a9de",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Chef_Male.json",
+   "sha256": "ef44b867cdad3e4d6057eab39e5758e6935ebf974ed604af39da81a07a360659",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Cow.json",
+   "sha256": "78d0cefd5ef3ac86238bcb9b1bca3a542a0c3b44dd7d808a479a83f0b35c9043",
+   "size": 177
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Doctor_Female_Old.json",
+   "sha256": "5f87bb5d454361b323e1e016fed20661dec114019c6059d5c3597fca51c2c09f",
+   "size": 223
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Doctor_Female_Young.json",
+   "sha256": "446f81611ba5bd48fac09e862f4ae4eb7eb7942addb26c5bfa8dbc0a0a8a8e54",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Doctor_Male_Old.json",
+   "sha256": "1f7b21f1a1e5675773dde913554dbed3b205fef822870e2aa58b92355d4af627",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Doctor_Male_Young.json",
+   "sha256": "0cd260a14d4f2c84412725d3e99b3093110335f64a5cecb2810b3cd34619aa08",
+   "size": 223
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_LookingUp.json",
+   "sha256": "af2c324db1458bf17bf22bf056bf98b520399c9079e174d86177496919018fc1",
+   "size": 216
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_PickingUp.json",
+   "sha256": "7cdcfa79a1a7a34ddf1036a84b8526821760df4a72ad7d1bba80c16242ad043b",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_Running.json",
+   "sha256": "53f879ac8f5084909a10378bf7a7fd9c674ab7e4b92e94d780caeb8faf770a26",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_Sitting.json",
+   "sha256": "da7e073a0d5a171b2752eefa76c3844b66fef4e09df7d6dc07416c2fcb094963",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_Sitting_Cheering.json",
+   "sha256": "0d3c7c22e1195d571a45d006603afc5a384cf3696d8787fffc986f4b38595056",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_Standing.json",
+   "sha256": "a6265d15b5ccc4c50f2c09033167f99e5d8f9cadec17b477f737849db4b95ec9",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_Standing_CoveringEyes.json",
+   "sha256": "6a39d812c56443ae826e86bf3765de11c168976cf02c38f00b99706039ecd806",
+   "size": 242
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_Standing_Hips.json",
+   "sha256": "a63bdb9a56ee57aea7fcf30c7c7476e3de23b9199c6ee870ea5db058f3019d59",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Female_Walking.json",
+   "sha256": "fa52ed683c093f208cf77294c9bda9863cbdf9524c4952874dd38b8b003ad94e",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Horse.json",
+   "sha256": "de38ff93ff8d3be68b727c203e3c549bbea55a75906394b87a0a12110925eea6",
+   "size": 181
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Llama.json",
+   "sha256": "12050a8305070bce4276f193034abc701b29bb026a6e660d90eb52d3f7aeb1e8",
+   "size": 180
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_LookingUp.json",
+   "sha256": "3d415b50fcf5bf5b8ba988c0390e129c9c2256a95b6a2ce293a1d2f09692b8da",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_PickingUp.json",
+   "sha256": "28bd56d8af1e43d8d27fdcc552140d89c941a77a510935b8611ed68f385e64d6",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_Running.json",
+   "sha256": "d0882a28ce5511c644285a499d8e3b136594d19fdc3f33c80d0b6836764e2a88",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_Sitting.json",
+   "sha256": "dc2aec6439627318ee9c620a9496eb8630773f659d29a61d75f8fde2f64b4b15",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_Sitting_Cheering.json",
+   "sha256": "94a1925f5b8dd62bcc669f743aa8f96c4de2bb7483caa699f9f947ada5e4b8f1",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_Standing.json",
+   "sha256": "a74cf0afa84020fddc78c8e71943579601fece3bb2c6fbbe558ad5ecad106b3a",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_Standing_CoveringEyes.json",
+   "sha256": "eb57382a861b300a5b87573d6be283ecaea8e5fdd3243147b3cd5e5ad323581b",
+   "size": 240
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_Standing_Hips.json",
+   "sha256": "8a51f4dce8b7b2c4558849fae23b535d34474f1a8a00cd14c6b3fe080176adfb",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_Standing_Waving.json",
+   "sha256": "fc27043f16d3f1034b2888b6272c85facdbfd6d538f928bea8d924b13f1da5ed",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Male_Walking.json",
+   "sha256": "32c5c26e4276a9d427f18dc3d41ee333a7119c01a2187d0038bc879261ebb35b",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_OldClassy_Female.json",
+   "sha256": "1d6b0879f55763533af72c0a154727ede06eb24175077cdda5263de65cf522c2",
+   "size": 232
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_OldClassy_Male.json",
+   "sha256": "075ae8144bf7d8c42eae102940fe94a7b1a6cfb9a4a6a1493b4a27105be06d8c",
+   "size": 230
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Pig.json",
+   "sha256": "f8e5073e5422a484256c811e7fe7cb36463dbc9c4c408689799f9c1a0a1e52ce",
+   "size": 177
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Pug.json",
+   "sha256": "ca26fe8c5d9ec6984e366ddcc95743ea45ddc64aa8b7b876f24b609d2579b3c9",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Pug_anim.json",
+   "sha256": "a61fe9b0c961ef487571e73836f18fb90c0046242ede1ef75849de36796ed8f5",
+   "size": 190
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Sheep.json",
+   "sha256": "c83555f1a9c309dc58147444bdedd696c180e044d453116aa83a267fa6ed463a",
+   "size": 181
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Sign_NoParking.json",
+   "sha256": "815072543594e545cfa8371946c90d84fde900a6f7f4a3e231fcd57b5bb36067",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Sign_Stop.json",
+   "sha256": "b8068fd1121d958cd98895e0283794bebe3b07517d1b763dec4cc8ebce686196",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Sign_Triangle.json",
+   "sha256": "498230cf11c533fefb18d61058a3a43eac0c986d5f316e8bdcf56d596eb8a2f0",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Streetlight_Double.json",
+   "sha256": "b41458e0ce5beaac604caae6bdb90ae36cc21bd2a7f7da8fe34cbbf359044d1c",
+   "size": 299
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Streetlight_Single.json",
+   "sha256": "ab951e5fcb2d7655a7dcb401361bd421377b1fbed373598f57485849c8755945",
+   "size": 300
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Streetlight_Triple.json",
+   "sha256": "433759240058b3fc2f1acc9cde749dfa1061ff8990ed26fa7be1b51dca60a1b7",
+   "size": 300
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Suit_Female.json",
+   "sha256": "275d65b84ea5e36b929451e24cb87bdf0d90d325b87a6d0d94029e15c1c790f8",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Suit_Male.json",
+   "sha256": "ad6f23630b8d57145e2698b767c4cbeba74807110833e66c4432f02c8f6c5b67",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Woman_Standing_Waving.json",
+   "sha256": "d24cccb6ca4ae2e9f890853110bd6c480fb9dca13f7d0b7c137799bfcd8fce11",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Worker_Female.json",
+   "sha256": "a976aafe22fefcfe289e8302e24b72356288436e86d3aa2873547c861ea93c0a",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Worker_Male.json",
+   "sha256": "813cf20d1fdd70c7ccd627db5b143a3de7e0ba0253cf8c49435ab06673c72fb6",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quaternius_Zebra.json",
+   "sha256": "f6f2a011c222a1222357429f8387a36c6ad3633e2ba693156a0e10763f9d246a",
+   "size": 180
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-quiver_tree_02.json",
+   "sha256": "975426414e673d6847cdecc6b3438565da71d5472a906b91bc46e7c4d1353fed",
+   "size": 190
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_ambulance.json",
+   "sha256": "4ac28e7aee9141386c4510d951eeeac5632c1821d3eb52cc1db642806979fb2d",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_bus.json",
+   "sha256": "435dedf42b01b47a6be774c5d267e85d0eef945a6d3f520ea27d8ae0fde8a73c",
+   "size": 220
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_firetruck.json",
+   "sha256": "aeda6d30593de2a5b9833c05855741e8e81b36cc9d87790eafdf595f742165b9",
+   "size": 279
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_hatchback.json",
+   "sha256": "dc8a3aad159c9b78844cce2a0fb65afcfaff8e4d90f86933f41d72ecb38940f3",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_limousine.json",
+   "sha256": "28a1615074dfe04c69265b3a537bcb50921d927bf09b61e2646ddb210f43a8be",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_monster_truck.json",
+   "sha256": "8c85e6d13184a435d1bdcde8f67503f3e7d76756a025c159bc84a4092aa1b6ce",
+   "size": 235
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_muscle.json",
+   "sha256": "f67106fc91a6b958d78484e136292e465b37d9825acd89e2dacc449cf4cb4d39",
+   "size": 231
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_muscle_2.json",
+   "sha256": "16125c5daf9151c8138457d18ac79f449b761ccca9edd01b8dd63985f0e6bd04",
+   "size": 233
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_pickup.json",
+   "sha256": "be2c2a9bc65b9009157d7b3097f46f9123b708342c3c0304b27c81e8125b982a",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_police_muscle.json",
+   "sha256": "315106d5f07136e9d5b208cdfc1c32761ffd27c7cd09f6641b40a9444f29bf7e",
+   "size": 277
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_police_sedan.json",
+   "sha256": "d7bcf517da00b7f6afabba2cb713cb2b10f16aff5055c55809520e0f38becf7e",
+   "size": 265
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_police_sports.json",
+   "sha256": "753ce694155e6b0a79258561c72042731fdcea20702277265e4615a37ec3f9a7",
+   "size": 275
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_police_suv.json",
+   "sha256": "a8da7baef6f4bdc9b1baafc6c72043204b8cd75bd51702a1155d3498bea5beba",
+   "size": 241
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_roadster.json",
+   "sha256": "a380214deedc261de7a97a86a00eea3469ce417918a20edb69b9656a34c423e2",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_sedan.json",
+   "sha256": "d88367c24132521c9ab8a610229e8d62f61a052e84a9aba50efb6391b80e52ff",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_sports.json",
+   "sha256": "0c1a640fd4e977f864822506d8420d0a161b208d60e786d7269bd317ef5cfbbb",
+   "size": 223
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_suv.json",
+   "sha256": "8582f3c15a3173a80446a3d54fe1b6935240ee6919acdadf41aa8e66993acd18",
+   "size": 223
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_taxi.json",
+   "sha256": "a2a1c6b6d652c0bdc1bb7b893c2a64e9c38f5cab8643e11f1ac237fa80ca995a",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_truck.json",
+   "sha256": "fb4515c279e5e9dbd75941418ef128a528ae3191ff66018d4548acf45ec71877",
+   "size": 220
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_truck_with_trailer.json",
+   "sha256": "b38264fc95376e7a980e62e3d04ee0dd90bef44a4bd7813f075bae7ebe326f56",
+   "size": 379
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rgsdev_van.json",
+   "sha256": "028c00e990e805e546825149d79456c9c5dc878340b6853da7be92d97a36b988",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rock_07.json",
+   "sha256": "9069fcf1828d2180871bcf672e3f11486486383e4e6e4b481df1efc671d626c5",
+   "size": 171
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rock_09.json",
+   "sha256": "0fbc9f3a7ab0e0f2a607f13048d0127403535e1f6f308bc89619f7073a32384d",
+   "size": 171
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rock_moss_set_01.json",
+   "sha256": "ef4ef7815e1769ef043691cab0e3095fc291ee43a317dcb80d85c4e9ceba2c97",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rollershutter_door.json",
+   "sha256": "459173365806516570c593cc17737f988ff2768dd8864fb43e55ac17e1405bbb",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rollershutter_window_01.json",
+   "sha256": "00f13c58d90eb35524f880068132cb1fe17d92d4b67dc91203b5cc2ba1fc79a4",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rollershutter_window_02.json",
+   "sha256": "b80178e0380d9e18e99a2ce959a8bbd62fd4d22a0dd28eadc0c9325780e24183",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rollershutter_window_03.json",
+   "sha256": "311e6066f197ad15663f054d9e2ff60ee88c25fcdd997f4058008de5f94ff17b",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rubber_boots.json",
+   "sha256": "6b0e4b348de58cb62c29c4135d1f08eff9928497621c8202d65c9d4937dee7e8",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rusted_spade_01.json",
+   "sha256": "f0b519d8cff72dd21776c0a2de0239d14063546b3ac595786734e5297c8e5ff9",
+   "size": 172
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rusted_wheel_rim_01.json",
+   "sha256": "87d23f753c840a6daa4b4c8a960751830d2518a7885b43170caf7e2b715b72a4",
+   "size": 281
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-rusted_wheel_rim_02.json",
+   "sha256": "c330e85b8fe7e74f3a5f7f27ac3658c9b653b414251e8087410b1f0f7ce8a437",
+   "size": 281
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-security_camera_01.json",
+   "sha256": "2b39f31e910097ab75df8c2ac0e68613f3d495450e1346786fec7553ddc29edc",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-security_camera_02.json",
+   "sha256": "eb5ca834eb5b2622dd9f9109bb647086c50c59af870b566fdffba76d779c2cd5",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-security_light.json",
+   "sha256": "5e4fcaef02c4b8e097e53a55c40e199f234a08ac51a434f680c37ea097dc8ad2",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-ship_pinnace.json",
+   "sha256": "a0ad4cc432ae209a5c472c9b320e9ef984bd66940c0db198e110e27e6ddb9f56",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-shrub_01.json",
+   "sha256": "715afa9a572079c0451aa375e755fdf533883a0e41fa7cd2d77cc8e0cfa05ba5",
+   "size": 173
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-shrub_02.json",
+   "sha256": "2803f3955a24ea5ad5b06eb61b8a6431270b0a5d6b3b5f0618a8634a5195dbf3",
+   "size": 173
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-shrub_03.json",
+   "sha256": "e7db0b67cc869319ba4186fea9ae9eed0638e63e99b12b31461bb772645da4f6",
+   "size": 173
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-shrub_04.json",
+   "sha256": "ce17d91b530f605d5cc50991d3d70d0c62a6e8aaf7c7ed12f92584708fa70e7d",
+   "size": 173
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-signal_flashlight.json",
+   "sha256": "8f60946ab7adfa0a95a224773eecc78b268d6d889b1a7d84c8fb5892f0269a1e",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-sledgehammer_01.json",
+   "sha256": "a9dd42b360a4d26d2f604a49d7407b82b259a5456ffafc072209b7ddef312bf8",
+   "size": 240
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-small_lpg_tank.json",
+   "sha256": "6ee2b9bb4956589692bff2acc6a48498da287749107e1b5dff8702c8dc2dd868",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-small_plastic_torch.json",
+   "sha256": "b49ce934b7c2dfbfe84628aa5a7273e5cdfe0fef3b92054d1909ccb9e337a879",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-sofa_02.json",
+   "sha256": "6b538fac064aa68e8bcc63e61b4f7d1423693154ff0e37db0aaae69f71d4e21d",
+   "size": 168
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-spray_paint_bottles.json",
+   "sha256": "b484cd1dde6114a40d497667e88eb70ed426fb1b04a573fdb61e1947939284ae",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-standing_chalkboard_01.json",
+   "sha256": "0ef912bc5b828e7fafbda5a9ca0885940a89663678134e780660700b07ff2db4",
+   "size": 250
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-steel_frame_shelves_01.json",
+   "sha256": "f99b0d84d04044cb9e0bcda63ee78b33bf3801073b68c24971ecccb3b653b717",
+   "size": 376
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-steel_frame_shelves_02.json",
+   "sha256": "36ece9c10150d601c8bfdd959184c7816c887e09c4a74e143f570c0a8f5fafe2",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-steel_frame_shelves_03.json",
+   "sha256": "d9109676950e351dfe4316ca0a9866b0ff45913cde955e539efafe5912474c8f",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-stone_01.json",
+   "sha256": "6c4793162921d9af99c29752cfa608cc64bdd624e11671aa7b46186d9a499064",
+   "size": 172
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-street_lamp_01.json",
+   "sha256": "8a54324732e0b36904ec409fc36dca0a73503aecf738e77e704ed26e0611d40c",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-street_lamp_02.json",
+   "sha256": "6338567635ebede8dcae772e14bff9cb1118691a07c0ddf4fabf00481711ab84",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-street_rat.json",
+   "sha256": "a3372a689025cd5f7fe9b0da14b51df0a1942ed2ab08eb758fbfb447ff2fb61e",
+   "size": 174
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-tire_pump.json",
+   "sha256": "0e79205e7fa9b5f9b71bcd50652f23db58d7cca4513318e085d7d85111fcde07",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-tool_cart.json",
+   "sha256": "210f0bdb0aff9dd627d1eecd9a6c7dfed47819c6e1687640e6c18de4174f2347",
+   "size": 175
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-trashbag.json",
+   "sha256": "067c9e2df658dd99f9e3c33827ca14abdfcddac86d173e061dcc744791b36045",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-tree_stump_01.json",
+   "sha256": "639b2d1fdbdd3571e93ddf8a4d17ecca79f85865069c5eb741e0bfaa1a83dc5c",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-tree_stump_02.json",
+   "sha256": "6530b1da39a76d1eb9425b22cf6691483a9f46b79d123763a926ef1a70f32c2c",
+   "size": 176
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-utility_box_01.json",
+   "sha256": "f216d3c69015e1cc9659476b589a828b4caa5898d9913c2cbcecceb365f8e28d",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-utility_box_02.json",
+   "sha256": "75eb6ce4a14d4d865fb8c9436d31e94b37b6924691ccf2c1c9f770e7331aa466",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-vintage_crutches_01.json",
+   "sha256": "7a46aa61684d0757364d63fadea748fd47c2d45f4a8ac7f28698371d1450ecbc",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-vintage_microwave.json",
+   "sha256": "1fca2c5c71e3e3eb4ee1d829f35e96a87c92334934d9ef35169924d7f9eeb634",
+   "size": 180
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-vintage_radio_transceiver.json",
+   "sha256": "254b447a502dfeafcc96fc764f0e39619f9a0e118d7ab75639e9b3ff84ad57a9",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-water_manhole_cover.json",
+   "sha256": "5f7e6c4c8288565a5d607f74ceb741232bd1021a9257b96866b3573c8e899756",
+   "size": 293
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-weed_plant_02.json",
+   "sha256": "6b8652ac1dcf02b4532020449624f98bc6910f74b309ce92e46510839f2467d3",
+   "size": 182
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wheelchair_01.json",
+   "sha256": "5f288e29800970b115291c28cbc09e4983c5a43d7162d8d0d1ad614307dd6f3d",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wild_rooibos_bush.json",
+   "sha256": "44ad8c7b293f8085e622642c4f74b483ad7cfcbf1c8f2f8017ba2230efa8fc64",
+   "size": 178
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_axe.json",
+   "sha256": "5b91f0a95cc73e9de9862e20341c8bf380856f5518513b2b18560a72dc4d7f8d",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_axe_02.json",
+   "sha256": "1555a4a1d17d7136f0737fb63a9608a125bf78ac9187fc89b0dfab57e1993a82",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_axe_03.json",
+   "sha256": "983f2bcfdb3ac3594950268d59427563364713f68236cc2ad802dec662a69669",
+   "size": 185
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_bookshelf_worn.json",
+   "sha256": "4b94ef1c529cfd7e4a635bc484aa49bf082a447c516755a23800933dec7f5497",
+   "size": 184
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_broom.json",
+   "sha256": "94a8c3f963de066e49236b9b6762914502b596c9616616cd3011d2d2cd0678ad",
+   "size": 181
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_crate_01.json",
+   "sha256": "322894f04fc26794eb78938458f96dd42e819c3c21389de6fd37ad6b33c4fd00",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_crate_02.json",
+   "sha256": "c3e5ec83f02dc052a8ba911feec8378555e04a2d50db75936cfc82460d179b65",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_ladder.json",
+   "sha256": "46c049bcfe4645fdd88f52fe384f7c785f181ac7d179622f75cf5e86624913cf",
+   "size": 183
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_ladder_02.json",
+   "sha256": "49a38ed5279d1c248ec80f3cbcebfe7ca1b036db2921feee52a5818009223290",
+   "size": 186
+  },
+  {
+   "path": "m3d/fonts/db/revisio/mn-wooden_picnic_table.json",
+   "sha256": "fb72e7ade023b22e13c5f003ed3b79f435ea7965569a709e72f58d355eeb32a7",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/adf-4x4.json",
+   "sha256": "9f428cb315f62e3841339f6b14ddb718de815d54b6a42b867e16685bd3928bf0",
+   "size": 281
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/adf-autobomba.json",
+   "sha256": "be3b934c5a9e36e0c459910b2bba306f4a560046297d9f9b90e102bbec8e76b1",
+   "size": 229
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/adf-bulldozer.json",
+   "sha256": "b4f061fef175d1c5819d786934d41bb7fd203dd0c5a004d2756005595fa931b8",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/adf-retro.json",
+   "sha256": "5c6567db43441e47fc90bdca5f1ab480b662b58b22623f9a27a7eec20f1c0fd4",
+   "size": 269
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/adf-segadora.json",
+   "sha256": "becbde20a191a1e5d2dd26643de56fcabc6e7235659eddcbecfa5c637b3d8c85",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/aena-follow-me.json",
+   "sha256": "4b85abde7accbeedf28eb193a34dc297a75fd9891d9453df7bc94d6906b66c51",
+   "size": 318
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/agent-rural.json",
+   "sha256": "1f9c4c3d707391734da7d90fd7886f4ce0b59ff3717253253edfbc59f2494378",
+   "size": 193
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/agents-rurals-4x4.json",
+   "sha256": "327dcef603aa02c555708befc0f561d61dc807745e573783d60a420e398cc9a2",
+   "size": 237
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/agents-rurals-furgoneta.json",
+   "sha256": "8909fb1a7593d550f1569dbb029d9bfbc558e3c444466cf85e92f09d6602ca79",
+   "size": 288
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/agents-rurals-heli.json",
+   "sha256": "e070a51bf9aa8053ffab0bce5e11104fd34d3781f5dd9416f26ab7ad0a4ac596",
+   "size": 217
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/armari-electric.json",
+   "sha256": "ac181aedf4c6ebc663fc52d6bb55eb93fd486c3d9aae27780fde7b57c2342151",
+   "size": 287
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/banc.json",
+   "sha256": "7fcb700330531481a7d2f865e259bfa5ae80957b27bb360b76ec8fed23051667",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bido.json",
+   "sha256": "149cb361c477dcd70f3a2da9c83d799a0e62def6f51c1de352b8f2b5b7c1b1ae",
+   "size": 243
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-bcn-caporal.json",
+   "sha256": "3a192f8690f428e25ed047a0e7253ae869219e4d97b18899f40ea67dcdf45077",
+   "size": 261
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-bcn-negre.json",
+   "sha256": "38852d61262fb71c04eddb47648efbe65686639b97287f15b84df77f47e96c43",
+   "size": 244
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-bcn-oficial.json",
+   "sha256": "0bb632d57728221f2cf74f1353b5beba296d0e7c8c008b5e31b62bade69a8b29",
+   "size": 247
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-bcn-sergent.json",
+   "sha256": "a74f6fef0a04119add5f0256a30faf9799fe399e3d1d199f205e49d5567901b1",
+   "size": 263
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-blau.json",
+   "sha256": "ad6738da17d703ffcebfcbbd3ae99386dfcfeea174ddbb125faeaa561507311e",
+   "size": 246
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-gris.json",
+   "sha256": "75d2c9e82b72faa579b6f6394fdc7fb6faa3fa89d8880b348c29f7b6a392732a",
+   "size": 234
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-groc.json",
+   "sha256": "2d395b564f301e3cea03b09c4b917eb0a44aee2f1b3e1e9d9f83df53b46d172a",
+   "size": 254
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-verd.json",
+   "sha256": "5fa03c7cc2a941bf9d7c407e0a1b4488912b7c77f4f485103adf9fa14a2e7c64",
+   "size": 247
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bomber-vermell.json",
+   "sha256": "757c3fc87c45e70b6fca5ff7e03ba9c05dc3a74cbc0748f0b94f34c593be97c6",
+   "size": 255
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-aea.json",
+   "sha256": "dc5f797dfe5e8cda9d0b4bd4c3c2e53c261ebf6081603510ddef99f290ac761d",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-avio-amfibi.json",
+   "sha256": "36a9fd1ff22c5835b86f9b5b2d50928e623d909e73b3c0a74b1dd05e5f73c7e2",
+   "size": 316
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-avio.json",
+   "sha256": "ab17a9d859473f9aa1826897ae450c11962305748fec015ea9a244e17df3495c",
+   "size": 271
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-bfp.json",
+   "sha256": "aa0638baca6298d452110591a30a6c53745e5fab13a58f0a687dd6bf5ca354ea",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-bnp.json",
+   "sha256": "7e3fafa7c82cb4408145447f33ae3b19b98b91220f717fe80158f938ddec1b57",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-brp.json",
+   "sha256": "d7e9eba9e23f4d45b5debdf8517966cd3eece7c2c3876f197f8121f79f861f1b",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-bsm.json",
+   "sha256": "9d13750c530bd0802a4e72b110e069c1d7bfe2ad57e28d8c2dc26750eda9be94",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-bul.json",
+   "sha256": "60fe4d684dcad3f45014a390ba5ef697ce108af32e413dbd3d7ac402103d53ad",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-bup.json",
+   "sha256": "994cdcb153c4446e15431ade6f75a38fa02ba534333ab2d17921c0845f7b4bf2",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-embarcacio.json",
+   "sha256": "786c5ad830675d65a59ff8c347a1a2eadd8e1357061fb22324f4a827cfa9b53d",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-fav.json",
+   "sha256": "83a7eaaa3dcc1f5f03109e48bc70e7d6c4af6cd9c2c2d2e325b94c2e693ec9a2",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-frq.json",
+   "sha256": "06347208e517ee93c3a68b3c766db5e9412c12dadbf469742ea83e437fe4201c",
+   "size": 205
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-fsa.json",
+   "sha256": "6203345a557f0173445b0c1a55ebd7fc7e6d77698e05cc3f8a229c5c63337c95",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-fsc.json",
+   "sha256": "0740fa0f6d1fc7b3aef346266b189072000bb41c51c28667895c3fd074069ee3",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-fsf.json",
+   "sha256": "8fc5accc936e765681c172c3642d295841d47929bb25fee9c68d3a587ad2901a",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-fsm.json",
+   "sha256": "a6ee0bae7268aba89b4e5a408eeb530b020253cf89f6e6b5ddceaa017de6515b",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-fsp.json",
+   "sha256": "2ac291ed371c7210b2760cadd4bc0925205a0f6adcd4b83742de1afca08b6375",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-fsv.json",
+   "sha256": "ddd259aed72e4a6161b20d4c53750be74609c000ed0bdead5794a49e26008ddc",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-gha.json",
+   "sha256": "cefcf8b7068b921d0f9c7f58e31e1a3f512784c3d98c8aada36a8ae03f760405",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-heli-rescat.json",
+   "sha256": "88b02d1b77210663286eae788e21da58c8560c417dc34322631e88152abba65c",
+   "size": 216
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-heli.json",
+   "sha256": "57639ae3d7887938255b2e90a76890460ff821c5962095849391a154893bbe64",
+   "size": 221
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-ucal.json",
+   "sha256": "e845f78094ab0666bed95a2045b8622e2ef5ad8767ab7e0c445daeee2bd6bfc8",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-ucam.json",
+   "sha256": "7f3de9fa3cb0ab0d24a2eb9d513c3245ab12f9d8e4300f09abb93cbc281b4d46",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-ucap.json",
+   "sha256": "61fa6d12ce14f31e32fa34fdb305fbabf50bc2dbab986d0cc3eb95d9f35667e3",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-ucl.json",
+   "sha256": "1de300434881184c0e79cfa3449a6ac206b74a510663490c41d615b6c971630d",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-uclf.json",
+   "sha256": "006e18d74c2f0e4f7fffd2f5a64967d9cc956e560000630cba4ae8114384d32a",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-ucm.json",
+   "sha256": "352bcf6ce5ecc8ed09e2e1a9dea89b21d9f06ca7a462be5a5cd1a8a040ecfdb0",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-ucp.json",
+   "sha256": "13340a638fc766ac5b6a4dc7ba9258df3ed9be4588a6d7e2cb26c15656678862",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upc.json",
+   "sha256": "ef906ac39d3457a9926d08a72a8546f2b26e48d82b44590c36cef55fb68f1096",
+   "size": 369
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upcb.json",
+   "sha256": "282325e71c689c7dad90d7cca3f46a242362d49b81d5f480e493e680fc4a56d6",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upcc.json",
+   "sha256": "b8f2ae824c36cba792c85dfb2e1f4d661e7bf1924b75ee123b86774154d7fbb4",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upce.json",
+   "sha256": "a8a992f15f7abc2a318a1a218b2de62b7fdaade86e9b846fb5243d992f08c33d",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upcf.json",
+   "sha256": "ab31525094e1f7f255544098a4643e1dba06410127bd77460d9e83023a2e12d4",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upci.json",
+   "sha256": "675e1b06c9b8620339dca55d580d71933e72b8accb6f2dca909d36ed2c70f991",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upcl.json",
+   "sha256": "408973ac92e13b3cdc00d2396e2644a6a4953347119578a1b3beaea769155efa",
+   "size": 223
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upcs.json",
+   "sha256": "1f4c05e9c80c2a7e436fe0eb419f5eb9bbc48235237aef0f48f8ad002a5a68e7",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upl.json",
+   "sha256": "80a13c0283242e0546f972621ba0095833c1b04860b07aed735bd929abc10210",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-upm.json",
+   "sha256": "44316aafc2227650dbf46f4ef4f03d015cb90290d61718b3f5b71da9bf8d519e",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-usol.json",
+   "sha256": "d15708c9bb7eadd8e29c6b5ef9252734cd15b1773d02dbc0bc9a858bea731b07",
+   "size": 222
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/bombers-vir.json",
+   "sha256": "fcb1ea57339397de7e23143980d9ec84068d16f2ca41240dbdc5b37730a88365",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/cadira-plegable.json",
+   "sha256": "6274da0407358da21e1696ee31561124b85b35795eae3eb23e11c75e33f4b6f7",
+   "size": 207
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/caixa-carto.json",
+   "sha256": "0d1d507ac7a5319bb672f26b0e147011c9460bf9553a3dbda97f9e8dbf4bd2c8",
+   "size": 219
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/caixes.json",
+   "sha256": "07572abd0037a5c39e247cb00e601c579f896c4e7163da0f80c7456af3e1e588",
+   "size": 204
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/cca-carpa.json",
+   "sha256": "2390d3f335f32ec5ee59fc18fb2cd128d5a5bdd06f40f82ae9856a928dd9624b",
+   "size": 394
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/ciutada.json",
+   "sha256": "87b12dd515219cb265c8f8c99cc0ad434a0ddd1d11447bb3d923f99baa57df9e",
+   "size": 191
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-autobus.json",
+   "sha256": "5ff854ae199c4f24259e5bf280b7a553275a0425ecd58fe71f620ee26eb96247",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-barca-pesca.json",
+   "sha256": "b12c0f842dfa94b2675d1edb9aea1c190db83cfb70eee4350933cb40a27d3afc",
+   "size": 202
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-barca-rems.json",
+   "sha256": "ecb266beb3c398b2d090d6f448830e4159e1f951b07bf0c15faaf34304ebb710",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-bulldozer.json",
+   "sha256": "a2211ce0f62b0fda270f58178d0d69fc826e67fd1a21d8f9e50499003b7661a4",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-camio.json",
+   "sha256": "3952f0f03ffd1fcfb733640b73fa6e7f3389340f5e5bd4227c23ca02fecbf056",
+   "size": 278
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-cisterna.json",
+   "sha256": "4eb6dd20463d012f4b260ef6b22787ae0af1bd27c1ce6d0388d173d1f745813b",
+   "size": 314
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-cotxe-esportiu.json",
+   "sha256": "fb316073a0d9ace7fd278aa35f967c283308de367a6de57547c483eefb6d47c9",
+   "size": 220
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-cotxe-petit.json",
+   "sha256": "7cf44095d4554b7b8c10f9f297ae0d67d33011706dd0cc6840c4d4e72249dcb1",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-cotxe.json",
+   "sha256": "3cfcfada2e3b77f870b1172b52a4b5cb52dcc0428c2e3d1d22fbab00ce9b5e64",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-escombraries.json",
+   "sha256": "54dfc5b5fdfb821a94b2b980646789d85f11f1abb1384b4a808be518e5a4d954",
+   "size": 208
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-furgoneta.json",
+   "sha256": "999840ea2e4d993609282876c02cd733257e1a3b2284943420592ea4c3f4d2e0",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-llanxa.json",
+   "sha256": "bbe8794002f157a77a6ca370400fa08761874daf76abea873793a8cc19eccdbb",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-pickup.json",
+   "sha256": "68b671015153a6bc0914d442830a7a727b6b11d2ef4db8d3059f41b8092f2a00",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-remolcador.json",
+   "sha256": "5b14feeb2bdc9f51800697268eae94e97e2eba67909d0a9321ec3372accb492c",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-retro.json",
+   "sha256": "078673462dbb8ce215cf70782825bf401325fe36f4e768b521f963fbc8f55685",
+   "size": 255
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-segadora.json",
+   "sha256": "e5a0a81fa5ba79088f5dda580b77cca6ec0b7b7b4bd17c804985d79257c0edfd",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-semirigida.json",
+   "sha256": "a332037cc0060fdf0810ed3b04e826ac09d063df33787630148178093a3f5c8f",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-taxi.json",
+   "sha256": "da69917d945200f9af0333dabd951a47c2cc7b8095ee89646e13972af5362ba2",
+   "size": 194
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-tot-terreny.json",
+   "sha256": "e67d13194ebfc71177f3c7977824dd1eab683c40f32448fed8ed5757e9d03a5a",
+   "size": 220
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-vaixell-carrega.json",
+   "sha256": "8405a3b40e754c67ab4e934995c3a786ae48a451a2f4b088bc325d384d213b4f",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/civil-veler.json",
+   "sha256": "fdc7dd8a6eb42e707ac75c34f06667e4845bf5a24a460076892122ca8efe9b71",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/contenidor-maritim.json",
+   "sha256": "ac979b8efbad53d88b82d4f923730998140aebe8b2051b0c1b8dee6ef8bc2289",
+   "size": 269
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/contenidor-rebuig.json",
+   "sha256": "52e1d796bff9efa0570b0757c6e8fb661e1c9d99707d92fa1ed06b079ee6b700",
+   "size": 242
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/contenidor.json",
+   "sha256": "88186bd1a5f4734ae34ec312439b96558f42dfda1b643d4ed9bbbc97d5dddec1",
+   "size": 257
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/creu-roja-4x4.json",
+   "sha256": "9a1925ee28ec698ae3e6330dbea37f8fb6144d51da8259dc5d25ef7a7947fc8c",
+   "size": 303
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/creu-roja-ambulancia.json",
+   "sha256": "9f9ad94493528191a73cd59999e2f9c1edd895fba42d03d56b0ebf610b62c726",
+   "size": 350
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/creu-roja-furgoneta.json",
+   "sha256": "13fbecd9d4c1f22d372b8c37f837515840e90b1215fbe235507b84a0756e055b",
+   "size": 286
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/diposit-horitzontal.json",
+   "sha256": "96e308991d05975f4f69a3d258a7554bfcb36b0cabdb979f8753e66ff7800f03",
+   "size": 259
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/eina-camera.json",
+   "sha256": "bd4df868a8e5df9ce5918915c88aa551ab89050a53521ecdee8befb2516bded1",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/eina-destral.json",
+   "sha256": "4867aff69418e1dcb836352d340a34c3e6c72461d75b0443d2ad5b9af5342f4d",
+   "size": 199
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/eina-escala.json",
+   "sha256": "7209ce404e0c032b209b5a2c52283107f1f14f3b0df84f3197722cb168894593",
+   "size": 413
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/eina-extintor.json",
+   "sha256": "368a1c63d32acef65912b45878ef83cf10dcb6c7d4696ee82488034e0dffbb7e",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/eina-manega.json",
+   "sha256": "56d219acaaab26a19710d7a5b8b7c00b7fbb59f4e64d5e685886fd1a9d03434d",
+   "size": 264
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/eina-pala.json",
+   "sha256": "3c59ecd9c0bae285ef79817156c90d59b032183c38846132a97ec233fb57dc03",
+   "size": 191
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/eina-pic.json",
+   "sha256": "d79c0d0769c0c68fb6f34388f40ad3fcdfc7cd1692a52dfc37dadca36bc3b1bf",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/guardia-civil-4x4.json",
+   "sha256": "d1cbf0e2f5c07a9fd82f1b7333a20a8f5589f25e2bdc4e86c2140d0e8b549a41",
+   "size": 338
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/guardia-civil-cotxe.json",
+   "sha256": "0ce954754906272dee37b8e42d7098a98123d517f45011f7f4aa2b1470515ab3",
+   "size": 295
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/guardia-civil-furgo.json",
+   "sha256": "cbca0d728f48b114d0f09e95b64681754f21baa02869dac2a38d2b5b905e8a7b",
+   "size": 276
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/guardia-civil-heli.json",
+   "sha256": "dc3ef2d28d99e33c572ae277eb315f0a483cd83c82e2846ff908c4cf85f86a4b",
+   "size": 220
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/guardia-civil.json",
+   "sha256": "878aacc5f1a72f45285c6ec0e8ff31aa433a55021943a7c249c7a3695f97c113",
+   "size": 192
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/hidrant-terra.json",
+   "sha256": "da8ec4ec166cc5d03241f0cebcab3015972a21dfbf25cae36387c73eb4a10c81",
+   "size": 198
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/hidrant.json",
+   "sha256": "aaa17adf5acf4eafc07fcb14e310affb69d7d7c62484966090aa273f18c0a229",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/mossos-4x4.json",
+   "sha256": "e50cd2b1eb0fa489f664bea4bbe17d249c9a6848ce3ff1a0c4d8f7873630c6c2",
+   "size": 305
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/mossos-antidisturbis.json",
+   "sha256": "6d4b8e8e167a549f793c914049579b83152489234999d0c31438b884655d8d0e",
+   "size": 200
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/mossos-cotxe.json",
+   "sha256": "d4efb30ea39ab420449d231ac567b64dc5b846f4a6e25ebbe61bb17d1fd2561b",
+   "size": 264
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/mossos-furgo.json",
+   "sha256": "6f13d41ec752ace9eb69c8f81e83a6f9e7b6aa9f243ddf49ac35f8b73d153471",
+   "size": 280
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/mossos-heli.json",
+   "sha256": "1fe11bcb3899c7eaa243fae956a0821c8c6c2ece06c6b5322064daf8e82829e7",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/operari-aena.json",
+   "sha256": "5e5e72bbdf0e07136f2b525e3e4d24a9d57fc0e1964e558893be4d5d7f3aaa21",
+   "size": 203
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/pal-electric-doble.json",
+   "sha256": "ee9ef698ecd6b7e25cb14547c2649b8e6a0b2bd0c9a229cfb057229ca37bebb6",
+   "size": 261
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/pal-electric.json",
+   "sha256": "3a07377c6890b7897f967204eaf82ffea6c8e671db2b84b574121c69d9eb378e",
+   "size": 255
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/paperera.json",
+   "sha256": "c7272b2868fc850f7c4efa94f442f180d5cb1d5d302aa4b246d591f27970f6e1",
+   "size": 214
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/pissarra-pai.json",
+   "sha256": "52ae98638bdc45f2378055460e135b682be458cd55073235295fa5e09ee28187",
+   "size": 304
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/policia-4x4.json",
+   "sha256": "f4e0b7f88edd613276f8576fbc6f78c6684fd4960b77fe719b2d8d3414dd4e0f",
+   "size": 313
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/policia-cotxe.json",
+   "sha256": "d44d6dee9d23eaa77ad98f222e647e252c8f446700395d4bd79d6360786dd98e",
+   "size": 269
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/policia-local.json",
+   "sha256": "c956af3e2a325aaf4f44f13067e41d042294bce9cda470f857d7835680e3552c",
+   "size": 191
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/policia-mossos.json",
+   "sha256": "e2bc1ceebd15777fafb9bace2b6052292672db7b26270700af467ed9cb653f6f",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/policia-nacional-cotxe.json",
+   "sha256": "4ba136e70e13f2759fa09a6635ca10aa39cd5034c66bf4e3b5af7d97a65e8dbb",
+   "size": 300
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/policia-nacional-furgo.json",
+   "sha256": "7484fff235b61d88d39db0bebe1b3e2ebdadb19581c2230918ea46ef712c1da3",
+   "size": 277
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/policia-nacional-heli.json",
+   "sha256": "88a79037fb4ab5b675dbec826fbaf9b23a675a4b94857cfae47a7c3b2d870951",
+   "size": 227
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/policia-nacional.json",
+   "sha256": "1e9a21e676ec44611fa0504b5b213e96a76c6911f24155c324df3084e4799289",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/proteccio-civil-4x4.json",
+   "sha256": "4a815b1fd61e9ffc815a01a0eee511fa280c8fb9eb4575d6d596552ad728964c",
+   "size": 313
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/proteccio-civil-camio.json",
+   "sha256": "f9e242ec1d4d30848fdfd0ffa0e90d708a91b58408acaf7d16c214ff540b3970",
+   "size": 211
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/proteccio-civil-furgoneta.json",
+   "sha256": "575d4e5a7192aa18d9eda3e71f646055d3e1b7735f53217c7bc5f2a66c89e83e",
+   "size": 310
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/proteccio-civil-heli.json",
+   "sha256": "7eb811e8a7e2b03fbf23de23a0f270cf54dbe715d7ea1ff081ca639dad3f181b",
+   "size": 226
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/restes-roda.json",
+   "sha256": "f78b8dbef94a058dd89c28270d6b52f9e91b3abb7ffd8355ad110d630160a28b",
+   "size": 224
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/roca-gran.json",
+   "sha256": "f7ef560948c045da81ecc5d750fe843e938e12384c280a5fa6620ac1037bb816",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/roca.json",
+   "sha256": "a1d56193fe8a5877acde3f55ecd9fb8f2817575b1198ef674c9f525f2b4c9781",
+   "size": 181
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/sanitari-sem.json",
+   "sha256": "2e67bd8379fefdeb82bdc7fcf7fe6679867687bf6588d1fb8cce33b6407677a5",
+   "size": 195
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/sem-ambulancia.json",
+   "sha256": "f379366437d50d4af6ef2d737dcf704e10827b45826a3cbf88ece5dcebec8b52",
+   "size": 338
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/sem-cotxe.json",
+   "sha256": "2bd4fc3a3653bbc373fa9c2896242bbdd3b7a2488112d71cab52c55542ac933f",
+   "size": 271
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/sem-heli.json",
+   "sha256": "2ec94c345225d54775d0da5f55dca02d696680b58440af2036b8efd66282014b",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-balisa.json",
+   "sha256": "67c587df61b8431d454366500c2032b6c53d00a696a1a8e0c6cb4c47726b8c47",
+   "size": 189
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-barana-obra.json",
+   "sha256": "917082900c2e6243b93292c1349144d9ee9bdee995c041ef6f99c8292eff844c",
+   "size": 212
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-con.json",
+   "sha256": "73ca34e7d31ba194cdda415280d52078ece7396c095cf2a60c9c9e4a26586459",
+   "size": 209
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-direccio.json",
+   "sha256": "e5a6c5a126598adeb20ff66f1cda21664e8d310caa0a4b8a6d34626996d19d73",
+   "size": 197
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-new-jersey.json",
+   "sha256": "8d1ff10d290650022945008cf8ce9414ccb1644ad7767459de97dbeab7ea574d",
+   "size": 266
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-perill.json",
+   "sha256": "176187025a56a3228c7973f0026457a2db8057d5472aacdf2b1f36f9f5222910",
+   "size": 225
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-portic.json",
+   "sha256": "564d30c78c5ff78699d94d7e48f1672301167e0e3adea021ff2051cdd130e0b5",
+   "size": 213
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-prohibit.json",
+   "sha256": "cd7cbe72ef4032ec405f74f0aac58d009c9e9d7ff8932eadd9063743a6723889",
+   "size": 243
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-semafor.json",
+   "sha256": "c0eb3266536c1141d25b319706c61158e1d7587dd2765c126a6ae31ff9bf26b3",
+   "size": 241
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-stop.json",
+   "sha256": "9123c9dfd1573e521e92feaef7c8d33e1be2f42ca6a16e2300ee6532485649a2",
+   "size": 215
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/senyal-tanca.json",
+   "sha256": "c8c11206e4fcc3965216aadbbbacc2d77c39e8b3128fe1f378d18f66ff10ca2b",
+   "size": 196
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/socorrista-creu-roja.json",
+   "sha256": "2629209e24fbcf4cc4bf21d99a64edf618f4c260b7ea530521f91878757f3ca8",
+   "size": 210
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/taula-plegable.json",
+   "sha256": "75f78a778d714515894d96b9a454d71c9e4cff4ddfa8c8c9f96cbceb40f49451",
+   "size": 201
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/televisio-dron.json",
+   "sha256": "f8c201bfbaef71e3d2b52931a0e98735246abf93d6b5882c2f72b99eb7282d64",
+   "size": 319
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/testimoni.json",
+   "sha256": "68665457437c7f4d745a38b222252fed465ba3e95e90772a24d9c2fb3d91fa47",
+   "size": 206
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/torre-llum.json",
+   "sha256": "035d1eeac39482630be0e9eae7b13fb0a4408be9b7007d949729d1b4436b40be",
+   "size": 306
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/tronc.json",
+   "sha256": "f527447796e7ecef866a56ecd14ade27db0a3b9f509a11a1ffa766e0e9b18192",
+   "size": 251
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/victima.json",
+   "sha256": "928384a26322ba67614833c7152506465a5b3e44b19324929cbd71ba72461a97",
+   "size": 191
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/voluntari-adf.json",
+   "sha256": "3708cdf5bb03499acdf6967d99983f22a0fc58df8060f5a2244274ab3c7a9e20",
+   "size": 187
+  },
+  {
+   "path": "m3d/fonts/db/substitucio/voluntari-proteccio-civil.json",
+   "sha256": "a2ec338251ef23e488cc3c4fe3140f8dad1930cc03b3e33c17001e83c2049937",
+   "size": 228
+  },
+  {
+   "path": "m3d/fonts/glbs.json",
+   "sha256": "f6cac523eb3f42fedfa1a9788a14d44279111c89cc0a1fefd580e7bd3549b63b",
+   "size": 38524
+  },
+  {
+   "path": "m3d/fonts/manifest-prova.json",
+   "sha256": "79024787ca8550b37c915e6c46c8d1e42cd3f20c69f906793d6c4a091104c588",
+   "size": 156617
+  },
+  {
+   "path": "m3d/fonts/mides.json",
+   "sha256": "f0fc6771a249d0138ed22563cb053864b767892fe3cc7b38d5ef4505879d2743",
+   "size": 13628
+  },
+  {
+   "path": "m3d/fonts/spec.json",
+   "sha256": "14ba8de97663d67279b74b463deb4eccd1da732fd640168be9a3eb4b706da65a",
+   "size": 77847
+  },
+  {
+   "path": "m3d/miniatures.json",
+   "sha256": "12aba7b1c1aaad44761e3ba3278e615cf6a84ee2c2717dc9a4286452ab9232b0",
+   "size": 766188
+  },
+  {
+   "path": "m3d/p0.wasm",
+   "sha256": "862535033016e816579c931c25c5b22534548c216abfa7535e460eb50596fe6d",
+   "size": 13684324
+  },
+  {
+   "path": "m3d/p1.wasm",
+   "sha256": "52a7bb0380c4a08837f60f473f5a4e634672613d932a5d5865688526f105e3dc",
+   "size": 13986104
+  },
+  {
+   "path": "m3d/p2.wasm",
+   "sha256": "de0c238b34229f2210bdc54b60885c2ba947259dca110cdc8de38f971ecb6055",
+   "size": 13704236
+  },
+  {
+   "path": "m3d/p3.wasm",
+   "sha256": "588e4906c1263730346c263d396f5524c13f08a2efaed7c4259d06e9ae628fb5",
+   "size": 4669212
   },
   {
    "path": "motor/ort-jsep.js",
@@ -370,31 +4935,6 @@
    "path": "persones/sanitaria__zones.png",
    "sha256": "b753ecba32f23563ae467964228f3aaa8c2b290f2a584bae1445b161997d62a2",
    "size": 55478
-  },
-  {
-   "path": "m3d/miniatures.json",
-   "sha256": "12aba7b1c1aaad44761e3ba3278e615cf6a84ee2c2717dc9a4286452ab9232b0",
-   "size": 766188
-  },
-  {
-   "path": "m3d/p0.wasm",
-   "sha256": "862535033016e816579c931c25c5b22534548c216abfa7535e460eb50596fe6d",
-   "size": 13684324
-  },
-  {
-   "path": "m3d/p1.wasm",
-   "sha256": "52a7bb0380c4a08837f60f473f5a4e634672613d932a5d5865688526f105e3dc",
-   "size": 13986104
-  },
-  {
-   "path": "m3d/p2.wasm",
-   "sha256": "de0c238b34229f2210bdc54b60885c2ba947259dca110cdc8de38f971ecb6055",
-   "size": 13704236
-  },
-  {
-   "path": "m3d/p3.wasm",
-   "sha256": "588e4906c1263730346c263d396f5524c13f08a2efaed7c4259d06e9ae628fb5",
-   "size": 4669212
   },
   {
    "path": "mons/catalunya/llocs.json",
