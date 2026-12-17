@@ -1,10 +1,10 @@
 {
- "version": "2026-12-17.1158-3dd4821",
+ "version": "2026-12-17.1214-2e95a78",
  "files": [
   {
    "path": "index.html",
-   "sha256": "d71ed72fd7753e3efef465efded46fb8487263c4098e50df298c0a52611eb84d",
-   "size": 18599173
+   "sha256": "264bc5bce3642492b838ea815d21839274b6ce76dbd52a4cb578ff64e8d87189",
+   "size": 18600805
   },
   {
    "path": "inici/adr.jpg",
@@ -282,6 +282,11 @@
    "size": 104503
   },
   {
+   "path": "persones/policia-dona__proteccio-civil.jpg",
+   "sha256": "7d3bd3b77e175ed503cc308fc8f66890b25e0903cb255cd3b92d984f2a536459",
+   "size": 183963
+  },
+  {
    "path": "persones/policia-dona__zones.png",
    "sha256": "92bab87b838d0ecde01400a425a96f8961a05f0f0473d92848ee2cac1a897077",
    "size": 45308
@@ -310,6 +315,11 @@
    "path": "persones/policia__policia-nacional.jpg",
    "sha256": "bc767196684c91622a69e13eff8f61729c838424cf7b09bdb7c33898beef3201",
    "size": 97901
+  },
+  {
+   "path": "persones/policia__proteccio-civil.jpg",
+   "sha256": "f1b2c88c3a846d179b3e928a797ffa714fc69c39c65f2b9403d26d6276bd84f8",
+   "size": 174299
   },
   {
    "path": "persones/policia__zones.png",
