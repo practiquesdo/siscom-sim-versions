@@ -57,12 +57,17 @@ class Updater {
     this.state = { state: 'al-dia', version: '', progress: 0 };
     fs.mkdirSync(this.root, { recursive: true });
   }
-  /** La carpeta amb la versió més nova que ja és completa al disc. */
+  /**
+   * La carpeta amb la versió més nova que ja és completa al disc: la baixada o la que porta el programa (acabat
+   * de reinstal·lar, la baixada pot ser més antiga). Les versions comencen per la data i l'hora: l'ordre
+   * alfabètic és el de publicació.
+   */
   current() {
-    const cur = readJson(path.join(this.root, 'actual.json'));
-    if (cur && cur.dir && fs.existsSync(path.join(this.root, cur.dir, 'index.html'))) return { dir: path.join(this.root, cur.dir), version: cur.version };
     const b = readJson(path.join(this.bundled, 'versio.json'));
-    return { dir: this.bundled, version: b ? b.version : '' };
+    const inclosa = { dir: this.bundled, version: b ? b.version : '' };
+    const cur = readJson(path.join(this.root, 'actual.json'));
+    if (cur && cur.dir && cur.version >= inclosa.version && fs.existsSync(path.join(this.root, cur.dir, 'index.html'))) return { dir: path.join(this.root, cur.dir), version: cur.version };
+    return inclosa;
   }
   /** Comprova ara i, mentre el programa és obert, cada 10 minuts (si falla, ho torna a provar al cap de 2). */
   start(onReady) {
@@ -82,7 +87,8 @@ class Updater {
     let remote;
     const base = await pinnedBase();
     try { remote = JSON.parse(String(await get(base + 'versio.json', 4 * 1024 * 1024))); } catch (e) { this.state = { ...this.state, state: 'sense-connexio' }; return; }
-    if (!remote || !remote.version || !Array.isArray(remote.files) || remote.version === cur.version) { this.state = { state: 'al-dia', version: cur.version, progress: 0 }; return; }
+    // Una de més antiga (memòria cau de GitHub) no es baixa: current() no la triaria mai i es reiniciaria sense parar
+    if (!remote || !remote.version || !Array.isArray(remote.files) || remote.version <= cur.version) { this.state = { state: 'al-dia', version: cur.version, progress: 0 }; return; }
     const dir = `v-${String(remote.version).replace(/[^\w.-]/g, '_')}`;
     const out = path.join(this.root, dir);
     this.state = { state: 'baixant', version: remote.version, progress: 0 };
