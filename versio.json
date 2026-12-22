@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22.1211-7e24322",
+ "version": "2026-12-22.1215-3e3859f",
  "files": [
   {
    "path": "eines/camera-termica.glb",
@@ -33,8 +33,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "6162cd86150a3c855797e7cf2ad227e6ded72c841987cc68a8521bee961d4982",
-   "size": 14574144
+   "sha256": "4f96d86109e3c5120e96dc32ba3021bc6c5825688336cd1bf649324ef1080910",
+   "size": 14569536
   },
   {
    "path": "inici/adr.jpg",
@@ -423,233 +423,293 @@
   },
   {
    "path": "vehicles/aea.glb",
-   "sha256": "319a5b09f199a04523ceed62d679efa5dd35ce88e08bc87ab127f29469efdc8a",
-   "size": 342556
+   "sha256": "5dbf3b7063cb1c92731a8208ee4168dc3643e2a0ced240aa8053250684640c8c",
+   "size": 353128
+  },
+  {
+   "path": "vehicles/aeri-avio-amfibi.glb",
+   "sha256": "807846ed907f8b0876bfa0df752b13e0307fa202295bb4cbd5d0d43b9e0ae0d3",
+   "size": 452148
+  },
+  {
+   "path": "vehicles/aeri-avio-flotadors.glb",
+   "sha256": "14968c3016dde4d22b2819faf1f6915e16369b416303f01e804d6c3cfbeb9a1d",
+   "size": 403592
+  },
+  {
+   "path": "vehicles/aeri-avio.glb",
+   "sha256": "69fd5b128bade82c2df57923ecd86a999a6427a9321e92f4d273653ef081f117",
+   "size": 298368
+  },
+  {
+   "path": "vehicles/aeri-heli-lleuger.glb",
+   "sha256": "7b6a4805b6af643bbcc2fabb02efceedc1c8371331bf72c7e279a40cb5972381",
+   "size": 355408
+  },
+  {
+   "path": "vehicles/aeri-heli-rescat.glb",
+   "sha256": "7be6dc14f8cdda3090584020b8648ad81b6d268c53f29a106135b2e887f34b7a",
+   "size": 433828
+  },
+  {
+   "path": "vehicles/aeri-heli.glb",
+   "sha256": "52ccfb12ff00b25a5acf6e89a2bf225914cd829c741b0b61375fc572984b0a31",
+   "size": 379332
+  },
+  {
+   "path": "vehicles/barca-alumini.glb",
+   "sha256": "c763d69ccce17c1ed82ca0a434c95365ca1aa1c39944d5f40d6e919c63ed5b8d",
+   "size": 182460
+  },
+  {
+   "path": "vehicles/barca-bsm.glb",
+   "sha256": "4368caf356b44df7076c4884b2ed9dbfe48658be0be5a755f2e8ca96f2e6a389",
+   "size": 360060
+  },
+  {
+   "path": "vehicles/barca-llanxa.glb",
+   "sha256": "bdef32273c6c8739d48ba5fb403d693a6fb46681d5a8d36bc3512a78a17e264e",
+   "size": 254024
+  },
+  {
+   "path": "vehicles/barca-moto-aigua.glb",
+   "sha256": "00f25ad77919267ae95c0c17598901b06fb3273520a8a6ac2c79d93f5bc02919",
+   "size": 171356
+  },
+  {
+   "path": "vehicles/barca-raft.glb",
+   "sha256": "7476fb785569f6ee2b098163513fcad8ddc230c58411ae08d0f77bad61302860",
+   "size": 182452
+  },
+  {
+   "path": "vehicles/barca-semirigida.glb",
+   "sha256": "c1067d3c0b40cbf29b984178f51b42d7aed8b78f02db500f5c6544dc192180f0",
+   "size": 267420
   },
   {
    "path": "vehicles/bfp.glb",
-   "sha256": "48656f429b20459cf90c1d055bc7ea7b3d7e668d70d6df24c2024bd790a1dac9",
-   "size": 413728
+   "sha256": "5c842497c63c1f5ff39d8ca537ca7245dcdc2136e3db765b9e2d3f58dce27d8a",
+   "size": 424192
   },
   {
    "path": "vehicles/bnp.glb",
-   "sha256": "3001a586eb8e8705161311cd81548499c37f93886402c6e5fb61ccb13d8157a8",
-   "size": 415740
+   "sha256": "5eb0e311f24ed5e56c7e3bf45653752b0c93df6b4889f91c748f8f9ee0f1e565",
+   "size": 431628
   },
   {
    "path": "vehicles/brp.glb",
-   "sha256": "98d8c2f67eb3fd53749c70d68c30ca27f77795cb5b266383b5d7154c24a12a96",
-   "size": 418732
+   "sha256": "82d65016e94bc86ebf34158d8b6608b992523bf0a9e433146bce672b54aa3f7a",
+   "size": 429532
   },
   {
    "path": "vehicles/bul.glb",
-   "sha256": "f904714d101da3d580638f57269f91ae36b2ef05116f1b9c3b0199cc095f95d9",
-   "size": 407388
+   "sha256": "889a3fd2233c0c68204f35c9ebd2f855c99392a15f6b17b5ed92c129e9ff6e9e",
+   "size": 415696
   },
   {
    "path": "vehicles/bup.glb",
-   "sha256": "cd677ea013683ed13c798de89c7a642eac3af4260c0c88a1b110ecfb4db596ff",
-   "size": 427412
+   "sha256": "c22e85a4c64e05c71220c12c0c9baab05b6de0bf64df4c8296568eef6fbbf7f1",
+   "size": 434772
   },
   {
    "path": "vehicles/cos-4x4-curt.glb",
-   "sha256": "5a830f6bb10a4380b0a8831abe35cde36338e9df748cec54f6f2a486c9ce45b0",
-   "size": 253344
+   "sha256": "348bb114e6e32384c174e4ac42d0f1004917266c13072647160b3c9bda0a7333",
+   "size": 259992
   },
   {
    "path": "vehicles/cos-4x4.glb",
-   "sha256": "8b11e97bde3473624e0cdc206ff169d4880cde22153653954de3e835eb6591fb",
-   "size": 256124
+   "sha256": "5e52a51edb47ba8a48e017920d8748d4f1cdc4da71bda1d41b4a051b73c23c8f",
+   "size": 255420
   },
   {
    "path": "vehicles/cos-ambulancia.glb",
-   "sha256": "432f78f4433f9264f70e2dc652a33f43f28ffc3e2c7ba7d6ec7185a68787be51",
-   "size": 265404
+   "sha256": "69ab9771ac6c079981b93ddbc52b30928f99d5fa9cdbf020f3e345a44a2bf873",
+   "size": 270244
   },
   {
    "path": "vehicles/cos-antiavalots.glb",
-   "sha256": "e79cf832a79db8d0bc1692aafb281203c9725560630412e889a3fe6ac3097ff4",
-   "size": 341132
+   "sha256": "0233380770d3467547ced0580a3fcf6b1cee484e98aca992f3e6ea6d6a30404d",
+   "size": 350584
   },
   {
    "path": "vehicles/cos-camio.glb",
-   "sha256": "3632d6c5b69dc8cf6066769ccd8bea9e90f01769c6bdcf34c0e7047cd196d3f5",
-   "size": 296056
+   "sha256": "21a96b7f35d3ed97df296be84a2374106efe0538a56e07b2bbcb7b991d6d8532",
+   "size": 309444
   },
   {
    "path": "vehicles/cos-cotxe.glb",
-   "sha256": "d17056d0f594526f1451f565a1ca6b49710f4efff31f451ebd65a5eb83e28aca",
-   "size": 256040
+   "sha256": "8a0946881f8bce7bbbcc5c582c29559733b363b0a20a38766a50379bcbae42a3",
+   "size": 262908
   },
   {
    "path": "vehicles/cos-furgo.glb",
-   "sha256": "b26551261680d6ba3c7f11580964569bcde8bace9d6f6d5e36ffc0404d719329",
-   "size": 252992
+   "sha256": "b5d8e2587eeed2a3ae3870a8297ca12089cac7e07fbfffefcc7307353da64348",
+   "size": 256992
   },
   {
    "path": "vehicles/cos-furgoneta.glb",
-   "sha256": "332af430e5a0cbb733b9bee79b83ffeec4283b2839c68eee59dd0d58f17d919f",
-   "size": 244400
+   "sha256": "7daf38dd5bcb41451d99962eea3a16fc996a100ded6b0d0e3deb9e5e5b1ed0d3",
+   "size": 256552
   },
   {
    "path": "vehicles/cos-moto.glb",
-   "sha256": "c503183259b65ddf913fa5098aef002fe0ade30e71af3e5374e8158dbabc1742",
-   "size": 208856
+   "sha256": "6451161062082ba153ed5770f554053d646fc7ad6ba494b16d4df66dd3421c19",
+   "size": 216108
   },
   {
    "path": "vehicles/cos-pickup-cisterna.glb",
-   "sha256": "6af0e2cb0257f0324bfe90e61908151e142b805e4ff46c0a447a64af6d808845",
-   "size": 281060
+   "sha256": "75a1c43f275bbfb5fa33c3fdcd50451c09c43811003f1ab5e894bb7df0f73120",
+   "size": 288676
   },
   {
    "path": "vehicles/cos-pickup.glb",
-   "sha256": "fd5157538b392ffc2e8feabe6f8d144aeedb9bfede4165454404bd8b85fd476e",
-   "size": 258304
+   "sha256": "29eed029a3b455777d7863203936b06af4f312b0b99a7f5243724f12ead5f5c3",
+   "size": 267312
   },
   {
    "path": "vehicles/fav.glb",
-   "sha256": "93792f670a4ad49ebc8a40f46bda15356fbb88c829fff135fbb2c673736aeee2",
-   "size": 350360
+   "sha256": "456b37a7bdacfc39740f66477f71b09eaea2966c668ad8cc8287697ba72c6612",
+   "size": 360260
   },
   {
    "path": "vehicles/frq.glb",
-   "sha256": "a970e445966af2e063263d87ff7de675fd25893a36217d8d7080eb272f887ec6",
-   "size": 379880
+   "sha256": "40a740cd32a329e0aea8270eadb0714735416c70735511dd4a6117c59444ed42",
+   "size": 390368
   },
   {
    "path": "vehicles/fsa.glb",
-   "sha256": "f6207856d3e581281528a1e643d2fc85a086475abd9b4a7f0a1ee78ddfbf8510",
-   "size": 278296
+   "sha256": "f75d202419d37d7d036da158163168b2366aa2c0792346c8a8d4a6f8bcbeb296",
+   "size": 291204
   },
   {
    "path": "vehicles/fsc.glb",
-   "sha256": "e74e155c1a83231c9f4e056c756cd547a911806211fedc4c2bb4a99ef822105b",
-   "size": 276260
+   "sha256": "3c225374ed4fe9af30143535dbed9e764863bf417e1e78af295543d82ddbe78f",
+   "size": 287344
   },
   {
    "path": "vehicles/fsf.glb",
-   "sha256": "930cf63affa4211239de7a46f96714598a3f5341f6e9beaf290c63f6c2394b80",
-   "size": 429948
+   "sha256": "28ea272e51bb911f07bbc6ca2646a58dfc31d1a4c620daf96eb996c943deb37a",
+   "size": 438848
   },
   {
    "path": "vehicles/fsm.glb",
-   "sha256": "72f2eb8ee0b47a6150f1dd970c0a547bf10b23a00202afbfc5b440ea11615843",
-   "size": 264436
+   "sha256": "6b094d73371df5924f43d64addb4da8bf93e1322a11ec79a3a03953c28600dce",
+   "size": 262496
   },
   {
    "path": "vehicles/fsp-grec.glb",
-   "sha256": "46e88f04a3f41f6e6676cd674a0b1935a9e493d8013ffcf0206c388f89c0c57e",
-   "size": 249676
+   "sha256": "9f284d59dcafff550e6fac5ced378441289a055d586b6cc7539cf678407f855f",
+   "size": 249864
   },
   {
    "path": "vehicles/fsp.glb",
-   "sha256": "c53fffcb57524909fb62fe07edbfd3d962dbeb9c53b7d67af6af69c1325b2894",
-   "size": 258220
+   "sha256": "120a08a3211a2d79e0a396e86273572789e010645474627c392ab6f3bf51fa13",
+   "size": 255988
   },
   {
    "path": "vehicles/fsv.glb",
-   "sha256": "b978ab37ccb63294d03c2b97e2f6b6f3f364b529b2608b92fe39468fef0080c1",
-   "size": 375096
+   "sha256": "d14987260780f63d2558d7e1e29a77891428e90a389135b03508dde4d935b530",
+   "size": 388596
   },
   {
    "path": "vehicles/gha.glb",
-   "sha256": "58d04d1b182ecfa67bf89b710c6594070d387c0aab10bf8b828041667df8776d",
-   "size": 415240
+   "sha256": "abc2f6462826e6b257d370274f1597e6b52b705b4252c68f7e2a41c44fb53228",
+   "size": 432748
   },
   {
    "path": "vehicles/ucal.glb",
-   "sha256": "c521a950752db90d4957fb47c45e09265da107d84b3a4a75ba6fbb28cd7e270b",
-   "size": 244380
+   "sha256": "7daf38dd5bcb41451d99962eea3a16fc996a100ded6b0d0e3deb9e5e5b1ed0d3",
+   "size": 256552
   },
   {
    "path": "vehicles/ucam.glb",
-   "sha256": "4e609ac206dade03a4365ded4a78aafbcc4c26ee499c143bd64bb82e167ea5e0",
-   "size": 256756
+   "sha256": "174c6b29cf21cdc72475eda5b042bc95bbd28dd7554146940dbd73ce336c8a49",
+   "size": 261228
   },
   {
    "path": "vehicles/ucap.glb",
-   "sha256": "4cb1226ac8056c7ebe5a54d27f29de3b721164f5735011d0da96c59c643f4462",
-   "size": 312684
+   "sha256": "1858f2f2787a67bbcb2a3b986846c187e8ced5c456180c080c06586e1f3e2e46",
+   "size": 325236
   },
   {
    "path": "vehicles/ucl.glb",
-   "sha256": "759acf83bc4d2a3127b8cf44849127674d3061f2a7419fbec1d0651005025c21",
-   "size": 271576
+   "sha256": "b4e8543e6b34a7cd1feaa01c77a9a201776584007ddde3717c78b0e43ebaf911",
+   "size": 279196
   },
   {
    "path": "vehicles/uclf.glb",
-   "sha256": "fa3d7f32ae948c484f3073c7020c28b39b4afdfaace3e63591d649ae6379e55c",
-   "size": 253232
+   "sha256": "348bb114e6e32384c174e4ac42d0f1004917266c13072647160b3c9bda0a7333",
+   "size": 259992
   },
   {
    "path": "vehicles/ucm.glb",
-   "sha256": "26bc62bd27512c4f99a7c5c8bb40ad0fc08420744d7bbf2da93e21ae80fc03e8",
-   "size": 298672
+   "sha256": "f4f76ad5f03c1e332755d344f82c273af6dd9545a20a1fcfe10b86fba8982202",
+   "size": 308304
   },
   {
    "path": "vehicles/ucp.glb",
-   "sha256": "9724127dedbe9e8bd0f2112f07091062c252ebb6137ca78ac870366e9bfe1051",
-   "size": 347552
+   "sha256": "42893c2af5b9686f4c83af65dafd97e321633be94ce189921dd0a6502ce4a08f",
+   "size": 364616
   },
   {
    "path": "vehicles/upc.glb",
-   "sha256": "38947caa60507b2f1d69ae05436b84e62535b8626ad1e8e17066194197ec4797",
-   "size": 261396
+   "sha256": "730eec6ad779c5841c7634b233c463fe77110dc8a9c1b4425c8f2a84bceef94a",
+   "size": 268744
   },
   {
    "path": "vehicles/upcb.glb",
-   "sha256": "bb384880647dd4b1b9cc82a05222ca65036fbf2c933b1036077f0564d6cb3ce8",
-   "size": 277456
+   "sha256": "790f886d475e1a6b06e695bba1349f9f3eeb6b7892ebcc3038a8571ddf4de622",
+   "size": 284344
   },
   {
    "path": "vehicles/upcc.glb",
-   "sha256": "f9ea6324df9714d0bde002422670ab043a8f9d36ea5780009d997cfd020e1be4",
-   "size": 265604
+   "sha256": "f6699e4f6846a06a2050a044029884289bb20755c4b6be0d992d595565dd59eb",
+   "size": 272372
   },
   {
    "path": "vehicles/upce.glb",
-   "sha256": "f9ea6324df9714d0bde002422670ab043a8f9d36ea5780009d997cfd020e1be4",
-   "size": 265604
+   "sha256": "f6699e4f6846a06a2050a044029884289bb20755c4b6be0d992d595565dd59eb",
+   "size": 272372
   },
   {
    "path": "vehicles/upcf.glb",
-   "sha256": "c5c03cafe208735206fc3bc85b2b8a93d818b406fdaa215840603e5f402e1f95",
-   "size": 260904
+   "sha256": "3e397ebcd650fea13dcc4d03fa8373ae513ba17468a83cba6e85c9798ae7a617",
+   "size": 269564
   },
   {
    "path": "vehicles/upci.glb",
-   "sha256": "9fb2a111d216a7612f94c2473cd7785fd475288407593eb6b089ab1786f22a13",
-   "size": 263012
+   "sha256": "8a0946881f8bce7bbbcc5c582c29559733b363b0a20a38766a50379bcbae42a3",
+   "size": 262908
   },
   {
    "path": "vehicles/upcl.glb",
-   "sha256": "6c3c699f44861566725d4ac3bcf5a3cf2cbef5b25f5fe9b1d38d5ec8dfbd5b0e",
-   "size": 277016
+   "sha256": "1ec6b065255614ed766e8c41722bdb3f917fe3d5f08ed7c9929a42d69084f4f5",
+   "size": 290004
   },
   {
    "path": "vehicles/upcs.glb",
-   "sha256": "110912bab9336be72c61cd5f23a14e5546d62ae027ef77a90938defe9edaca99",
-   "size": 270232
+   "sha256": "79db23cfe001dd2ea190648fb2d3ee7607311b2f901376c0f069b191ad6ae755",
+   "size": 270696
   },
   {
    "path": "vehicles/upl.glb",
-   "sha256": "9fb2a111d216a7612f94c2473cd7785fd475288407593eb6b089ab1786f22a13",
-   "size": 263012
+   "sha256": "8a0946881f8bce7bbbcc5c582c29559733b363b0a20a38766a50379bcbae42a3",
+   "size": 262908
   },
   {
    "path": "vehicles/upm.glb",
-   "sha256": "563c4140b6b0d4ba8f034079533ce55e0f6f782c47809508e3ad17fc5054b6c2",
-   "size": 253048
+   "sha256": "b5d8e2587eeed2a3ae3870a8297ca12089cac7e07fbfffefcc7307353da64348",
+   "size": 256992
   },
   {
    "path": "vehicles/usol.glb",
-   "sha256": "a49e1932a654c365d54fb414656b8730b899b72d1c0f14a5ce8b22d784c76ec1",
-   "size": 289904
+   "sha256": "a17cf2948855f7751698947d40ff98701e067cf128d7fff523ed0c1a1f5e2b09",
+   "size": 300812
   },
   {
    "path": "vehicles/vir.glb",
-   "sha256": "110912bab9336be72c61cd5f23a14e5546d62ae027ef77a90938defe9edaca99",
-   "size": 270232
+   "sha256": "79db23cfe001dd2ea190648fb2d3ee7607311b2f901376c0f069b191ad6ae755",
+   "size": 270696
   },
   {
    "path": "mons/catalunya/llocs.json",
