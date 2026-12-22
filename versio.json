@@ -1,10 +1,40 @@
 {
- "version": "2026-12-22.1145-a0eb17f",
+ "version": "2026-12-22.1154-a5045f0",
  "files": [
   {
+   "path": "eines/camera-termica.glb",
+   "sha256": "8da4bc6b03e82eb44c219c831d48594abd7972f0ae940b134b9fa1ce900fdfda",
+   "size": 256176
+  },
+  {
+   "path": "eines/destral.glb",
+   "sha256": "a5ed421519cc36a18d3caeadb8f088420c3a6c5a583299e7510329b0f3ffa576",
+   "size": 148508
+  },
+  {
+   "path": "eines/extintor.glb",
+   "sha256": "04a104a3e555c665d5251447e29f0f4cf351eae9cea4e73123f0833995729326",
+   "size": 280472
+  },
+  {
+   "path": "eines/motoserra.glb",
+   "sha256": "ca8d9cf8caeab5c661c901382d470cd378cb8b1bf052bda7445fe0ffe75fa914",
+   "size": 410684
+  },
+  {
+   "path": "eines/pulaski.glb",
+   "sha256": "9cb5e811fd105a9ddab2980f0470d023c5f41cea04d942bb68c01ecaddb5d538",
+   "size": 135464
+  },
+  {
+   "path": "eines/separador.glb",
+   "sha256": "6f94e6c7b8550c325a24e20583447bddf07c181a0c43f3896c5298c2d3a5fe2d",
+   "size": 354860
+  },
+  {
    "path": "index.html",
-   "sha256": "c881556902642bcc56f5d4f735e5a4fd0ce7cad8cc6a1f56943faa34f00a5689",
-   "size": 14502184
+   "sha256": "bef00f7b673aa1165acd07b58fb1b44ea449eda6da52150199851f84749a1b6e",
+   "size": 14510366
   },
   {
    "path": "inici/adr.jpg",
