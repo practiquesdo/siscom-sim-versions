@@ -6,7 +6,7 @@
 //
 // Serveix el simulador compilat (la carpeta dist/) des d'un servidor local a 127.0.0.1 (així funcionen els
 // fitxers que es carreguen a part i el micròfon, que només es pot fer servir en un origen segur).
-const { app, BrowserWindow, ipcMain, session, shell, Menu, systemPreferences } = require('electron');
+const { app, BrowserWindow, ipcMain, session, shell, Menu, systemPreferences, dialog } = require('electron');
 const http = require('http');
 const https = require('https');
 const fs = require('fs');
@@ -104,11 +104,15 @@ app.whenReady().then(async () => {
   ipcMain.on('app:quit', () => app.quit());
   ipcMain.on('win:fullscreen', (_e, on) => { if (win) win.setFullScreen(!!on); });
   ipcMain.on('win:isfullscreen', (e) => { e.returnValue = !!win?.isFullScreen(); });
-  // IA de conversa local (llama.cpp): estat, preparar (baixa el que falti i l'engega)
+  // IA de conversa local (llama.cpp). No s'engega sola: ho demana la pàgina si el Mode IA està activat
   ia = new IaLocal(app.getPath('userData'), (st) => win?.webContents.send('ia:state', st));
-  ipcMain.handle('ia:state', () => ia.status());
+  ipcMain.handle('ia:state', () => ia.consulta());
   ipcMain.handle('ia:prepara', () => ia.prepara());
-  if (ia.installed()) void ia.prepara();
+  ipcMain.handle('ia:atura', () => ia.atura());
+  ipcMain.handle('ia:carpeta', async () => {
+    const r = await dialog.showOpenDialog(win, { title: 'Carpeta dels models d\'IA', buttonLabel: 'Triar', properties: ['openDirectory'] });
+    return r.canceled ? ia.status() : ia.setCarpeta(r.filePaths[0]);
+  });
   await createWindow();
   // Comprova si hi ha una versió nova (en segon pla, i cada 10 minuts); la pàgina reinicia sola si ets a l'inici
   updater.start((v) => win?.webContents.send('upd:ready', v));

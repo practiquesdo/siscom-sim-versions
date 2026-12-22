@@ -17,10 +17,14 @@ contextBridge.exposeInMainWorld('siscomDesktop', {
   /** Pantalla completa de la finestra (Configuració › Gràfics). */
   setFullScreen: (on) => ipcRenderer.send('win:fullscreen', !!on),
   isFullScreen: () => ipcRenderer.sendSync('win:isfullscreen'),
-  /** IA de conversa al mateix ordinador (llama.cpp): { estat: 'res'|'baixant'|'apagat'|'engegant'|'llest'|'error', what, loaded, total, msg, port, model, ram } */
+  /** IA de conversa al mateix ordinador (llama.cpp): { estat: 'res'|'baixant'|'apagat'|'engegant'|'llest'|'error', what, loaded, total, msg, port, model, gb, propi, carpeta, avis, ram } */
   ia: {
     state: () => ipcRenderer.invoke('ia:state'),
     prepara: () => ipcRenderer.invoke('ia:prepara'),
+    /** Atura el motor i allibera la memòria (Mode IA desactivat). */
+    atura: () => ipcRenderer.invoke('ia:atura'),
+    /** Demana a l'usuari la carpeta on té els models d'IA i els fa servir des d'allà. */
+    triaCarpeta: () => ipcRenderer.invoke('ia:carpeta'),
     onState: (cb) => { const f = (_e, s) => cb(s); ipcRenderer.on('ia:state', f); return () => ipcRenderer.removeListener('ia:state', f); },
   },
 });
