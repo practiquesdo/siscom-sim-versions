@@ -1,5 +1,5 @@
 {
- "version": "2026-12-22.1718-44835b9",
+ "version": "2026-12-22.1723-52a0abb",
  "files": [
   {
    "path": "eines/camera-termica.glb",
@@ -33,8 +33,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "a4d41994b19b12f47603c2dbf5a850a8d746c071e1ee95f175896cd8ee9a5e89",
-   "size": 14578570
+   "sha256": "1b03bb85ed1698aedc6cd845ea2f84ffa577da03f5330b676c85835c4f578252",
+   "size": 14607932
   },
   {
    "path": "inici/adr.jpg",
