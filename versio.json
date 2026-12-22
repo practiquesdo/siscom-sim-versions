@@ -1,10 +1,10 @@
 {
- "version": "2026-12-22.1136-46fe895",
+ "version": "2026-12-22.1139-26b7d5b",
  "files": [
   {
    "path": "index.html",
-   "sha256": "78ce523a81f0c8cc6a3066630dfb8d08d8e61d1c68845cdfa7a285e08cbab6c5",
-   "size": 15586871
+   "sha256": "6c31f7c387c468baebee64bd4f43d432dada2ac05f2f89d24d3aacc82bb8c7e8",
+   "size": 14500731
   },
   {
    "path": "inici/adr.jpg",
@@ -420,6 +420,61 @@
    "path": "vehicles/bup.glb",
    "sha256": "cd677ea013683ed13c798de89c7a642eac3af4260c0c88a1b110ecfb4db596ff",
    "size": 427412
+  },
+  {
+   "path": "vehicles/cos-4x4-curt.glb",
+   "sha256": "5a830f6bb10a4380b0a8831abe35cde36338e9df748cec54f6f2a486c9ce45b0",
+   "size": 253344
+  },
+  {
+   "path": "vehicles/cos-4x4.glb",
+   "sha256": "8b11e97bde3473624e0cdc206ff169d4880cde22153653954de3e835eb6591fb",
+   "size": 256124
+  },
+  {
+   "path": "vehicles/cos-ambulancia.glb",
+   "sha256": "432f78f4433f9264f70e2dc652a33f43f28ffc3e2c7ba7d6ec7185a68787be51",
+   "size": 265404
+  },
+  {
+   "path": "vehicles/cos-antiavalots.glb",
+   "sha256": "e79cf832a79db8d0bc1692aafb281203c9725560630412e889a3fe6ac3097ff4",
+   "size": 341132
+  },
+  {
+   "path": "vehicles/cos-camio.glb",
+   "sha256": "3632d6c5b69dc8cf6066769ccd8bea9e90f01769c6bdcf34c0e7047cd196d3f5",
+   "size": 296056
+  },
+  {
+   "path": "vehicles/cos-cotxe.glb",
+   "sha256": "d17056d0f594526f1451f565a1ca6b49710f4efff31f451ebd65a5eb83e28aca",
+   "size": 256040
+  },
+  {
+   "path": "vehicles/cos-furgo.glb",
+   "sha256": "b26551261680d6ba3c7f11580964569bcde8bace9d6f6d5e36ffc0404d719329",
+   "size": 252992
+  },
+  {
+   "path": "vehicles/cos-furgoneta.glb",
+   "sha256": "332af430e5a0cbb733b9bee79b83ffeec4283b2839c68eee59dd0d58f17d919f",
+   "size": 244400
+  },
+  {
+   "path": "vehicles/cos-moto.glb",
+   "sha256": "c503183259b65ddf913fa5098aef002fe0ade30e71af3e5374e8158dbabc1742",
+   "size": 208856
+  },
+  {
+   "path": "vehicles/cos-pickup-cisterna.glb",
+   "sha256": "6af0e2cb0257f0324bfe90e61908151e142b805e4ff46c0a447a64af6d808845",
+   "size": 281060
+  },
+  {
+   "path": "vehicles/cos-pickup.glb",
+   "sha256": "fd5157538b392ffc2e8feabe6f8d144aeedb9bfede4165454404bd8b85fd476e",
+   "size": 258304
   },
   {
    "path": "vehicles/fav.glb",
