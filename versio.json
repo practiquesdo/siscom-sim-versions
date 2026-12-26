@@ -1,5 +1,5 @@
 {
- "version": "2026-12-26.1114-8f3615f",
+ "version": "2026-12-26.1119-cb6c770",
  "files": [
   {
    "path": "eines/camera-termica.glb",
@@ -33,8 +33,8 @@
   },
   {
    "path": "index.html",
-   "sha256": "d013700034bf2db78482cd0a5495b8df95b84074b67567c29f442fd6af0fb99b",
-   "size": 14608353
+   "sha256": "d1509af8a2774fbde3e68085dc2650f51bab10c4d33f93533abb3011f5e5f190",
+   "size": 14616172
   },
   {
    "path": "inici/adr.jpg",
@@ -615,6 +615,21 @@
    "path": "vehicles/gha.glb",
    "sha256": "abc2f6462826e6b257d370274f1597e6b52b705b4252c68f7e2a41c44fb53228",
    "size": 432748
+  },
+  {
+   "path": "vehicles/maq-bulldozer.glb",
+   "sha256": "3105f1abac3d86f4d953c823f5c99eeff24a79526d519a81c0ec7ae9013e01a8",
+   "size": 491612
+  },
+  {
+   "path": "vehicles/maq-retro.glb",
+   "sha256": "4d729e87d101b5df227153a9447b6f534ed9e9bd9bad38ba100512f463e130ad",
+   "size": 495328
+  },
+  {
+   "path": "vehicles/maq-segadora.glb",
+   "sha256": "aed901278d8d5e52ef16afddc351df58fa1071fb0191344b77e734480ecaf09c",
+   "size": 493052
   },
   {
    "path": "vehicles/ucal.glb",
