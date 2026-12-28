@@ -1,5 +1,5 @@
 {
- "version": "2026-12-28.2000-36640f2",
+ "version": "2026-12-28.2018-4ae3bc7",
  "files": [
   {
    "path": "index.html",
@@ -432,9 +432,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "96d7bcb1c8a05d4529830f51af9adf232aebcfc10244cb5b3d44d4424c50c665",
-   "size": 15278183,
-   "original": "c666665ddbd881c932a98b45fbee1108fb1aad7f0e0ebd3ea9302fa13fa6cf4a"
+   "sha256": "9d28ea7ab025824c79e2b96344efbb167d8f6f31d0f8c07a266c1a094e524704",
+   "size": 15296252,
+   "original": "a8344e1b16f631f843da4e4e4600c93f89e3705da713dbfec72d217d7e4ca2ce"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -1272,9 +1272,9 @@
   },
   {
    "path": "x/vehicles/civil-berlina.glb",
-   "sha256": "21ead5b44e04c99504d66c358434e5d874a8b6bd4156734867b11cd8b74f782e",
-   "size": 266671,
-   "original": "2eaee1d723e3043f2f9916115a02fb077731ea96858dc017d1005125a156194e"
+   "sha256": "c18082f6994fb9c38be2035edbaf8c48ec05bd1a62ee97c21ea4680c7a7ffa43",
+   "size": 354991,
+   "original": "bc7015c8bb8a1ed4f9415487738ac6bb544fb242b9d6b433da63b6f8937c6750"
   },
   {
    "path": "x/vehicles/civil-bici.glb",
@@ -1338,15 +1338,15 @@
   },
   {
    "path": "x/vehicles/civil-compacte.glb",
-   "sha256": "654fd8982a23596569bcc4ecba47291b143021d830d862b48cc62ffcd3cb825e",
-   "size": 281291,
-   "original": "3347acbf20bd094ab3cdd608d47d84aa9d6b5477024c7bef244835e59c11155e"
+   "sha256": "cc5c0e117f960909848666de05802773f79422df78c7f80db1c8d6795620b1de",
+   "size": 352115,
+   "original": "4e3c31227f234ae73c45a0387a82a243a7fb7a2091309b3b60831bde7ea93a0a"
   },
   {
    "path": "x/vehicles/civil-esportiu.glb",
-   "sha256": "9ab0ad49de284c080230c254fa595106f7c56a0f8d5007a18d485cb1de72b2a9",
-   "size": 384419,
-   "original": "acc373573c003b243d4e8a0335756a889e30883d9c7ddba352ea800afb99515d"
+   "sha256": "824496e0dd6edb76a60842c8f403fee30cf14ec11adc98bbf083b3bd4016bd5e",
+   "size": 404107,
+   "original": "e33ab1bcc532bb279997cbce273302757101298a051ba4ac234785a5ba6314c2"
   },
   {
    "path": "x/vehicles/civil-formigonera.glb",
@@ -1362,15 +1362,15 @@
   },
   {
    "path": "x/vehicles/civil-furgo.glb",
-   "sha256": "dcf197c92014ac66bb4eca98ddc5d00563953295ab8ff7d198e443d77f278ae4",
-   "size": 276607,
-   "original": "7f504e25e3645859ec1a0762998ac394d62facef00202c79a2df90a6015c0fbd"
+   "sha256": "a1a6c43b83abbd632054d784da8f8ddc56108071bd095fb52ea330e076045f05",
+   "size": 315135,
+   "original": "405128e3e6517775643ef05399a8ccc2a20ca125f550c8e8c0e88417858090ae"
   },
   {
    "path": "x/vehicles/civil-model3.glb",
-   "sha256": "a13e487d11984dc76cf187892492f2709197c1e26011b4a2b1d02c2c466d1503",
-   "size": 292131,
-   "original": "27bb0454b15fa638cbc555e71de62144c90920ab58f319e7caf4291fd0b5894d"
+   "sha256": "e80dbeefb1bd83f66964a7642bc1b176d39a7003f842864b9c901a09c054bb3a",
+   "size": 367947,
+   "original": "d400b39f6a725f243ca70b5437cb6b07e7df87ef2e56cf50a9dd1768928a4d68"
   },
   {
    "path": "x/vehicles/civil-moto.glb",
@@ -1386,9 +1386,9 @@
   },
   {
    "path": "x/vehicles/civil-pickup.glb",
-   "sha256": "13cdf26274069906cd2fb335f698ab377643a15e064c5cc6fdca4da1d41bfa29",
-   "size": 327571,
-   "original": "4716cae27de7602e214f4f3fc443e4fce4737d53c0e19a74e9e44b8722b8e834"
+   "sha256": "960784c444b637c1f1c08145dddce17be6a8fea823316ecf586bd2e958720745",
+   "size": 405115,
+   "original": "7cbab941b457dbca51ea7cdf74edf05db6a8b9636128d6e4253f298f229c34af"
   },
   {
    "path": "x/vehicles/civil-semicisterna.glb",
@@ -1404,9 +1404,9 @@
   },
   {
    "path": "x/vehicles/civil-suv.glb",
-   "sha256": "82df04e5faca3ab5cbb2f1f8c8587fc8d379ed2d09058b038db9ad52d187a2ba",
-   "size": 290847,
-   "original": "7f3543e5514144be362abc21cfd207891713d1c6e69a3e01d401720ec2a3b41d"
+   "sha256": "2254bb857f92ac69437c6418640b9dbe823362021ec2fb5b53bf92359864b750",
+   "size": 361299,
+   "original": "d382e52fe3479f6c8135b6415a98a699013c08ccdf9efc746153dff80fa32e70"
   },
   {
    "path": "x/vehicles/civil-tractora.glb",
@@ -1416,9 +1416,9 @@
   },
   {
    "path": "x/vehicles/civil-urba.glb",
-   "sha256": "8d1c80ae1cd17a357488b34e80eaf50337b65b9022c07f377f08ffa322348f04",
-   "size": 274791,
-   "original": "186c163be16fc405207a93f831095f4133dda6bfcb5ff8d6516f0ab3beac4069"
+   "sha256": "386e5bb2f152833f714550e88f9dacf2cd54a88f755ca5bb9f713a306ae9a536",
+   "size": 314939,
+   "original": "595a439deb18541894b2a43094586f6bd32b9175956b15a670f9460848cfb457"
   },
   {
    "path": "x/vehicles/cos-4x4-curt.glb",
