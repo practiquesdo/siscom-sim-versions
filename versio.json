@@ -1,5 +1,5 @@
 {
- "version": "2026-12-28.2018-4ae3bc7",
+ "version": "2026-12-28.2226-8f4c166",
  "files": [
   {
    "path": "index.html",
@@ -21,6 +21,24 @@
    "sha256": "b32b81209eaa81a4fead587d7dbb486be4f8bc8d0562f519879cabf91c903d66",
    "size": 226119,
    "original": "73044b3bb9eb98b1105f17002b465fbc9c465da49218970b39e93c4144a4c66d"
+  },
+  {
+   "path": "x/animals/gallina-blanca.glb",
+   "sha256": "016a118a53641d8dde15179b7fd72b3397c4d5081cc65f527f1e7e0762102951",
+   "size": 72571,
+   "original": "d397494aa5f080967f64a115800fd0b187c99603bcff4bf231e93df0270e3999"
+  },
+  {
+   "path": "x/animals/gallina-gall.glb",
+   "sha256": "ca5b0cb62d6f914ef019448f563b5d34c8949ca25ea0b9faaef95d2f8c8fa3e9",
+   "size": 70147,
+   "original": "39fb357551a8161d454143d4cc18a7c35acde107a0e5e852bc70303b98e766f6"
+  },
+  {
+   "path": "x/animals/gallina-roja.glb",
+   "sha256": "6b9a47b8254ea9451bb5621a44f47228fdd1a2c0e7b100508b4559c5d96b38af",
+   "size": 70259,
+   "original": "c6446b9f3413a2b5ff53e2c987011b72f080af90322fa13103d16b200a88963f"
   },
   {
    "path": "x/animals/gat-blanc-negre.glb",
@@ -81,6 +99,12 @@
    "sha256": "b408c5d87a6b792c43789d7dc8c5f7c418557a06e1f0cef122e22b9e52486a14",
    "size": 211883,
    "original": "2786cfc0ddd57af4633dcb06143005a23071c80216f4d77f2041d0c1ab4d69a4"
+  },
+  {
+   "path": "x/animals/porc.glb",
+   "sha256": "fa38170d7ecd8e342919be68d0a733ff43485a78206c4c96f50f11cfc932675d",
+   "size": 123663,
+   "original": "dd8318bfff9d1ee2d22fed58013d9c81f30473c1a017a7ee2f7a785d3526e49d"
   },
   {
    "path": "x/animals/vaca.glb",
@@ -432,9 +456,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "9d28ea7ab025824c79e2b96344efbb167d8f6f31d0f8c07a266c1a094e524704",
-   "size": 15296252,
-   "original": "a8344e1b16f631f843da4e4e4600c93f89e3705da713dbfec72d217d7e4ca2ce"
+   "sha256": "b40df30e1240b3c0b69df25a7e64fa3672f942a3fa963cf5fc4dcb311e4264e9",
+   "size": 15307989,
+   "original": "cb583e862a0ec8b72a64de81d9b5adf70b65c50d533b7bc5472e793952340acf"
   },
   {
    "path": "x/inici/adr.jpg",
