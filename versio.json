@@ -1,5 +1,5 @@
 {
- "version": "2026-12-28.2306-96123c4",
+ "version": "2026-12-28.2309-fb023cb",
  "files": [
   {
    "path": "index.html",
@@ -456,9 +456,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "bd4a0f2089ae350b32d3fc17679cc111a02c094869c5772da436e8b850758dc4",
-   "size": 15869869,
-   "original": "604604f839ecd592ceee7def6e447f72c4911789a7d696e404875f89d4b65472"
+   "sha256": "803ca98b4bf887be5d97eb539a67ed8c75d41cb9e92a445e6baeeab18e7d59d7",
+   "size": 15543337,
+   "original": "a2deb65c78481972ba7db435cf4557aa65e43b96074a0b5968c3b349a1aa5434"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -1431,6 +1431,18 @@
    "sha256": "2254bb857f92ac69437c6418640b9dbe823362021ec2fb5b53bf92359864b750",
    "size": 361299,
    "original": "d382e52fe3479f6c8135b6415a98a699013c08ccdf9efc746153dff80fa32e70"
+  },
+  {
+   "path": "x/vehicles/civil-tractor-pala.glb",
+   "sha256": "cd5d9d1ff344a15bf7337e2916d263ca1b15f8af81185f14dbbfe083ecabcd42",
+   "size": 445687,
+   "original": "8e3dbc4c6ef520ffa257bface2a6be5b02ddb96cca546d8429ee3d08707500d0"
+  },
+  {
+   "path": "x/vehicles/civil-tractor.glb",
+   "sha256": "1183e57b4cc6637511eeb28ebb9706b4788bcf29746c7f198b180a1ec55bd211",
+   "size": 376203,
+   "original": "e2fe615e03129557b4b3f54822ba08c1b93159ed80294a1a5519cb1a3e0292a9"
   },
   {
    "path": "x/vehicles/civil-tractora.glb",
