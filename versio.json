@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.2136-0db7908",
+ "version": "2026-12-29.2144-2b86171",
  "files": [
   {
    "path": "index.html",
@@ -383,6 +383,18 @@
    "original": "5ece8f5d28d8578dde8b483c38c0dfe5219f747c41ee7e5a134115693302ec09"
   },
   {
+   "path": "x/eines/escumogen-3f.glb",
+   "sha256": "2944d3f47955c329259afe878a923af6d416a58dd59ec4e7ad96838b95f05bd4",
+   "size": 130555,
+   "original": "e663d6577b9edc090992d9b5f4fdee87803ffe9b9a6a117ccefbe4ec0ce89176"
+  },
+  {
+   "path": "x/eines/escumogen-ar.glb",
+   "sha256": "aa5931001fa54909cdb75c8a8143f9cb5940040579a64727528500f3ed202506",
+   "size": 136795,
+   "original": "618374d8ff3a791187dd0eb591adf8cbfab51e4d5bca0f2cb020e5d782154660"
+  },
+  {
    "path": "x/eines/estora.glb",
    "sha256": "d83882167a0e7f50d81ffeb6b41684e9dceaaa116af3bd678d81acc0f2b74a21",
    "size": 81583,
@@ -423,6 +435,12 @@
    "sha256": "9e6b54ef58bb973e07686037da70bb54fbf026e879b9a9aedcde3e755ee418fc",
    "size": 260967,
    "original": "0e6059c13b4f7e9d1a628050b7ba68682e8b054677dd90b977a1a6410b1fe6f5"
+  },
+  {
+   "path": "x/eines/llanca-escuma.glb",
+   "sha256": "30f5f9cf76449a7e060a3d6b502eeeedc1aaade7654dd36204714d15cddd0013",
+   "size": 141543,
+   "original": "94bf9f91f15202d901a37be6a68fe4cac8107ceb2b8512de1a387f967f3f89ca"
   },
   {
    "path": "x/eines/llanca-motxilla.glb",
@@ -539,6 +557,12 @@
    "original": "da5717dc2f473313168c4642d8d81f7cd39f9613e5382fbaca058c799011af75"
   },
   {
+   "path": "x/eines/premesclador.glb",
+   "sha256": "038f1a8030dd854d582f074171cc0e30bb8fab61a5751be18d3fbb740a25f278",
+   "size": 181291,
+   "original": "fea43fbe5247b9b20a898925c760111820bbbb2b5ab7e74e457277067beae7eb"
+  },
+  {
    "path": "x/eines/pulaski.glb",
    "sha256": "02f3f6b09121d2f2dd9cd120cf3bef755c9309cc2f9bb712bc4d76557b15cdc8",
    "size": 135879,
@@ -582,9 +606,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "710d53821fd96aac2d3957281067935a7f867849c0a8200a5aa2862a81aa3a78",
-   "size": 16365729,
-   "original": "f2bf6ca63ea6d72c7abeeee24506d89c30ea507d01b4954a7bb5e528e34e5922"
+   "sha256": "70f8c181b8c589739d1633cd3c9a81c8a6122dbf88dbc0a8baff301fc2451c7a",
+   "size": 16396554,
+   "original": "7f296b40c3b7a3d41e1a4775676aef7ed11c5981c477351cd127e4682d95e62a"
   },
   {
    "path": "x/inici/adr.jpg",
