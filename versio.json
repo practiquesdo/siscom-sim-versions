@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.2144-2b86171",
+ "version": "2026-12-29.2151-94960e4",
  "files": [
   {
    "path": "index.html",
@@ -245,6 +245,12 @@
    "original": "8da4bc6b03e82eb44c219c831d48594abd7972f0ae940b134b9fa1ce900fdfda"
   },
   {
+   "path": "x/eines/caputxa.glb",
+   "sha256": "e660a5b7d802f333ad842e1c4a824df6f1321599051b5333be8817588a8e72f5",
+   "size": 104135,
+   "original": "a10b9b87fa5fade0e7b959a05b939aa6c07f54337d474a0a05913208eb63fea9"
+  },
+  {
    "path": "x/eines/casc-aquatic.glb",
    "sha256": "36505821e2a679f3d0053aea3243b6740dafe8785e22cb6f6727dd8b69901b83",
    "size": 307403,
@@ -311,10 +317,22 @@
    "original": "1cf6ce453bfbe857a7bedf07fe3b0d2077d5e73aa193778e9e3bafbf40b00f6e"
   },
   {
+   "path": "x/eines/corda-guia.glb",
+   "sha256": "a79c7b5ce9b6dc6a4085f8fb9e85821d04052b9ab3c0c4efae1a08e74d269e89",
+   "size": 179547,
+   "original": "05125ee8dff64cf2187322fa582c89869fe8bf585d3404fed9409d27b1ccaaec"
+  },
+  {
    "path": "x/eines/corda.glb",
    "sha256": "6e10dbbd98aa3351169899808fc39752efc6c1f0418776d03df62b2c9d434a43",
    "size": 112231,
    "original": "f1b57474a849b1d486d59d1b4fcefec158de969ab23d2244a55f18bcab1dea1f"
+  },
+  {
+   "path": "x/eines/cortina-fum.glb",
+   "sha256": "d2477a0a6bc8ce14682f904a5ccdb053b01b3417ac3d2884bdc9a2ccdb1cb32f",
+   "size": 90095,
+   "original": "e4463cb3b95c7118a893e1def4e44a392806c492ea99bf285a2e582b0342cfec"
   },
   {
    "path": "x/eines/cullera.glb",
@@ -605,10 +623,16 @@
    "original": "99c78750351fa7f6d5a11e8ce6360538215bcaac45edee0a4008e14fdb32d92b"
   },
   {
+   "path": "x/eines/ventilador.glb",
+   "sha256": "c5bf9c71e5b04c5b02945881fde3705afe5e5b63d5ffac095b290d32b1e94595",
+   "size": 371123,
+   "original": "57bb0e58cac884e56f238bc7a7be1bb9ee6cd8baafb0f3c6be2565f44ec0f274"
+  },
+  {
    "path": "x/index.html",
-   "sha256": "70f8c181b8c589739d1633cd3c9a81c8a6122dbf88dbc0a8baff301fc2451c7a",
-   "size": 16396554,
-   "original": "7f296b40c3b7a3d41e1a4775676aef7ed11c5981c477351cd127e4682d95e62a"
+   "sha256": "f7613985cd5bdfed16b6c282b2a2df2ffbb797f1d37ad1808bc6445911b342f7",
+   "size": 16439476,
+   "original": "15ebdc3013574a3e148eec08f1837c35ae306c9f933d2cc46e5d458d255f1af2"
   },
   {
    "path": "x/inici/adr.jpg",
