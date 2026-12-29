@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.0917-4083747",
+ "version": "2026-12-29.1148-7afef8f",
  "files": [
   {
    "path": "index.html",
@@ -456,9 +456,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "3f4d0783a845d739da4dcad58d1b106616e918b74ca5a7138f5b89747ac30c03",
-   "size": 15531255,
-   "original": "ec6ca715064a050fecf87b7e370795185ed144f62792f5c47590f333b2c37145"
+   "sha256": "3128654d37e29b8da5a2604606279cf573eb27dc42a9337a45ab3b89315830ba",
+   "size": 15560114,
+   "original": "ed975881ae437825905af69c4ea19c0f4597f577cec10610b2ca980522b77e45"
   },
   {
    "path": "x/inici/adr.jpg",
