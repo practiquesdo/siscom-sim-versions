@@ -1,5 +1,5 @@
 {
- "version": "2026-12-28.2349-479b9c6",
+ "version": "2026-12-29.0840-ce2476f",
  "files": [
   {
    "path": "index.html",
@@ -456,9 +456,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "2ac9ed0231ac3a216bafa19573a93eb97b210d8ff26b6268bfe0034b61e3f404",
-   "size": 15615591,
-   "original": "3e5665bef5e2abafc64bbefb95d6b00d357d51198cbf35ab017b938aab7ca56a"
+   "sha256": "4529fc3c42d879bda84b8c6c9e09879be4ed744a078f5a5c4e86b0a881948ebb",
+   "size": 15632688,
+   "original": "ea35f2cd9511929f2068ce1621ced1d4b3196ab03d0ae3475d68287e63c42787"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -1389,6 +1389,12 @@
    "sha256": "a1a6c43b83abbd632054d784da8f8ddc56108071bd095fb52ea330e076045f05",
    "size": 315135,
    "original": "405128e3e6517775643ef05399a8ccc2a20ca125f550c8e8c0e88417858090ae"
+  },
+  {
+   "path": "x/vehicles/civil-grua.glb",
+   "sha256": "0008a88c13f8a76264d18f264c138f9de18080f2a5afd18477fac7280306ae54",
+   "size": 402479,
+   "original": "46468e9569ff53a7b58d4925daa9d17e834f36825da6107d19bd9ef76ceb849b"
   },
   {
    "path": "x/vehicles/civil-model3.glb",
