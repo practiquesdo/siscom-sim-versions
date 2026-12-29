@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.2131-8990733",
+ "version": "2026-12-29.2136-0db7908",
  "files": [
   {
    "path": "index.html",
@@ -305,10 +305,28 @@
    "original": "23a7fde1f4631e9a99e1030c5a0d35aa15224197d900becb509b9812a5d99ba6"
   },
   {
+   "path": "x/eines/collaret.glb",
+   "sha256": "2059437771d2ec023253da63e273abc0b3676a362941f162bb2c43dfc8e2730f",
+   "size": 82743,
+   "original": "1cf6ce453bfbe857a7bedf07fe3b0d2077d5e73aa193778e9e3bafbf40b00f6e"
+  },
+  {
    "path": "x/eines/corda.glb",
    "sha256": "6e10dbbd98aa3351169899808fc39752efc6c1f0418776d03df62b2c9d434a43",
    "size": 112231,
    "original": "f1b57474a849b1d486d59d1b4fcefec158de969ab23d2244a55f18bcab1dea1f"
+  },
+  {
+   "path": "x/eines/cullera.glb",
+   "sha256": "8da2b41421bfc7fdd00fc3b6c91f2756503fdc0e3f54dc5e4b3e1354cce792be",
+   "size": 255787,
+   "original": "916700b19ceaa02616293ef6c1a8d791a90df5fa14263e721d2d38ac63f93cfa"
+  },
+  {
+   "path": "x/eines/dea.glb",
+   "sha256": "e409136f8695da84228dc0cb5974f6fc319ca914c8d6693b42efaef51ba01ed6",
+   "size": 81295,
+   "original": "84f83ce5f1cc06c3f8c197dfb104eaa5a01ec68d22e0415260ca2ec718fb7fe4"
   },
   {
    "path": "x/eines/desbrossadora.glb",
@@ -383,6 +401,12 @@
    "original": "65193e2f8b4f12e3a7b02e361d527e60be2714026bd54c26b25be83a540d0e6f"
   },
   {
+   "path": "x/eines/ferula.glb",
+   "sha256": "f01c9f8aa3f0c931fae728478ff42b6b621caa1c6245b823669d26b81ca9fef9",
+   "size": 95647,
+   "original": "4cbd2608ee72f71e6a8ed41d42f11a40acb40b3161c0647a2be5cf16c994d865"
+  },
+  {
    "path": "x/eines/galleda.glb",
    "sha256": "513a0a2b39897d0e20e97f21c39d6b00884ff0fab8aa54078a2d34b6916c3d3a",
    "size": 96715,
@@ -425,6 +449,24 @@
    "original": "2e407b4ece9f393ebd4c29b01361b99f3b4ea491783234c935a99319f38eb271"
   },
   {
+   "path": "x/eines/mascareta.glb",
+   "sha256": "71f1f0084719504ade636136341acce1b77f6597caff4251ada827248d2386f4",
+   "size": 74135,
+   "original": "c296ac130428980ce3009941679b0b558fe4984aaa94a998cb5728a835543e75"
+  },
+  {
+   "path": "x/eines/matalas-buit.glb",
+   "sha256": "20451fcb310ea7ec92d1336ff2df865088abba3de4ecce7609762a9bc4e6b494",
+   "size": 207607,
+   "original": "2470a113e6baf2e7eab01a6701e5a019bd0da5e7ffa5be5c6f34a833ad72d905"
+  },
+  {
+   "path": "x/eines/matalas-plegat.glb",
+   "sha256": "a832e913ed02f3e9715e60764f24f69ce509da9a62dcf4cc44b3dd65500de979",
+   "size": 66507,
+   "original": "8152d8d746ec7abe82d9b50bf4f3311661e0c5e00d68d820d8ceb2fe3941dca9"
+  },
+  {
    "path": "x/eines/mcleod.glb",
    "sha256": "331c5ea29b77506436b98aae686b1cf4e647fd90fac953798ce251fa5fe56e42",
    "size": 165335,
@@ -459,6 +501,12 @@
    "sha256": "936c1ff9f66ca901997667fa8ec56f2e1995d3e287d9f2ec11825ce060950b59",
    "size": 89811,
    "original": "6c1ae1fd0b73463e5dcb01828e37ddc2b8fa6adfc89f01e1cf0a2bbef573d90d"
+  },
+  {
+   "path": "x/eines/oxigen.glb",
+   "sha256": "d4f8f840517914b6d34ccbebc9aee4adf909a9ad7254fd766b20c0e4ef283b87",
+   "size": 89975,
+   "original": "2cff10a027fa72d7a267c90334431fd25000f0781eeeea63254e927094e3043f"
   },
   {
    "path": "x/eines/pala.glb",
@@ -534,9 +582,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "3f4f24d44f6f6e30b9adda05078cd5ec25c2393f3353da4e61d56683d300c593",
-   "size": 16328696,
-   "original": "8746f5e838fb9278c77bbff2d95039a198c513cd96a32f95530a4494174d398e"
+   "sha256": "710d53821fd96aac2d3957281067935a7f867849c0a8200a5aa2862a81aa3a78",
+   "size": 16365729,
+   "original": "f2bf6ca63ea6d72c7abeeee24506d89c30ea507d01b4954a7bb5e528e34e5922"
   },
   {
    "path": "x/inici/adr.jpg",
