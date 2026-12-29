@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.2116-0fa21d7",
+ "version": "2026-12-29.2122-ae8ba75",
  "files": [
   {
    "path": "index.html",
@@ -233,6 +233,12 @@
    "original": "42c941f81472fa467ae3cdafc41e01b364b2b472e811ef03daf7181e48218b20"
   },
   {
+   "path": "x/eines/camera-runa.glb",
+   "sha256": "d757a963abe7e32225c10088d9c5eacdb3e7288b0926effd9d917788c4b82e78",
+   "size": 246019,
+   "original": "b8e0a78c277aee7f000d5e22582bae7ec0020ebfb1a78654351878fe055c5ba8"
+  },
+  {
    "path": "x/eines/camera-termica.glb",
    "sha256": "03fa8459d45e3d89af8a2d12c9350763eb7d15a42511152b32d8800218429e5d",
    "size": 256591,
@@ -389,6 +395,12 @@
    "original": "85de09a04bf7ba25853f7f96eca74f22c4f1dc551d30b21d5ab17eb9abad8326"
   },
   {
+   "path": "x/eines/geofon.glb",
+   "sha256": "9e6b54ef58bb973e07686037da70bb54fbf026e879b9a9aedcde3e755ee418fc",
+   "size": 260967,
+   "original": "0e6059c13b4f7e9d1a628050b7ba68682e8b054677dd90b977a1a6410b1fe6f5"
+  },
+  {
    "path": "x/eines/llanca-motxilla.glb",
    "sha256": "8a22b971516af4b5186f0217c7262c8a499409900e0eecaebb796ddeab034ef5",
    "size": 110691,
@@ -522,9 +534,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "f6b4d2f0ce5591b71727e9e173a7cdfdbe575449751e91a80ae0c8c86e2e9839",
-   "size": 16227976,
-   "original": "c0192a9e67ebe453c2c91ea35cae816b92b8ca1ef363723bdcc09fdc84d8650e"
+   "sha256": "54358a9354705853c8fb17fe5723ef82a6f2bb44c04d0a7112f24dda95c6e511",
+   "size": 16282626,
+   "original": "fc316248881d271bb65edd29854aa500355498f3d07d4e9ecb4877d3f90d1500"
   },
   {
    "path": "x/inici/adr.jpg",
