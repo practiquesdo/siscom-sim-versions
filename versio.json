@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.1955-7584533",
+ "version": "2026-12-29.2001-2585f66",
  "files": [
   {
    "path": "index.html",
@@ -456,9 +456,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "d4abe903ed3488e2a07f1151b9327b44ab016507f01511eac27cd88103d4c9be",
-   "size": 16135945,
-   "original": "2b60c0a0db0c0438802d2e6ed575296cf3eb948ba0f6f229842c763fc3999fdb"
+   "sha256": "6861efeaf39fe35cf37207216e4f5169de311b2d151cda951af591cc8bfc636e",
+   "size": 16137710,
+   "original": "910ddcf7a48390f4bb59852b69c33d9d2d898e458a3a7de239a56f419233f0fd"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -1296,9 +1296,9 @@
   },
   {
    "path": "x/vehicles/civil-berlina.glb",
-   "sha256": "c18082f6994fb9c38be2035edbaf8c48ec05bd1a62ee97c21ea4680c7a7ffa43",
-   "size": 354991,
-   "original": "bc7015c8bb8a1ed4f9415487738ac6bb544fb242b9d6b433da63b6f8937c6750"
+   "sha256": "403b67cfcdd4fdd781ad6a49f9e693672820d00ab4f08274357bba5b2ce0a3e9",
+   "size": 373871,
+   "original": "7a8088e7a7cb87b73106e1ee034e25ebd2fe8305e0d995a0fe846910e72f4052"
   },
   {
    "path": "x/vehicles/civil-bici.glb",
@@ -1362,9 +1362,9 @@
   },
   {
    "path": "x/vehicles/civil-compacte.glb",
-   "sha256": "cc5c0e117f960909848666de05802773f79422df78c7f80db1c8d6795620b1de",
-   "size": 352115,
-   "original": "4e3c31227f234ae73c45a0387a82a243a7fb7a2091309b3b60831bde7ea93a0a"
+   "sha256": "8c9dc69e52412dfcd11a461328cd4f36492578f8c9b76e4d6841664d9e39c8b8",
+   "size": 377739,
+   "original": "a6a0461e416a855e346a2ab140ea12460972b8712d3e20340d4a928e3a223173"
   },
   {
    "path": "x/vehicles/civil-escombraries.glb",
@@ -1374,9 +1374,9 @@
   },
   {
    "path": "x/vehicles/civil-esportiu.glb",
-   "sha256": "824496e0dd6edb76a60842c8f403fee30cf14ec11adc98bbf083b3bd4016bd5e",
-   "size": 404107,
-   "original": "e33ab1bcc532bb279997cbce273302757101298a051ba4ac234785a5ba6314c2"
+   "sha256": "16f55a2eb432a69f49e59a3d0ae371742ab18bc9a064d8396849cc8d2384fd73",
+   "size": 427191,
+   "original": "e7bd72b9e2447b26120c4e10e4aeee1b226f1cfc4172a95b8a11653fb30547e9"
   },
   {
    "path": "x/vehicles/civil-formigonera.glb",
@@ -1404,9 +1404,9 @@
   },
   {
    "path": "x/vehicles/civil-model3.glb",
-   "sha256": "e80dbeefb1bd83f66964a7642bc1b176d39a7003f842864b9c901a09c054bb3a",
-   "size": 367947,
-   "original": "d400b39f6a725f243ca70b5437cb6b07e7df87ef2e56cf50a9dd1768928a4d68"
+   "sha256": "d817797ba1d90e927b5faae8f62b2fdf6b6d47cd515834c1f65b543127f1c72e",
+   "size": 395295,
+   "original": "95c524734bfa013ab893ba5f523c132421c626e29365c1f595f1d3aa5c0fbefe"
   },
   {
    "path": "x/vehicles/civil-moto.glb",
@@ -1422,9 +1422,9 @@
   },
   {
    "path": "x/vehicles/civil-pickup.glb",
-   "sha256": "960784c444b637c1f1c08145dddce17be6a8fea823316ecf586bd2e958720745",
-   "size": 405115,
-   "original": "7cbab941b457dbca51ea7cdf74edf05db6a8b9636128d6e4253f298f229c34af"
+   "sha256": "b0d5b4542b43c2f1f62bb6eecd6295c248f03f1712a8603d99282ca41053457f",
+   "size": 414271,
+   "original": "367e4156300a6376e3f0afa50e95c2741f0eb5d66fd685225b441f473408d67c"
   },
   {
    "path": "x/vehicles/civil-remolcador.glb",
@@ -1446,9 +1446,9 @@
   },
   {
    "path": "x/vehicles/civil-suv.glb",
-   "sha256": "2254bb857f92ac69437c6418640b9dbe823362021ec2fb5b53bf92359864b750",
-   "size": 361299,
-   "original": "d382e52fe3479f6c8135b6415a98a699013c08ccdf9efc746153dff80fa32e70"
+   "sha256": "dcf26ad88ddefef58435dd902b404145db7bc7ad9c5d465e101f8bda8888b0e1",
+   "size": 388751,
+   "original": "8395db3549df3c59f6a672a5ecc0da614fc0f563b0079427a96c3e2f184f2346"
   },
   {
    "path": "x/vehicles/civil-tractor-pala.glb",
@@ -1470,9 +1470,9 @@
   },
   {
    "path": "x/vehicles/civil-urba.glb",
-   "sha256": "386e5bb2f152833f714550e88f9dacf2cd54a88f755ca5bb9f713a306ae9a536",
-   "size": 314939,
-   "original": "595a439deb18541894b2a43094586f6bd32b9175956b15a670f9460848cfb457"
+   "sha256": "56fc2ce7cac573156fb39d6bdfba6f81135e6c58bd05fd43c2f625eda98408a6",
+   "size": 338695,
+   "original": "54e821c12614c156b56e67839eeb015ee028c294a46a4d91cec995b85dfd3a4f"
   },
   {
    "path": "x/vehicles/civil-vaixell-carrega.glb",
