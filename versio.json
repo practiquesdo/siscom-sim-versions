@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.2106-ce246a5",
+ "version": "2026-12-29.2116-0fa21d7",
  "files": [
   {
    "path": "index.html",
@@ -143,10 +143,22 @@
    "original": "4630b09bea1cf460efbe509ebf69d3de578d5cbbd83da2eca2a4166bc110e3b6"
   },
   {
+   "path": "x/eines/arnes.glb",
+   "sha256": "b43b4cf98df490b690077c01a68cb54e1f571ed6e69c936d45479122346b755d",
+   "size": 287755,
+   "original": "d6f52adc7f30f055f551fbfc732d9e76317f865aec293bfd9d7e48811e0c9e7d"
+  },
+  {
    "path": "x/eines/auriculars.glb",
    "sha256": "41dcba41279ed2453864f57fa5e24f99f994124ce51d32f1737162a08c95ddf5",
    "size": 104579,
    "original": "9ea0f4c8a425b647396fcb613f6ed192cb9789989581974add978f872cd4a7ce"
+  },
+  {
+   "path": "x/eines/banqueta.glb",
+   "sha256": "cb4c1bc49fae1fed4db4926e0564dce9d5fef697fcf318a1fbf32517b7ff317e",
+   "size": 114523,
+   "original": "ad3b4dc20a3b43fd09ff6047e3cc6b3256d266f7a0c7343339823abe11c7d5d7"
   },
   {
    "path": "x/eines/batefocs.glb",
@@ -177,6 +189,18 @@
    "sha256": "e0d46e2e9fe598f63668ff1d5b2c86318cad5ca53a294dd19d7538993915ca63",
    "size": 350879,
    "original": "c79eb06631df7ffd1de3bd1e1c6c3315005a732033c1b2045fae7b305e7f1731"
+  },
+  {
+   "path": "x/eines/bomba.glb",
+   "sha256": "cc9847e6c423486effe38061bb1dd58fc5721c85de652d9e7c772979b1899940",
+   "size": 219951,
+   "original": "9b9024945a6670341c34f3f11664275764bd6839abab71feee6c58c8d4089757"
+  },
+  {
+   "path": "x/eines/bossa.glb",
+   "sha256": "f6aa5b99ef63ba1b8955cf45254f9444d67b8ce2b28be436a3af339f12b6751a",
+   "size": 74951,
+   "original": "53dc90815dca54639b771a1552f7215be5639fbb6045e0f0c38421c541e73acc"
   },
   {
    "path": "x/eines/busseig-aleta.glb",
@@ -275,6 +299,12 @@
    "original": "23a7fde1f4631e9a99e1030c5a0d35aa15224197d900becb509b9812a5d99ba6"
   },
   {
+   "path": "x/eines/corda.glb",
+   "sha256": "6e10dbbd98aa3351169899808fc39752efc6c1f0418776d03df62b2c9d434a43",
+   "size": 112231,
+   "original": "f1b57474a849b1d486d59d1b4fcefec158de969ab23d2244a55f18bcab1dea1f"
+  },
+  {
    "path": "x/eines/desbrossadora.glb",
    "sha256": "43bb73261198c12ba967354c16b6833a3cd2da74d172efa73d2b2e024dc568b9",
    "size": 421135,
@@ -329,6 +359,12 @@
    "original": "5ece8f5d28d8578dde8b483c38c0dfe5219f747c41ee7e5a134115693302ec09"
   },
   {
+   "path": "x/eines/estora.glb",
+   "sha256": "d83882167a0e7f50d81ffeb6b41684e9dceaaa116af3bd678d81acc0f2b74a21",
+   "size": 81583,
+   "original": "d3ec5de7651550276265337728242ddd3b892842d1ea08bf269d7641593f0509"
+  },
+  {
    "path": "x/eines/extintor.glb",
    "sha256": "a3afc019fb9c84a4fd5da15b6b3b3da876b17d022658d2f76c7af8cb5de8bd12",
    "size": 280887,
@@ -345,6 +381,12 @@
    "sha256": "513a0a2b39897d0e20e97f21c39d6b00884ff0fab8aa54078a2d34b6916c3d3a",
    "size": 96715,
    "original": "ae45cd141bf3a5191cc3f04bca4c25b76c6ca59e8fc7140afb16747f052deae3"
+  },
+  {
+   "path": "x/eines/ganxos.glb",
+   "sha256": "c0f422aff2e22e1dcdcbfff783ecf9f6b1743d355bdaedaa11921413eaa385d5",
+   "size": 166051,
+   "original": "85de09a04bf7ba25853f7f96eca74f22c4f1dc551d30b21d5ab17eb9abad8326"
   },
   {
    "path": "x/eines/llanca-motxilla.glb",
@@ -419,10 +461,22 @@
    "original": "3e10c28cbff438b1f6d079a3d45a4ee15c8028d772a824f4396e15be62a9962d"
   },
   {
+   "path": "x/eines/perxa.glb",
+   "sha256": "907991201aa9752f5c49645d3bd8bcd19ad3be9033d2320bc71b197ded319dea",
+   "size": 110919,
+   "original": "d4e9fbcac47f88ba118730b1018bc931e570a934ae46d4d1054810c4202b028c"
+  },
+  {
    "path": "x/eines/pic.glb",
    "sha256": "df7c2316e996e2a7732ae1bc51740f134f927cbf023865e790e265f5b95ce024",
    "size": 61631,
    "original": "0e7ead92384046255dcd9959a8432b229184ac1a1cfa1912894b42c0f045c2ac"
+  },
+  {
+   "path": "x/eines/politges.glb",
+   "sha256": "9c87521a861168dadf0a26a25466d1bfd271fb8eba98e60e184b1374b790e3e4",
+   "size": 139671,
+   "original": "da5717dc2f473313168c4642d8d81f7cd39f9613e5382fbaca058c799011af75"
   },
   {
    "path": "x/eines/pulaski.glb",
@@ -435,6 +489,12 @@
    "sha256": "1d14ba7b5431b2c7cf6ccd40bf82784077e5ed157e085e1b1b0c54d72440e96b",
    "size": 104671,
    "original": "f84e3ec8af398c8dd4698be35a996dd5d9d8c66b5156c63ab262282152493f32"
+  },
+  {
+   "path": "x/eines/sacs.glb",
+   "sha256": "91d7e0df2ead67c04994d49c7db4860f9e68f5f1c44bfc6c814299ec7e70037f",
+   "size": 65427,
+   "original": "9e815e2d33263426fc27666d704124663e357472373036faf9420f61942e6ce8"
   },
   {
    "path": "x/eines/separador.glb",
@@ -462,9 +522,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "10326f39e9ffb41b07bddf4baa3f125dc945effc92b46080ada8f9bc57172dfe",
-   "size": 16162072,
-   "original": "ca01b04012f257d215f40b4d73838b62eff839278a98fbf57576aa194f8c733c"
+   "sha256": "f6b4d2f0ce5591b71727e9e173a7cdfdbe575449751e91a80ae0c8c86e2e9839",
+   "size": 16227976,
+   "original": "c0192a9e67ebe453c2c91ea35cae816b92b8ca1ef363723bdcc09fdc84d8650e"
   },
   {
    "path": "x/inici/adr.jpg",
