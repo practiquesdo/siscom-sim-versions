@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.0840-ce2476f",
+ "version": "2026-12-29.0917-4083747",
  "files": [
   {
    "path": "index.html",
@@ -456,9 +456,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "4529fc3c42d879bda84b8c6c9e09879be4ed744a078f5a5c4e86b0a881948ebb",
-   "size": 15632688,
-   "original": "ea35f2cd9511929f2068ce1621ced1d4b3196ab03d0ae3475d68287e63c42787"
+   "sha256": "3f4d0783a845d739da4dcad58d1b106616e918b74ca5a7138f5b89747ac30c03",
+   "size": 15531255,
+   "original": "ec6ca715064a050fecf87b7e370795185ed144f62792f5c47590f333b2c37145"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -1367,6 +1367,12 @@
    "original": "4e3c31227f234ae73c45a0387a82a243a7fb7a2091309b3b60831bde7ea93a0a"
   },
   {
+   "path": "x/vehicles/civil-escombraries.glb",
+   "sha256": "d0738a88d0f45d38678a83402fe6e4f0de1ccc53be48498cd9fb8b44637da632",
+   "size": 382883,
+   "original": "edff98d2ba42795f101cd12b35e4382db15568e3201a6cb9b3a55ff10decb9cb"
+  },
+  {
    "path": "x/vehicles/civil-esportiu.glb",
    "sha256": "824496e0dd6edb76a60842c8f403fee30cf14ec11adc98bbf083b3bd4016bd5e",
    "size": 404107,
@@ -1421,6 +1427,12 @@
    "original": "7cbab941b457dbca51ea7cdf74edf05db6a8b9636128d6e4253f298f229c34af"
   },
   {
+   "path": "x/vehicles/civil-remolcador.glb",
+   "sha256": "6754c3cbd2a5e5a7fcb44e2a23cb0d6e7aaa2696f6c56c9615754d02c2b0c272",
+   "size": 221631,
+   "original": "b305f2bd6bd1d9375e8412689dd8465cc080cc352ddc172b4be9ed4af9ad4409"
+  },
+  {
    "path": "x/vehicles/civil-semicisterna.glb",
    "sha256": "6abcdf30a42e484ae5f48129f3fd7e0590762873b34e14fc49eb8a5a643d5104",
    "size": 337071,
@@ -1461,6 +1473,18 @@
    "sha256": "386e5bb2f152833f714550e88f9dacf2cd54a88f755ca5bb9f713a306ae9a536",
    "size": 314939,
    "original": "595a439deb18541894b2a43094586f6bd32b9175956b15a670f9460848cfb457"
+  },
+  {
+   "path": "x/vehicles/civil-vaixell-carrega.glb",
+   "sha256": "49eb0c2877fe1e4bed49e5e993f881cff8940271ea21354c4e430a7213bf12a3",
+   "size": 581119,
+   "original": "99f47cc297240cb5a4ab73970190987b69673a5a2f59d98b9395c4ee40138a37"
+  },
+  {
+   "path": "x/vehicles/civil-veler.glb",
+   "sha256": "ed8a41f2e60b03c53c90330762a8f6dd36b8f3e65ffae047c7ffad4cb3b89ac0",
+   "size": 96103,
+   "original": "fc724ed87a5de3c1bed7e0ccfc4cad5f5e4eddde85b999d73b6a28bc216277f2"
   },
   {
    "path": "x/vehicles/cos-4x4-curt.glb",
