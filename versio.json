@@ -1,5 +1,5 @@
 {
- "version": "2026-12-29.2058-e06d3aa",
+ "version": "2026-12-29.2106-ce246a5",
  "files": [
   {
    "path": "index.html",
@@ -287,6 +287,12 @@
    "original": "a5ed421519cc36a18d3caeadb8f088420c3a6c5a583299e7510329b0f3ffa576"
   },
   {
+   "path": "x/eines/detector.glb",
+   "sha256": "0b3d63ceac06ac774c79df885180dfae2974551baa73baae922d05a19ad83579",
+   "size": 107339,
+   "original": "1f6faba212f19a900a9594aa9eca400907ed4d36730fd126975703cb9d043a42"
+  },
+  {
    "path": "x/eines/emissora-estanca-dona.glb",
    "sha256": "f23ef6d64dc51ff66b3e6f9d3377a319faad518dd4d18b16b73580b73ae9a3e1",
    "size": 255107,
@@ -456,9 +462,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "313dc58c0519d3978c5f43fcc9a1e6846b73215f30412d77835b550e612be1be",
-   "size": 16145546,
-   "original": "6a280cadc2e9077553b4c2a941370362f3703c042c654b658bed15f0958f2340"
+   "sha256": "10326f39e9ffb41b07bddf4baa3f125dc945effc92b46080ada8f9bc57172dfe",
+   "size": 16162072,
+   "original": "ca01b04012f257d215f40b4d73838b62eff839278a98fbf57576aa194f8c733c"
   },
   {
    "path": "x/inici/adr.jpg",
