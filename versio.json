@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1646-47d6eef",
+ "version": "2026-12-30.1649-18dec8f",
  "files": [
   {
    "path": "index.html",
@@ -335,6 +335,12 @@
    "original": "1cf6ce453bfbe857a7bedf07fe3b0d2077d5e73aa193778e9e3bafbf40b00f6e"
   },
   {
+   "path": "x/eines/comandament-dron.glb",
+   "sha256": "3f826c90a1184d23e066604fc10629808f94580175e1e52ce26e192dc15047b1",
+   "size": 236555,
+   "original": "12e9c4d3d9e4b213f4c40f8044cfb31512cd8cf2de0d82af6755a6616715ede8"
+  },
+  {
    "path": "x/eines/corda-guia.glb",
    "sha256": "a79c7b5ce9b6dc6a4085f8fb9e85821d04052b9ab3c0c4efae1a08e74d269e89",
    "size": 179547,
@@ -381,6 +387,12 @@
    "sha256": "0b3d63ceac06ac774c79df885180dfae2974551baa73baae922d05a19ad83579",
    "size": 107339,
    "original": "1f6faba212f19a900a9594aa9eca400907ed4d36730fd126975703cb9d043a42"
+  },
+  {
+   "path": "x/eines/dron.glb",
+   "sha256": "0c60d011c5cca6d81634f6889ca009e8834c7b283dc7c37d58a3a92197605cce",
+   "size": 1143375,
+   "original": "0846134d74858a96cbdf621ad8c989b08b70ef871bcfce09c3862202b28fa58e"
   },
   {
    "path": "x/eines/emissora-estanca-dona.glb",
@@ -696,9 +708,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "3d9ddab2f08a98220f06124f1afb395bc77d3d276707cf3a3888bd78bbfb621b",
-   "size": 16790227,
-   "original": "9bd8b41cc530fde32a12a4d06c82f94e51cbe35c719c756f25748d750b7738d8"
+   "sha256": "9e6a38b4498f434611393a97e06c941b51fac8e26c8976c11f343e7bfb0dceee",
+   "size": 16792619,
+   "original": "735fea712920bc875e51b021ff027fc211332850be89416a4143008c75b252ce"
   },
   {
    "path": "x/inici/adr.jpg",
