@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1247-e5420e4",
+ "version": "2026-12-30.1257-7020d68",
  "files": [
   {
    "path": "index.html",
@@ -696,9 +696,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "128fb9a00661336106d166670a3b4723072ac9c3a526997e7cc7447a63af28e5",
-   "size": 16638635,
-   "original": "e73c6e0da72d3d53d7db8479cffdd3e7b770fa34e15bd53d332770a923012a81"
+   "sha256": "c67862ed0c778425f7da4477e7005416f27653fb6469777d03e13744da232d9a",
+   "size": 16660480,
+   "original": "33987a26140224dae5f75bd28f2546a5907177cbb6b462f38ccd10a6707407d4"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -1859,6 +1859,12 @@
    "original": "abc2f6462826e6b257d370274f1597e6b52b705b4252c68f7e2a41c44fb53228"
   },
   {
+   "path": "x/vehicles/locomotora-mercaderies.glb",
+   "sha256": "66cc26e7783ffe5b2287ae3d6bfdb5da2a21afc4b20deb685c6c235808ac1a0e",
+   "size": 345375,
+   "original": "f0fa3f9c8d83f8ba10c1662dd9804e1d8c7e1bf50a3f276aece0ddc47990ff27"
+  },
+  {
    "path": "x/vehicles/maq-bulldozer.glb",
    "sha256": "913f04ba6abebd9025ea8796daf1229cb27a7aefafc7117754fe3da0d44f2ad0",
    "size": 499315,
@@ -2025,6 +2031,66 @@
    "sha256": "d88b29089d3c79c4c4f0df51c2a6f59cc411e45532a0a45c4f829cbb087e9a8d",
    "size": 350919,
    "original": "fcc0ab6ab1a027d381c6387ca003d6ffafb70e87d9c3095b8988f5280fe11f86"
+  },
+  {
+   "path": "x/vehicles/vago-combustible.glb",
+   "sha256": "467ee99f2167ef9cc9e31121d3d3bfe43090f4c563e95f73412c0b3d65371c52",
+   "size": 316431,
+   "original": "86b78d1e1c68c4137e9cfd1f488de7b860087740c3ed4d00326b02aee213ff77"
+  },
+  {
+   "path": "x/vehicles/vago-contenidors-a.glb",
+   "sha256": "80395952ff6afdd896e5ddf4429a4a0826fdcf9de93253f4d0a6ca8c0e3129a7",
+   "size": 326183,
+   "original": "39806f65f499d1f4702219075e33ae882cc38637c00ed747f4ee21e200a798b8"
+  },
+  {
+   "path": "x/vehicles/vago-contenidors-b.glb",
+   "sha256": "f1aa6024ff652b84e0adb060ad38cab80a75da2fe9a69477ed5b66f9813ffd09",
+   "size": 334547,
+   "original": "1d9c50f067868c3e1348454526e02f3978da82b92f2c487c07d441ddefa258e9"
+  },
+  {
+   "path": "x/vehicles/vago-cotxes.glb",
+   "sha256": "d29bf2565ff3f39b47d90d008a376376ff329d3953cfae4e9c1f5e3527b140cc",
+   "size": 399679,
+   "original": "392ba52050e66ad67f2e972e81b251767ba78665b65cdb4dc9d26d5c331af527"
+  },
+  {
+   "path": "x/vehicles/vago-gas.glb",
+   "sha256": "e2f0115455b0829b4312d82054f66ff34acb3a2c8c5690e15128a3b60516e5ed",
+   "size": 276191,
+   "original": "fa409dd7fb268d1b83d2d1ca2765bffad3739ba4ee2d8433db34b320ce9ac4e1"
+  },
+  {
+   "path": "x/vehicles/vago-isotanc.glb",
+   "sha256": "c6f1b99748ef421e73fd5dd906b9e0572a5d2aab4c818b8bf70c9b15d979219b",
+   "size": 359563,
+   "original": "1a52eba9f66f10c3f7ff146bd8b49ff40f1c475826c747a2f4ec10b9d58522e8"
+  },
+  {
+   "path": "x/vehicles/vago-obert.glb",
+   "sha256": "1cbfc066070d1f4cd0632f3b4344f22011e1ea49f0356f971aa65f1cdea563b1",
+   "size": 333375,
+   "original": "3f9a4d34e677f51299b54dc67ece4771568551d651e20dedc87e59ae62964499"
+  },
+  {
+   "path": "x/vehicles/vago-quimica.glb",
+   "sha256": "b3f2800a47ef6db92442e1323839a09a520c2a18f5d7ae9688008be7626627a2",
+   "size": 332147,
+   "original": "ea2cf083d88f6e6a94505ef515571cb0bcd8c4226d9d482e582b80e6fe05844d"
+  },
+  {
+   "path": "x/vehicles/vago-tancat.glb",
+   "sha256": "88e74b7c86e5714769db46a7d3da51792a3cf2fcaa4b9413fa3f9084c81fb9f5",
+   "size": 284683,
+   "original": "70a8d35ae99ce691f0574331c2f161c34517c40bd57562cf7490de84f18bb6e3"
+  },
+  {
+   "path": "x/vehicles/vago-tremuja.glb",
+   "sha256": "e7d036828b3d0b32f08d21ac11330e7a8ff88b3505d94e17160af69f2b3abae5",
+   "size": 286487,
+   "original": "73ad02b07a867ba6a4f690d0a0b24b6d47b9c2f3b5c304c7fcd8d22ccc997aba"
   },
   {
    "path": "x/vehicles/vir.glb",
