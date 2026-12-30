@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1306-0d3cd4e",
+ "version": "2026-12-30.1308-d066d86",
  "files": [
   {
    "path": "index.html",
@@ -696,9 +696,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "0ee3135b6dc9707714041cd3475cae62564b070c8d2fdeb5fe0831ed7062f89d",
-   "size": 16670091,
-   "original": "baab1d813aa0551118df79f9beef1d8d114062bca27b2535c184adbc6d527897"
+   "sha256": "af352abf336028f9575ec4209268d1de280ac7c4cab4c4b8aecb1b59a4d7392b",
+   "size": 16671700,
+   "original": "fda7de2b97eacc15fee121bc4db193e7505a63fee2bd745dea7dbefd938c93f9"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -1518,9 +1518,9 @@
   },
   {
    "path": "x/vehicles/bup.glb",
-   "sha256": "7b2da9a995f87978a702671110e7ed3c871d28d3367e4a722f5acab9cd789673",
-   "size": 515351,
-   "original": "e9375f5f1074d67c77c80fd3729728bf0e3f53e945cd5efd55011d3e3f7a851c"
+   "sha256": "21404815b6054d116c6dfc2d4719e2c501d78b691757c1abe2f8e1b9e4ea3143",
+   "size": 577191,
+   "original": "4de305941f37775b3ddc8820be3fd9544753315f9456faa2830c039aa24db29d"
   },
   {
    "path": "x/vehicles/civil-autobus.glb",
@@ -1848,9 +1848,9 @@
   },
   {
    "path": "x/vehicles/fsv.glb",
-   "sha256": "49ef4952c674702b79dd61e0bad2ef2d8747eda8622e02079336251636a7005d",
-   "size": 438091,
-   "original": "f9b71ee08b718519294ed4976affba207429cd68fc10894ccb575a0d48987978"
+   "sha256": "c992f06c3b618e82f8133f3578ebb7963fd14a598a928c1eec67bbb4fa50d66e",
+   "size": 562135,
+   "original": "8763442d545b1037cfd5729299a800ba756ac3e6ebabb3ad55a9b83ecca7bee7"
   },
   {
    "path": "x/vehicles/gha.glb",
