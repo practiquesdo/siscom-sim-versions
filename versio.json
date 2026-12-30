@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1155-68ec138",
+ "version": "2026-12-30.1203-c4eedb4",
  "files": [
   {
    "path": "index.html",
@@ -305,6 +305,12 @@
    "original": "8e52eb65cf50910de584ab5b8e71c69139386328d06cbfe993ceb8d4743590ae"
   },
   {
+   "path": "x/eines/clau-armaris.glb",
+   "sha256": "cd6af8d671443f07ebb772962d15cbd4d4834676985d3895ad25921fd066493c",
+   "size": 89767,
+   "original": "288a49b63a7072810713e1be9f8c61156c446a78ee89f2b47b709425a6507ce4"
+  },
+  {
    "path": "x/eines/clau.glb",
    "sha256": "a9e3eca1df96c30b9a4e8c2923a8ee0417015dba0d2152cce8bc7e038d4dbcc6",
    "size": 129783,
@@ -453,6 +459,12 @@
    "sha256": "f01c9f8aa3f0c931fae728478ff42b6b621caa1c6245b823669d26b81ca9fef9",
    "size": 95647,
    "original": "4cbd2608ee72f71e6a8ed41d42f11a40acb40b3161c0647a2be5cf16c994d865"
+  },
+  {
+   "path": "x/eines/fusibles.glb",
+   "sha256": "5bc3fbcea1774715a04e38bc5c6141a510b0a811cb007b6ac1ca814f8e8c867c",
+   "size": 294131,
+   "original": "3d54fa39804fd8b53923981aecae7383c9c101c2a8324dee869735eaba4741c4"
   },
   {
    "path": "x/eines/galleda.glb",
@@ -672,9 +684,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "9d35c12ce55a63a53ec1b6e1a4b670571175153c9cdaae436c6e0e22be8fa902",
-   "size": 16584908,
-   "original": "5bd10db187cca6a669c6e4e5488b5970aa3ad11c9eea38eb6c19483340f37f52"
+   "sha256": "33b361811a5a6b33df03e0363aae350523feefb64664eff7c6637d3b76f06a06",
+   "size": 16586765,
+   "original": "b00e14a33ee6d2eff74d0ae3cbb8d0f1cc79f2b1030026cbff591d6fe2f65a8a"
   },
   {
    "path": "x/inici/adr.jpg",
