@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1635-830906f",
+ "version": "2026-12-30.1642-47d6eef",
  "files": [
   {
    "path": "index.html",
@@ -696,9 +696,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "c237a90675df6a14cba70be300157e6c2e50f27a8f29ddb6a8c6061c04c30e2c",
-   "size": 16757749,
-   "original": "ac512ca0b27a10e3e5de7e8a961edbb60698198e050306a4eaeab880c67c1c02"
+   "sha256": "3d9ddab2f08a98220f06124f1afb395bc77d3d276707cf3a3888bd78bbfb621b",
+   "size": 16790227,
+   "original": "9bd8b41cc530fde32a12a4d06c82f94e51cbe35c719c756f25748d750b7738d8"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -1962,9 +1962,9 @@
   },
   {
    "path": "x/vehicles/ucp.glb",
-   "sha256": "21e61a765fdc47cc4e29d275aae2b3bcf06453a99d3f032d5a89e85549427ac0",
-   "size": 365031,
-   "original": "42893c2af5b9686f4c83af65dafd97e321633be94ce189921dd0a6502ce4a08f"
+   "sha256": "909670c90b045e2a7f060d66cd4a698e59f52ef3d2731e2c5d70b8d6d7af3a1c",
+   "size": 406367,
+   "original": "ed7698c7f83a2df1093d601024d1c0b3126252e9abe85495f68d9fd4a2e16f95"
   },
   {
    "path": "x/vehicles/upc.glb",
