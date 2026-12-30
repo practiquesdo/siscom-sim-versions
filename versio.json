@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1218-eb887a9",
+ "version": "2026-12-30.1224-8eafd3c",
  "files": [
   {
    "path": "index.html",
@@ -462,9 +462,9 @@
   },
   {
    "path": "x/eines/fusibles.glb",
-   "sha256": "5bc3fbcea1774715a04e38bc5c6141a510b0a811cb007b6ac1ca814f8e8c867c",
-   "size": 294131,
-   "original": "3d54fa39804fd8b53923981aecae7383c9c101c2a8324dee869735eaba4741c4"
+   "sha256": "0144b99ad11f43457c00ffe8740252d1fc6554605a5d2d1d880b3c9ba4bd7251",
+   "size": 454591,
+   "original": "d3930cfec0f02ae55af7a1e84c0d9b12382c46b3c4870b6a46f7d15d14ff8939"
   },
   {
    "path": "x/eines/galleda.glb",
@@ -696,9 +696,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "3e44b0f6b442b74a2bbe12a8e986b2a330a6c8ac8aa693db844d24a61e335ed8",
-   "size": 16604850,
-   "original": "1592d9700244db5dd90f3a29acb73b8c7794fef5818225146e544a8470314ebf"
+   "sha256": "8492d0ceba2f83201952c2b8b7e0d13b10d03508bc57c20c6e173ddfe2affb61",
+   "size": 16610211,
+   "original": "75d9d2f43f5611e8951914b80661ed80a390490fa38ea373391bfba44ff4a557"
   },
   {
    "path": "x/inici/adr.jpg",
