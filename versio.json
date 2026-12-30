@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1708-dc661fe",
+ "version": "2026-12-30.1737-c0fb1dd",
  "files": [
   {
    "path": "index.html",
@@ -701,6 +701,12 @@
    "original": "99c78750351fa7f6d5a11e8ce6360538215bcaac45edee0a4008e14fdb32d92b"
   },
   {
+   "path": "x/eines/ulleres-fpv.glb",
+   "sha256": "69da9b6bac62e16504f1074b08d0057d7353511d91a34a616a6ed1153932d552",
+   "size": 245043,
+   "original": "9a320beaa2af70604bde1f78d67ee5383bd75fc8a29870353be0484cdba3c4c8"
+  },
+  {
    "path": "x/eines/ventilador.glb",
    "sha256": "c5bf9c71e5b04c5b02945881fde3705afe5e5b63d5ffac095b290d32b1e94595",
    "size": 371123,
@@ -708,9 +714,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "b8c8c323af6a512ce989442021d3c021893f9696c2955a164acaa71b00f74acf",
-   "size": 18921133,
-   "original": "77f1dc480497684c854d471ed2cb11b090a6523b2d3bf18da398f51995a5e7cc"
+   "sha256": "0e546158e5064bd89932af37fddf5dcd1edbc5221641fff02043a86fc751410d",
+   "size": 18922734,
+   "original": "009dc552dfe4b84b44fe050d4041e3d06507090fea5fd802f417ce7033374b3d"
   },
   {
    "path": "x/inici/adr.jpg",
