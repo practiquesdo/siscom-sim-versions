@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1208-b656fa2",
+ "version": "2026-12-30.1218-eb887a9",
  "files": [
   {
    "path": "index.html",
@@ -605,6 +605,18 @@
    "original": "c832ec6c9bc70189b864a27aa46f326e16c82a638a0ab02cbc8a4879eca93c14"
   },
   {
+   "path": "x/eines/plataforma-plegada.glb",
+   "sha256": "ca2fbd2f4f7682189427c7cf08af76504f9d875ddba50c0eb9b15e7c03a8b870",
+   "size": 273971,
+   "original": "b6e3561715093b18ba3f66cb2a295970f0cc9e7823a92c536284b84b1ecd0fd6"
+  },
+  {
+   "path": "x/eines/plataforma.glb",
+   "sha256": "53e6bdd3cd0741ad75443e491eb9e67caa657af636b34867aa2b5939d4010224",
+   "size": 305371,
+   "original": "e915cda3d17838dbc07985be7dfc4d5f34965f5f490f41224ebf934cbf48238a"
+  },
+  {
    "path": "x/eines/politges.glb",
    "sha256": "9c87521a861168dadf0a26a25466d1bfd271fb8eba98e60e184b1374b790e3e4",
    "size": 139671,
@@ -684,9 +696,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "2a8b3ab013cbccbfa70e25a684d77251d2f2bcacb82d5f031273386d119c006a",
-   "size": 16595025,
-   "original": "3723f72f0fb84f5f1877f45a56bf6e13654fa240673dae62873b9f00174943b7"
+   "sha256": "3e44b0f6b442b74a2bbe12a8e986b2a330a6c8ac8aa693db844d24a61e335ed8",
+   "size": 16604850,
+   "original": "1592d9700244db5dd90f3a29acb73b8c7794fef5818225146e544a8470314ebf"
   },
   {
    "path": "x/inici/adr.jpg",
