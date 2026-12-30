@@ -1,5 +1,5 @@
 {
- "version": "2026-12-30.1737-c0fb1dd",
+ "version": "2026-12-30.1745-82de1ae",
  "files": [
   {
    "path": "index.html",
@@ -159,6 +159,18 @@
    "sha256": "cb4c1bc49fae1fed4db4926e0564dce9d5fef697fcf318a1fbf32517b7ff317e",
    "size": 114523,
    "original": "ad3b4dc20a3b43fd09ff6047e3cc6b3256d266f7a0c7343339823abe11c7d5d7"
+  },
+  {
+   "path": "x/eines/barret-cuiner.glb",
+   "sha256": "5b39fe3c2acb3023ff57d08c04493daf4e71228b2b0b05dcc1a9a582fc721f4a",
+   "size": 149455,
+   "original": "2047af216e56536799050533d3ef30885e33b3183613e1af72022be2f74d78d3"
+  },
+  {
+   "path": "x/eines/barret-palla.glb",
+   "sha256": "75525842795dfdf31bdda15f469162b850cf20fbeb6f158b83535c20e8bd44a1",
+   "size": 186035,
+   "original": "ef4d035712ba82b45d8e60fc7ed08eabd808a9584e8a218cff0e2966a9522447"
   },
   {
    "path": "x/eines/batefocs.glb",
@@ -497,6 +509,18 @@
    "original": "0e6059c13b4f7e9d1a628050b7ba68682e8b054677dd90b977a1a6410b1fe6f5"
   },
   {
+   "path": "x/eines/gorra-plat.glb",
+   "sha256": "b66cf7e7df97ac4f0c5e289d55ebab3cf268c63dcdcfe670a68cbf9a7ad352bc",
+   "size": 181975,
+   "original": "04f1f021ac3cfbca192c27c535db14092fdc177f8003a51982f87efcf4d95744"
+  },
+  {
+   "path": "x/eines/gorra-visera.glb",
+   "sha256": "d26a6a1a6a2e3719a34cbbc1ae6a3a74c56796a8752b849224574e6e560b79e5",
+   "size": 283047,
+   "original": "44769d15130bae055902c759c11c6e3afbd7048a3a7705905c08d7dd9fed85f2"
+  },
+  {
    "path": "x/eines/llanca-escuma.glb",
    "sha256": "30f5f9cf76449a7e060a3d6b502eeeedc1aaade7654dd36204714d15cddd0013",
    "size": 141543,
@@ -707,6 +731,12 @@
    "original": "9a320beaa2af70604bde1f78d67ee5383bd75fc8a29870353be0484cdba3c4c8"
   },
   {
+   "path": "x/eines/ulleres-pasta.glb",
+   "sha256": "d3dd318a0b33ad588433f3c324d543f43046f98b0bf88abeaf1469325df0322f",
+   "size": 41323,
+   "original": "b9ba1ae9777d51b9e9d0aa7de82b527b578fae2583ebab482abbf70dbd6f3df6"
+  },
+  {
    "path": "x/eines/ventilador.glb",
    "sha256": "c5bf9c71e5b04c5b02945881fde3705afe5e5b63d5ffac095b290d32b1e94595",
    "size": 371123,
@@ -714,9 +744,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "0e546158e5064bd89932af37fddf5dcd1edbc5221641fff02043a86fc751410d",
-   "size": 18922734,
-   "original": "009dc552dfe4b84b44fe050d4041e3d06507090fea5fd802f417ce7033374b3d"
+   "sha256": "d8ea4660e27c507ccec4c5bd37d4a4130eb80fed8655bb965bc51756a8559e67",
+   "size": 18931279,
+   "original": "580186d4a7ea29d3e2f40aeb410c8b98aba0c9c52ae5b00f52a55d9b1d594f71"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -839,6 +869,30 @@
    "original": "acf11fe2e574b6d4a527f741201e3ed7a325c3708c9aabccb305984713ccadec"
   },
   {
+   "path": "x/persones/alta/banyador-dona.wasm",
+   "sha256": "fcedd44a91c7a972ccc5f9fe23425c6fc7bf9f9e9bcd13eb12bee6f682acbe11",
+   "size": 468255,
+   "original": "a24b4d9c716ea2e186edf71a9eb10b8c57d01d11ed033b5fecd11fe335632b27"
+  },
+  {
+   "path": "x/persones/alta/banyador.wasm",
+   "sha256": "ccd4b3bb79bed726b1457d29e95c4dc86d11c13cf1e15bdf9595fa1b4184f539",
+   "size": 462703,
+   "original": "0a8ba39e30d5033f20ce759aeae274c76664ebae193347eacf98a825dabf49f2"
+  },
+  {
+   "path": "x/persones/alta/bata-dona.wasm",
+   "sha256": "128428a0407de57c3b74ea0781e344c8166d927503ea1eed47434bcefc05b5c6",
+   "size": 465899,
+   "original": "3dc054ecf13187af9be54bcd326a8f69e2825b4073e348353adfc59e7b55846b"
+  },
+  {
+   "path": "x/persones/alta/bata.wasm",
+   "sha256": "448c5ced7a9575c42432cc0b76f4f50bd2b25c1fa27ab38ebfd5749904898b1e",
+   "size": 454715,
+   "original": "0affba02a1a0ccf33d76fce2a3f0f7c6a56fc8f5f992d0855a12b66e4c56340e"
+  },
+  {
    "path": "x/persones/alta/bomber-lleuger.wasm",
    "sha256": "25075c627532869416e638e6c218859ddfcb9c4078e3f4e81bf35be334dc2533",
    "size": 540583,
@@ -947,6 +1001,24 @@
    "original": "b230b24793be6f0cda6fc1c3cafdc9abdeed74a5973b6caf50596c47021e9f17"
   },
   {
+   "path": "x/persones/alta/sotana.wasm",
+   "sha256": "439ca660f5fece6d4c81a6bf010161d53dcdbe7da8f37db10a4b97aeb1be5257",
+   "size": 378067,
+   "original": "59bbb93f6802512f649d905129e4c6b48d8ee8ee07131647646a00c41793eee5"
+  },
+  {
+   "path": "x/persones/alta/vestit-dona.wasm",
+   "sha256": "26e6e90396530cd8d867653c69e71a8bbdef33910141f9d93ff2af85aef5e767",
+   "size": 453851,
+   "original": "ac0da8611a198841319834da20eff2bfca57b6a48478f2a44d8c42d91b251c21"
+  },
+  {
+   "path": "x/persones/alta/vestit.wasm",
+   "sha256": "24f5fbf03ddc89eb2626282a7b3ce58f5cf47a9ded26444bb8df62fd73ba942e",
+   "size": 434659,
+   "original": "b006ece51ee6eae831f4f1001e33408c3ab2f33e4c2266d82107716bfbe41b6f"
+  },
+  {
    "path": "x/persones/avi.wasm",
    "sha256": "f9f32146f5e233f20d48a38a9e53124a5b16b210aadd5ed0277760be3ae7436c",
    "size": 723079,
@@ -969,6 +1041,66 @@
    "sha256": "a48fa026a5bbfdf5b5d01e22524062d5f9c6d0653312a90a9b3076b720825bde",
    "size": 94168,
    "original": "32f22b4d404c6f094c3da57521136b253494321a8fadadf788cce3fc6aff001e"
+  },
+  {
+   "path": "x/persones/banyador-dona.wasm",
+   "sha256": "8a88adaf9db525f67e14b683e6e42c626a5115250f0089770e4832ad8f1cd6e9",
+   "size": 682647,
+   "original": "0ecf1730b4643787a838d44bf1a4234ffecfb5934420446d8f477e9f493f9544"
+  },
+  {
+   "path": "x/persones/banyador-dona__zones.png",
+   "sha256": "d4edef17a68ee93f4021d948dd7108526ad2ae6a6c052711fc1ebc2daee3c2d9",
+   "size": 102004,
+   "original": "ccd417af65107312b3af85aecf1e4d5fb36e7d96616f1e2d80824bd5e7162bd3"
+  },
+  {
+   "path": "x/persones/banyador.wasm",
+   "sha256": "23b17cec6e3bdf9ba8c3ceb496f5847158f4b40bc147500be8c65addbbf18e0a",
+   "size": 679567,
+   "original": "2040fdd76ff733d2406361bd4af498a7e217f753c193887fe1c7e3f895ff98e2"
+  },
+  {
+   "path": "x/persones/banyador__zones.png",
+   "sha256": "ddb8150dadec17a86e7edc05206e14695ef8ec8041947c31d5ee117bd80e1ca6",
+   "size": 81769,
+   "original": "2698ecbc9cf6d160fc633ff8cb08f138448131a750337bf1a87ffc7cddc6e19f"
+  },
+  {
+   "path": "x/persones/bata-dona.wasm",
+   "sha256": "c95dec0bc4b426b23a3160f7809f675bf3c42c3740d955a48f1c48bbf62506ff",
+   "size": 710207,
+   "original": "4513ff3fc7c0ad1760e42ea45623301ba22c6b3562ed7699adc7b1835365243d"
+  },
+  {
+   "path": "x/persones/bata-dona__mestra.jpg",
+   "sha256": "762d7938adfae75c85b5b69b6bfb16c9f2ec41169de718aeceb303e47c1f3e84",
+   "size": 259616,
+   "original": "68b896d1b047b34008548829acd33c4af550c16303ef999cff59c7ae0ce8648f"
+  },
+  {
+   "path": "x/persones/bata-dona__zones.png",
+   "sha256": "9f2522d17924171675346b0666a2346697056dd3c56af2c7da8763fc36821c34",
+   "size": 92318,
+   "original": "a8570a37a765919f3246b9e5909a4dd4e1bd7abf81a976d4efba5049b800b426"
+  },
+  {
+   "path": "x/persones/bata.wasm",
+   "sha256": "8875ae450b50d30abfd83f7cb7e98f1cf34a484da7912c11a8199824f1257b0a",
+   "size": 693807,
+   "original": "9b1280a83c75fc2d5260e8628e08ec025e5aa0fe463df7a0b206069c999c4936"
+  },
+  {
+   "path": "x/persones/bata__mestra.jpg",
+   "sha256": "677e2aa56d4634e88382b042a73a3bdc51884236b3b62f38d6bea80089826370",
+   "size": 273133,
+   "original": "74e5a9291147c85bb03cff0ca4a72e9b5b037fbe33739bf97f36bffe78d28912"
+  },
+  {
+   "path": "x/persones/bata__zones.png",
+   "sha256": "99a78ec81f534598f076b84ea75525849999ca3232105ebfc69a5c762367a1d3",
+   "size": 69467,
+   "original": "4e44e5a7ff380ed3f89bde20572f534e20c8966802f42da19f416a4fccaa130f"
   },
   {
    "path": "x/persones/bomber-lleuger.wasm",
@@ -1079,6 +1211,60 @@
    "original": "a5ed10786906a40594fc6cfd597122ae2467ec20eefd8b4a01383f2573b2d94b"
   },
   {
+   "path": "x/persones/camisa-dona__cambrer.jpg",
+   "sha256": "d50aebcd0a0f09cd79a4efdf2e2945352ccce48c20bfe29f8bf089e8bd607ade",
+   "size": 131905,
+   "original": "b15cc1be521b46a998785bc5d56c2bf290149829a865ae25e31c531e6b74eeaf"
+  },
+  {
+   "path": "x/persones/camisa-dona__camioner.jpg",
+   "sha256": "73fe5d3ba9c07e8be5a754d67c22ec87fc9ab1dc250626f1358a9ead9846eab0",
+   "size": 152769,
+   "original": "64451c0fc4272d22280d6da0efef98990baacee9f0646de9b003631e3cafb529"
+  },
+  {
+   "path": "x/persones/camisa-dona__conductor.jpg",
+   "sha256": "5f1385329d27c251accdeb78a0219468b23c7c36ea62f46c7bbf60b81bea8687",
+   "size": 125401,
+   "original": "d4a5214b25755d22b03bfd97a8f88fe82bcb51f35c0c669943f38ea9ae3cf4e3"
+  },
+  {
+   "path": "x/persones/camisa-dona__jardiner.jpg",
+   "sha256": "b108829ac1671697228867c59a102050a3caafb428bbcf4da104793afdfb2595",
+   "size": 127737,
+   "original": "ed3b7fa8d19cfd455fe41f58e4801a424124f48c6dfe9f1822f07c44c87a42fb"
+  },
+  {
+   "path": "x/persones/camisa-dona__maquinista.jpg",
+   "sha256": "6a0e5a952726c0a580a5db622734ff6c171c47851a4f8704e3840b644e84ec21",
+   "size": 131752,
+   "original": "eb36091a20029aaf09dfca4b54f93e9ccc5c5f723c2d1654e561dcf45ff6b5ef"
+  },
+  {
+   "path": "x/persones/camisa-dona__pages.jpg",
+   "sha256": "19657f173d4394745f0d834f8897bfcd50debfe3aa82e35966c8a0170db79402",
+   "size": 180642,
+   "original": "10145e4b50b519730740c66a70f35c70818776f8aeda45f0fa0ca7caf76c9634"
+  },
+  {
+   "path": "x/persones/camisa-dona__periodista.jpg",
+   "sha256": "1b07c8c144087e783476dfc37a0afba42bab042a299de1deaeba914e4b4300c0",
+   "size": 138079,
+   "original": "414719df9bc9945ec677b1145724e6526a64316eb445f6dc0e99d7dbf0f3b29f"
+  },
+  {
+   "path": "x/persones/camisa-dona__pilot.jpg",
+   "sha256": "6e1e51830eabb3200178a40338844d4dbe21f2feec912d5d2c36dddec8a1ca58",
+   "size": 136402,
+   "original": "eb2eeae26e44a3bd78ef3f3b442d7edef22f7dd701847a632a173fc63840fc35"
+  },
+  {
+   "path": "x/persones/camisa-dona__vigilant.jpg",
+   "sha256": "2511f073ade6770ee5e6d45ff67223fd804b59cb7647158b79fc616e8ed8ab98",
+   "size": 114523,
+   "original": "47549aa3f7714681a879e1af8ee7109458db98c9d2f25617ef8f5ee961c1e23b"
+  },
+  {
    "path": "x/persones/camisa-dona__zones.png",
    "sha256": "ba724491a5fa43cdcb11635a9211e7898ee523d3b438a5ac632eb491be8cd3ba",
    "size": 127579,
@@ -1095,6 +1281,60 @@
    "sha256": "9a762c08a4a23492577d0ccf89178dd125936bc5873129f6e3c837c78bfcdca9",
    "size": 119777,
    "original": "48c1d0928d01d9db7a8cee44905d58c770a2977252bb2be046da1cfc0dc89c37"
+  },
+  {
+   "path": "x/persones/camisa__cambrer.jpg",
+   "sha256": "6239663fcbdb36ad4c7164d3083dd90ec9bb7678cd79e189eebb3c10140941f8",
+   "size": 127292,
+   "original": "5e118377285445093824004871422c8c8f7796635e510e3d864f11a5a29fbc9e"
+  },
+  {
+   "path": "x/persones/camisa__camioner.jpg",
+   "sha256": "7efaf23108cc645920ef638293d2d9a1816a09ecb1c32dc685051bb94ad1e99e",
+   "size": 158474,
+   "original": "b466af231ce664ca174d00028163513cc4711cf993a8ff84fb7116f46858ad29"
+  },
+  {
+   "path": "x/persones/camisa__conductor.jpg",
+   "sha256": "1d42b49a8f6a0d567cf08926ed39df13ce658eaed73442b27c047208da9bba78",
+   "size": 119591,
+   "original": "91a2f1abb90eee75139d5003f6f000a3935d990a09c78548739b9b9724274337"
+  },
+  {
+   "path": "x/persones/camisa__jardiner.jpg",
+   "sha256": "1d5f4e451a9ff27f0dfaf957b1c4ce3648866abbdbe6bdef26c195cdf664e00a",
+   "size": 121882,
+   "original": "8fba09de22aaf7ff5663c0764f7731b134292f21182762dca6a0f51d7a630326"
+  },
+  {
+   "path": "x/persones/camisa__maquinista.jpg",
+   "sha256": "8accf48620d7930324ea9261d550da8b2173d5b3c11e82a47f9998cbdd93a7bf",
+   "size": 127385,
+   "original": "d6437b5c4d49ce22578a4ba706a0f6816ae6dedc643b80b0a155a78ed9e83fba"
+  },
+  {
+   "path": "x/persones/camisa__pages.jpg",
+   "sha256": "4aa0aa864b802eb4ce9a04763e427de3519ae16cc32ef1d07c1b5c9af6482619",
+   "size": 186195,
+   "original": "72f467f3df996ebb12a51eff3bba0beeca12765d91d67e69531468a5e23a4dea"
+  },
+  {
+   "path": "x/persones/camisa__periodista.jpg",
+   "sha256": "0b03ab44488ded65b270a19a04c1733034f04b5582128bf06b65a18a2ef6d955",
+   "size": 133027,
+   "original": "cbc77758c2aa54edcada62511be827847c08fb86fc73d5407013adb16d535f34"
+  },
+  {
+   "path": "x/persones/camisa__pilot.jpg",
+   "sha256": "1ffc8bff9fc77dd13e88c0a4b4b74c42476f82f90146a67c0434d371854db25e",
+   "size": 134772,
+   "original": "46f1589abab2d7cc551c46ad9fb1366b699b2e4d765556afdf18f8a75ebde1db"
+  },
+  {
+   "path": "x/persones/camisa__vigilant.jpg",
+   "sha256": "860780b9c8425bcb1d630dfd77a4103aa04c34b5fb123906a130b732e91e90ba",
+   "size": 114366,
+   "original": "fc7285a7d13f58e7a6fb1eaef72b089ee875cc1e490567a7fb97c6ffb356dec9"
   },
   {
    "path": "x/persones/camisa__zones.png",
@@ -1235,6 +1475,18 @@
    "original": "e55f40845415aaf43392d73e37cffdab711ea1edb7efedf25353e3fd56f9c328"
   },
   {
+   "path": "x/persones/polo-dona__infermer.jpg",
+   "sha256": "905ce479edcf90a3b4cb17c5a0ea35e74a8aa56212f47a25a0a10a1549774259",
+   "size": 131369,
+   "original": "7fb02a8a84f6a847102ddd40997c115c3c8f29789c8b11def0be4bb63ab7bff6"
+  },
+  {
+   "path": "x/persones/polo-dona__repartidor.jpg",
+   "sha256": "3d96e04f1f5aa97e0379b9861477076f3b256bade216e231fb493c0d80a55e57",
+   "size": 125175,
+   "original": "15b73144563405454ace512581317950885d089e911d5cb1ef602e1b8d6a3370"
+  },
+  {
    "path": "x/persones/polo-dona__temh.jpg",
    "sha256": "c1a479800d0028dbef88f4d64f1f16e9c7e1473f37300e71313616a4f1c9ec22",
    "size": 141898,
@@ -1263,6 +1515,18 @@
    "sha256": "1ec0f7dec7a2458b1c64dd0dfca11133d14b784c6971723789bdaa2ba0639bde",
    "size": 140213,
    "original": "c8147a23737168bcebd5e76418189c1f29a1a2c2344865377fda852c589139e0"
+  },
+  {
+   "path": "x/persones/polo__infermer.jpg",
+   "sha256": "c5a7f39a13fb1815bf080d96e94f93b34ed49b70bc90bdff0318469f6c5290db",
+   "size": 124117,
+   "original": "4d729250575295526227bedcbf85c75fb20505bf698bb8c702f66f5849c425ec"
+  },
+  {
+   "path": "x/persones/polo__repartidor.jpg",
+   "sha256": "cdeb418b796d7c8cd2c1efa593ba2e6f63e6b5b4aec5e56d33d95634dd2c1477",
+   "size": 122841,
+   "original": "c5c2798c4ccbee6d5501810d5594c2919036cc870812db95bf8e745b61f016ce"
   },
   {
    "path": "x/persones/polo__temh.jpg",
@@ -1389,6 +1653,108 @@
    "sha256": "c17ae065eaa9afccc296d783a2682246e88e48e111712fd287a829374f8d9e77",
    "size": 55893,
    "original": "b753ecba32f23563ae467964228f3aaa8c2b290f2a584bae1445b161997d62a2"
+  },
+  {
+   "path": "x/persones/sotana.wasm",
+   "sha256": "17bae7f7641ec0e1c0f74079a62101321573b635e99432616b70c0b5f539ccd7",
+   "size": 637887,
+   "original": "c1c029d85c423e2c4560357da7b7a9bfc8d0ed5f5c9955c038cac4589eaa398d"
+  },
+  {
+   "path": "x/persones/sotana__zones.png",
+   "sha256": "60d31192dbe1ba4f1497ea00f142cc3ecdd2879bede5ad15fda456a20c24b4d7",
+   "size": 63742,
+   "original": "cf11d57b2fb88bd75452edace20d272b85210854ace09479d70f5850532d829b"
+  },
+  {
+   "path": "x/persones/vestit-dona.wasm",
+   "sha256": "9ab848a3ec0168fda92c2aa976cd607a42e7d730b4e4bc1a77bb10d188b8664a",
+   "size": 694239,
+   "original": "6690ae7c4dacdb5b42692ff478b7761b10bf951819ed0e8de100702b6aa3fac6"
+  },
+  {
+   "path": "x/persones/vestit-dona__cuiner.jpg",
+   "sha256": "7ef58a61997c417892545c98013ad9888f9146f6430107e668aad02779010c5e",
+   "size": 138363,
+   "original": "20abd4a348b7ccdeb50b041e2e2b4a0d21041a138cb6f4e122c3ee98209db0ea"
+  },
+  {
+   "path": "x/persones/vestit-dona__pilot.jpg",
+   "sha256": "6674dca54c65966e7fb202b667912be02a0bcea439cd0b5b7f9788e8c26024bd",
+   "size": 126894,
+   "original": "cbb949ee8edfa7393cbe1e6ca0a2d03cb39472dd46517a28b087dacace841083"
+  },
+  {
+   "path": "x/persones/vestit-dona__president.jpg",
+   "sha256": "0915536fe5d052bd3efee5298c05b6f0d4f9a70e74f5f00a69a3fc8a8777a526",
+   "size": 120176,
+   "original": "39dba5c1b003cca47edfb591199f27a1309aefba792ac867e48a5ed4416cc38d"
+  },
+  {
+   "path": "x/persones/vestit-dona__tripulant.jpg",
+   "sha256": "efb218908e84ddfa887bb81131b352827d206cb3b2a1be051dee4895702e42a5",
+   "size": 121923,
+   "original": "ecfb1e139f8f1056f263cc78999c93a8c6105bf5a102f7bc8c235bb60bec017a"
+  },
+  {
+   "path": "x/persones/vestit-dona__xofer.jpg",
+   "sha256": "eb733aadebb007d3ab5ed95c5f67b8645fa176478944dd5f502e03d5475aaa9b",
+   "size": 115085,
+   "original": "1d7df20f12c981c54a1aab6a88617c34e515a5351508de8892b8e15327aabd5d"
+  },
+  {
+   "path": "x/persones/vestit-dona__zones.png",
+   "sha256": "d874066707852bdec70847e81d3ca094b46b31c4ba2798b98b2557394818193d",
+   "size": 126620,
+   "original": "252849416cfc30877178c92823294619d37870c9b8e1a661db4a37527bd1e1d1"
+  },
+  {
+   "path": "x/persones/vestit.wasm",
+   "sha256": "6522e57c4c73e1949af85710548d5ec7c66884ea6c1292208365e5bc4b5db06d",
+   "size": 675151,
+   "original": "045e918fa494037836dc6d710f01919005f3acd571ac0a50560a5d1c7dd830b4"
+  },
+  {
+   "path": "x/persones/vestit__capella.jpg",
+   "sha256": "e3b0e0c2c1a4dc0f80281aa5d06793ab15742cbf7ab8cb11dae5839e73f2a5b8",
+   "size": 105463,
+   "original": "752268597a083c3e5621ea8041c2ddbf54e9f442bc2c63d732e3b6960037f70d"
+  },
+  {
+   "path": "x/persones/vestit__cuiner.jpg",
+   "sha256": "9f832685298440af5b902f9de478f4c413fc7cba342b2e2aef00d2c294c0f407",
+   "size": 129786,
+   "original": "28572da7ee6a7f9945e90ef42b94097612bce31a8b09a13ac7eaa9a7fa98411b"
+  },
+  {
+   "path": "x/persones/vestit__pilot.jpg",
+   "sha256": "d8626c6175638bed6d11d0acf8bf0d380de0e6f0718c53f55cababb1d6cf26ed",
+   "size": 129166,
+   "original": "d5510f0d3436622a8b8cd98eea13a39f88e1c102927813494dafe5d6ab007ef4"
+  },
+  {
+   "path": "x/persones/vestit__president.jpg",
+   "sha256": "094dc62ba297ae59978dc7bc48536dd977c430b122a4f0894882defc5e809f27",
+   "size": 113900,
+   "original": "043c63ae982ff090b0878436c858ba69b172f1025ea7881917d99bbd9c6a81c4"
+  },
+  {
+   "path": "x/persones/vestit__tripulant.jpg",
+   "sha256": "626e937023a32a0effaa43ff4d6f35c7256a2432c5c691f42614d119824fd1fd",
+   "size": 122011,
+   "original": "d9b26c6e7d5ec8ed7d23b5ff3877670893ad6eba02bafbe0265e0e3b756a531e"
+  },
+  {
+   "path": "x/persones/vestit__xofer.jpg",
+   "sha256": "a57381bb82cbcb6ee327f148233bf86b9c87b180c28cf253b22cffcf3942544e",
+   "size": 114951,
+   "original": "8e340c4a4eefa059dd61b98bd4dc147e91a38ad0f4733366fb3d78b6604dcf43"
+  },
+  {
+   "path": "x/persones/vestit__zones.png",
+   "sha256": "00eb9de8bc4111434bdb6421b6e2cc2ddd4e145adffba15e25f45003ae590aeb",
+   "size": 103046,
+   "original": "a561632a8fb0c410aeefc724cf2da17c8294bbf80f5e5300db96712378e0bb7b"
   },
   {
    "path": "x/vehicles/aea-brac.glb",
