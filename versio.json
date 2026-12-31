@@ -1,5 +1,5 @@
 {
- "version": "2026-12-31.1301-f7a3fa3",
+ "version": "2026-12-31.1310-6ded235",
  "files": [
   {
    "path": "index.html",
@@ -309,6 +309,12 @@
    "sha256": "9a42488640b6d76d56b1e33b4363cc6c68ac2bf9d2813665c772552a4a6661e3",
    "size": 235855,
    "original": "c613df0b6a9f5dfa342a4f2bee2f66932c6c1f59e39eab0b8bb488b2823e2ffd"
+  },
+  {
+   "path": "x/eines/casc-vol.glb",
+   "sha256": "17ede6249788ab406c6215be12c2c940d5e4bcb9541f5112ea31c9f894fb7472",
+   "size": 291779,
+   "original": "969945ae755bbaf044a705b192c80cb912f9d75030667f49489e6b1abd40e0d8"
   },
   {
    "path": "x/eines/cisalla.glb",
@@ -744,9 +750,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "29651e57a9eec573294a3e5f19e5eaea90e3a869ccb5f3fd46798db8812570b4",
-   "size": 19833449,
-   "original": "1c896a4d96099fcdb8b6d68633c014935a070a7989816d996186392260cf028e"
+   "sha256": "5531aa9c1baf08a91f1724d7016cd40c2ec216a41d9721d240225aff5ccd4a4a",
+   "size": 19865956,
+   "original": "6577c9ce42bf25a330884e0b14039da51fd73c35ffff1feeeb8414f08a90daf4"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -857,6 +863,18 @@
    "original": "2b2c969130e8734e8d1a9d0f748f6b4edc2dcec388f73ddcf3c00adcf74ddf9f"
   },
   {
+   "path": "x/persones/alta/antiesquitxos-dona.wasm",
+   "sha256": "40176a3abf4a1e08082268981663d959e648d53dd12069dc60aa4a47d127d3d6",
+   "size": 468299,
+   "original": "6a1cbcf4e7410436282e018451c1c8f2f0e6bf36da3743ebc6522a93f3ac7b67"
+  },
+  {
+   "path": "x/persones/alta/antiesquitxos.wasm",
+   "sha256": "ab9d4f6cb2ffd4046dc1f47742c0114df1996904404cf9be8906397466292ee4",
+   "size": 463391,
+   "original": "419d61b6c1d3242a8aab072ffd338d66bd2a0bafa9ff5f80d85cdb7ecb3c8aaa"
+  },
+  {
    "path": "x/persones/alta/avi.wasm",
    "sha256": "2a55c54b4f4f3b054d3b273f5a37362f244df53a74b44d8770951584fbef335c",
    "size": 366883,
@@ -965,6 +983,18 @@
    "original": "43fc2b71e807ffb5c301494dcc73da9bb01270851cc6fabe9860045a521260de"
   },
   {
+   "path": "x/persones/alta/nrbq-dona.wasm",
+   "sha256": "c8fc6487124dd5fd0fbc73db099b3f366a70c9c09120dff7d46c8bc6864f9048",
+   "size": 478363,
+   "original": "781b82c7187638cdbc54561cdc38bef59870fa1212272891169b9ef1ed771535"
+  },
+  {
+   "path": "x/persones/alta/nrbq.wasm",
+   "sha256": "94cbe0dc6a50773a895f0ea7593e5516a8ee47753ff71ab1e9d0af5ba6fc1a12",
+   "size": 476235,
+   "original": "6d58e2da39154fe2f29c1f92bdcd36eb45594d5cf9a704102f2d03ae2f3743b7"
+  },
+  {
    "path": "x/persones/alta/policia-dona.wasm",
    "sha256": "d9461d10ace95ea4dc42b91cf5ab5b1d357fb948d693b4abfdaabe1a4e3eca7e",
    "size": 433327,
@@ -1017,6 +1047,30 @@
    "sha256": "24f5fbf03ddc89eb2626282a7b3ce58f5cf47a9ded26444bb8df62fd73ba942e",
    "size": 434659,
    "original": "b006ece51ee6eae831f4f1001e33408c3ab2f33e4c2266d82107716bfbe41b6f"
+  },
+  {
+   "path": "x/persones/antiesquitxos-dona.wasm",
+   "sha256": "e2cd1791944d7d08393ea9464c09ce6b19cba1a3a7cc7729353ae137e5b10789",
+   "size": 689511,
+   "original": "4c2351cf197c72ae5baf6214302cb0dd1c7cb6cad1f2d9b86427d8db043f9164"
+  },
+  {
+   "path": "x/persones/antiesquitxos-dona__zones.png",
+   "sha256": "aa5c5ba2bd5d5785b9a4494777f00ff39c2bbf595e768833d44146a1ef47fce5",
+   "size": 62331,
+   "original": "f0835005f5e2f35d7a25d5721bbde1f6d172be2dbf13fcffeee5fc1edfbcc450"
+  },
+  {
+   "path": "x/persones/antiesquitxos.wasm",
+   "sha256": "44047a51f72506513423412085bf2f67bdb7d4f60ac4e0a9ef0d23620b2685ff",
+   "size": 682667,
+   "original": "36ce6eeac9905fe3f2ffa4f351c3d6a5ce3a2c0afb6ebacf06f1990a5c90ce1a"
+  },
+  {
+   "path": "x/persones/antiesquitxos__zones.png",
+   "sha256": "a48b39016e4f564b5959e55a5ed0a8250bff05d06f3718777a85462c37f97ae4",
+   "size": 41813,
+   "original": "e2c02f9c09e38f0323457944d76a985c34d19f7dca119f7537ddeb9581ce7d68"
   },
   {
    "path": "x/persones/avi.wasm",
@@ -1389,6 +1443,30 @@
    "sha256": "ff52d4134fed1b0d805937b5e3973126cd1fb9c7a083c7bbbfd23b2cd4598b54",
    "size": 117585,
    "original": "ee8f702500078bacb35852058b80797d7f9e05e0919baca5622fb6e84e526697"
+  },
+  {
+   "path": "x/persones/nrbq-dona.wasm",
+   "sha256": "727ecd0222c3c52bc1e86fb5ae1b911414a198f5bddc3d7aa539f4ed3d7b166a",
+   "size": 724739,
+   "original": "c42645718089250d2db367a720bfb3b953376598a252213528b38b177c9fcb9f"
+  },
+  {
+   "path": "x/persones/nrbq-dona__zones.png",
+   "sha256": "2e6f1cb38b345885479eb601306fc3c8c22465a230ec6700e0ef26a9c7284808",
+   "size": 60314,
+   "original": "33a50a5b5beb4efde9ac7f58acdbadc7c6ac69c097f1e215540c64d658c1fafb"
+  },
+  {
+   "path": "x/persones/nrbq.wasm",
+   "sha256": "3e732ffe5621e340f4b6d182d5f7b1c79095de700a993539876e31f76418f873",
+   "size": 707839,
+   "original": "826f6c8590aa0cedee51912ba1944e6445ad878ab304c577f3a6d13793921f1e"
+  },
+  {
+   "path": "x/persones/nrbq__zones.png",
+   "sha256": "da6b21ae4b944ee1329ce37c4d62f4d2b36ff5f5926127674b9ebd971dee1dbb",
+   "size": 46309,
+   "original": "53cb1e84634576a770b6b10deda70307aae7eeeda7bf759c6d31075393dbf8c9"
   },
   {
    "path": "x/persones/policia-dona.wasm",
