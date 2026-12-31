@@ -1,5 +1,5 @@
 {
- "version": "2026-12-31.1525-363b27b",
+ "version": "2026-12-31.1545-230a162",
  "files": [
   {
    "path": "index.html",
@@ -750,9 +750,9 @@
   },
   {
    "path": "x/index.html",
-   "sha256": "19f6496526dd429884732303b297068d63aeafd446088fdff882e054ea8ac8d1",
-   "size": 19970722,
-   "original": "93e47c4432748d50c670cbad10735920039a05398efe140bf0a4f544ad900f66"
+   "sha256": "75808790dc7ae1c1df9143662ab29ddfd9904e1a8199a49fa728e380d8975fd7",
+   "size": 19989885,
+   "original": "4628224b35949494a3ae25c306a71aa024c499f26974e32a02b888daab2695b2"
   },
   {
    "path": "x/inici/adr.jpg",
@@ -2097,6 +2097,12 @@
    "sha256": "a1a6c43b83abbd632054d784da8f8ddc56108071bd095fb52ea330e076045f05",
    "size": 315135,
    "original": "405128e3e6517775643ef05399a8ccc2a20ca125f550c8e8c0e88417858090ae"
+  },
+  {
+   "path": "x/vehicles/civil-gondola.glb",
+   "sha256": "6d561785b44cc69b652a4804cd89f9a01d2e80274be7ac6bf9e3794f97c5537c",
+   "size": 283779,
+   "original": "c81625aee349e510836ebb205655b15a760f7feddde974fd2ff8bc9ad34eed1b"
   },
   {
    "path": "x/vehicles/civil-grua.glb",
